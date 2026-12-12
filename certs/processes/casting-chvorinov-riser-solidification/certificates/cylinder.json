@@ -1,0 +1,149 @@
+{
+  "both_ends_adiabatic": {
+    "areas_over_pi": [
+      "4",
+      "2"
+    ],
+    "diameters": [
+      2,
+      4
+    ],
+    "moduli": [
+      "1/2",
+      "1"
+    ],
+    "volume_over_pi": "2"
+  },
+  "cases": [
+    {
+      "boundary": "closed",
+      "ends": 2,
+      "optimum": "1",
+      "samples": [
+        {
+          "aspect": "1/2",
+          "diameter": "8",
+          "extra_fraction": "5/27",
+          "volume_over_pi": "64",
+          "yield_fraction": "27/35"
+        },
+        {
+          "aspect": "1",
+          "diameter": "6",
+          "extra_fraction": "0",
+          "volume_over_pi": "54",
+          "yield_fraction": "4/5"
+        },
+        {
+          "aspect": "2",
+          "diameter": "5",
+          "extra_fraction": "17/108",
+          "volume_over_pi": "125/2",
+          "yield_fraction": "432/557"
+        },
+        {
+          "aspect": "3",
+          "diameter": "14/3",
+          "extra_fraction": "100/243",
+          "volume_over_pi": "686/9",
+          "yield_fraction": "972/1315"
+        }
+      ],
+      "side": 1
+    },
+    {
+      "boundary": "cooling_top",
+      "ends": 1,
+      "optimum": "1/2",
+      "samples": [
+        {
+          "aspect": "1/4",
+          "diameter": "8",
+          "extra_fraction": "5/27",
+          "volume_over_pi": "32",
+          "yield_fraction": "27/35"
+        },
+        {
+          "aspect": "1/2",
+          "diameter": "6",
+          "extra_fraction": "0",
+          "volume_over_pi": "27",
+          "yield_fraction": "4/5"
+        },
+        {
+          "aspect": "1",
+          "diameter": "5",
+          "extra_fraction": "17/108",
+          "volume_over_pi": "125/4",
+          "yield_fraction": "432/557"
+        },
+        {
+          "aspect": "3/2",
+          "diameter": "14/3",
+          "extra_fraction": "100/243",
+          "volume_over_pi": "343/9",
+          "yield_fraction": "972/1315"
+        }
+      ],
+      "side": 1
+    },
+    {
+      "boundary": "half_side_loss",
+      "ends": 1,
+      "optimum": "1",
+      "samples": [
+        {
+          "aspect": "1/2",
+          "diameter": "4",
+          "extra_fraction": "5/27",
+          "volume_over_pi": "8",
+          "yield_fraction": "27/35"
+        },
+        {
+          "aspect": "1",
+          "diameter": "3",
+          "extra_fraction": "0",
+          "volume_over_pi": "27/4",
+          "yield_fraction": "4/5"
+        },
+        {
+          "aspect": "2",
+          "diameter": "5/2",
+          "extra_fraction": "17/108",
+          "volume_over_pi": "125/16",
+          "yield_fraction": "432/557"
+        },
+        {
+          "aspect": "3",
+          "diameter": "7/3",
+          "extra_fraction": "100/243",
+          "volume_over_pi": "343/36",
+          "yield_fraction": "972/1315"
+        }
+      ],
+      "side": "1/2"
+    }
+  ],
+  "casting_over_optimum_riser": 4,
+  "closed_at_54_pi": [
+    {
+      "area_over_pi": "153/2",
+      "diameter": 3,
+      "height": 24,
+      "modulus": "12/17"
+    },
+    {
+      "area_over_pi": "54",
+      "diameter": 6,
+      "height": 6,
+      "modulus": "1"
+    },
+    {
+      "area_over_pi": "90",
+      "diameter": 12,
+      "height": "3/2",
+      "modulus": "3/5"
+    }
+  ],
+  "target_modulus": 1
+}
