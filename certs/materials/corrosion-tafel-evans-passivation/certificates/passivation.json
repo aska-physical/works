@@ -1,0 +1,61 @@
+{
+  "E_pp_mV": -200,
+  "cases": [
+    {
+      "E_corr_mV": -201,
+      "E_pit_mV": 300,
+      "E_trans_mV": 600,
+      "pitting_margin_mV": 501,
+      "state": "at or below passivation"
+    },
+    {
+      "E_corr_mV": -200,
+      "E_pit_mV": 300,
+      "E_trans_mV": 600,
+      "pitting_margin_mV": 500,
+      "state": "at or below passivation"
+    },
+    {
+      "E_corr_mV": -199,
+      "E_pit_mV": 300,
+      "E_trans_mV": 600,
+      "pitting_margin_mV": 499,
+      "state": "passive"
+    },
+    {
+      "E_corr_mV": 100,
+      "E_pit_mV": 300,
+      "E_trans_mV": 600,
+      "pitting_margin_mV": 200,
+      "state": "passive"
+    },
+    {
+      "E_corr_mV": 100,
+      "E_pit_mV": 101,
+      "E_trans_mV": 600,
+      "pitting_margin_mV": 1,
+      "state": "passive"
+    },
+    {
+      "E_corr_mV": 100,
+      "E_pit_mV": 100,
+      "E_trans_mV": 600,
+      "pitting_margin_mV": 0,
+      "state": "pitting"
+    },
+    {
+      "E_corr_mV": 100,
+      "E_pit_mV": 75,
+      "E_trans_mV": 600,
+      "pitting_margin_mV": -25,
+      "state": "pitting"
+    },
+    {
+      "E_corr_mV": 100,
+      "E_pit_mV": 300,
+      "E_trans_mV": 100,
+      "pitting_margin_mV": 200,
+      "state": "transpassive"
+    }
+  ]
+}

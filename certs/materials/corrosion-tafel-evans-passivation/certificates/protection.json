@@ -1,0 +1,41 @@
+{
+  "E_H2_mV": -1100,
+  "I_prot_A": "1/2",
+  "capacity_Ah_kg": 2000,
+  "cases": [
+    {
+      "E_protected_mV": -900,
+      "hydrogen": "above threshold",
+      "life_h": "70080",
+      "mass_kg": "219/10",
+      "required_kg": "219/8",
+      "surplus_h": "-17520"
+    },
+    {
+      "E_protected_mV": -900,
+      "hydrogen": "above threshold",
+      "life_h": "87600",
+      "mass_kg": "219/8",
+      "required_kg": "219/8",
+      "surplus_h": "0"
+    },
+    {
+      "E_protected_mV": -1100,
+      "hydrogen": "at threshold",
+      "life_h": "89600",
+      "mass_kg": "28",
+      "required_kg": "219/8",
+      "surplus_h": "2000"
+    },
+    {
+      "E_protected_mV": -1101,
+      "hydrogen": "overprotection",
+      "life_h": "89600",
+      "mass_kg": "28",
+      "required_kg": "219/8",
+      "surplus_h": "2000"
+    }
+  ],
+  "design_h": 87600,
+  "utilisation": "4/5"
+}
