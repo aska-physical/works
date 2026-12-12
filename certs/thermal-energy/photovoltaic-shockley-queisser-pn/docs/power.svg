@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="400" viewBox="0 0 1040 400">
+<title>Effect of a tenfold increase in series resistance</title>
+<desc>Peak power density falls by half at unchanged open-circuit voltage. Dots mark the maximum-power points on both plots.</desc>
+<rect width="1040" height="400" fill="#f8fafb" rx="14"/>
+<g font-family="sans-serif" font-size="16" fill="#293b4d">
+<g transform="translate(60 0)">
+<text y="38" font-size="20" font-weight="bold">Current density (mA/cm²)</text>
+<path d="M0 326h420 M0 70V326" stroke="#d3dfe6"/>
+<text x="-12" y="331" text-anchor="end">0</text>
+<text x="0" y="350" text-anchor="middle">0</text>
+<path d="M0 262h420 M100 70V326" stroke="#d3dfe6"/>
+<text x="-12" y="267" text-anchor="end">10</text>
+<text x="100" y="350" text-anchor="middle">150</text>
+<path d="M0 198h420 M200 70V326" stroke="#d3dfe6"/>
+<text x="-12" y="203" text-anchor="end">20</text>
+<text x="200" y="350" text-anchor="middle">300</text>
+<path d="M0 134h420 M300 70V326" stroke="#d3dfe6"/>
+<text x="-12" y="139" text-anchor="end">30</text>
+<text x="300" y="350" text-anchor="middle">450</text>
+<path d="M0 70h420 M400 70V326" stroke="#d3dfe6"/>
+<text x="-12" y="75" text-anchor="end">40</text>
+<text x="400" y="350" text-anchor="middle">600</text>
+<path d="M0 70V326H420" stroke="#8295a5" fill="none"/>
+<text x="210" y="382" text-anchor="middle">Terminal voltage (mV)</text>
+<path d="M0.00 102.30 L0.00 102.30 L12.01 102.41 L24.03 102.53 L36.04 102.64 L48.05 102.76 L60.06 102.87 L72.08 102.99 L84.09 103.10 L96.10 103.22 L108.11 103.33 L120.13 103.45 L132.14 103.56 L144.15 103.68 L156.16 103.79 L168.18 103.91 L180.19 104.02 L192.20 104.14 L204.21 104.26 L216.23 104.38 L228.24 104.50 L240.25 104.63 L252.27 104.77 L264.29 104.94 L276.31 105.16 L288.35 105.49 L300.40 106.04 L312.51 107.01 L324.70 108.84 L337.09 112.39 L349.84 119.38 L363.32 133.24 L378.28 160.84 L396.19 215.93 L420.00 326.00" stroke="#00658f" stroke-width="3.5" stroke-linejoin="round" fill="none"/>
+<g transform="translate(349.84 119.38)" fill="#00658f">
+<circle r="6" stroke="#fff" stroke-width="2"/>
+</g>
+<path d="M0.00 104.35 L2.26 104.38 L14.39 104.50 L26.53 104.63 L38.68 104.77 L50.86 104.94 L63.10 105.16 L75.45 105.49 L88.04 106.04 L101.08 107.01 L115.05 108.84 L130.86 112.39 L150.35 119.38 L177.22 133.24 L218.83 160.84 L289.93 215.93 L420.00 326.00" stroke="#b74c12" stroke-dasharray="9 5" stroke-width="3.5" stroke-linejoin="round" fill="none"/>
+<g transform="translate(218.83 160.84)" fill="#b74c12">
+<circle r="6" stroke="#fff" stroke-width="2"/>
+</g>
+</g>
+<g transform="translate(576 0)">
+<text y="38" font-size="20" font-weight="bold">Power density (mW/cm²)</text>
+<path d="M0 326h420 M0 70V326" stroke="#d3dfe6"/>
+<text x="-12" y="331" text-anchor="end">0</text>
+<text x="0" y="350" text-anchor="middle">0</text>
+<path d="M0 262h420 M100 70V326" stroke="#d3dfe6"/>
+<text x="-12" y="267" text-anchor="end">5</text>
+<text x="100" y="350" text-anchor="middle">150</text>
+<path d="M0 198h420 M200 70V326" stroke="#d3dfe6"/>
+<text x="-12" y="203" text-anchor="end">10</text>
+<text x="200" y="350" text-anchor="middle">300</text>
+<path d="M0 134h420 M300 70V326" stroke="#d3dfe6"/>
+<text x="-12" y="139" text-anchor="end">15</text>
+<text x="300" y="350" text-anchor="middle">450</text>
+<path d="M0 70h420 M400 70V326" stroke="#d3dfe6"/>
+<text x="-12" y="75" text-anchor="end">20</text>
+<text x="400" y="350" text-anchor="middle">600</text>
+<path d="M0 70V326H420" stroke="#8295a5" fill="none"/>
+<text x="210" y="382" text-anchor="middle">Terminal voltage (mV)</text>
+<path d="M0.00 326.00 Q0.00 326.00 0.00 326.00 Q6.01 321.97 12.01 317.94 Q18.02 313.91 24.03 309.89 Q30.03 305.87 36.04 301.85 Q42.05 297.83 48.05 293.82 Q54.06 289.80 60.06 285.79 Q66.07 281.78 72.08 277.78 Q78.08 273.77 84.09 269.77 Q90.10 265.77 96.10 261.77 Q102.11 257.77 108.11 253.78 Q114.12 249.79 120.13 245.80 Q126.13 241.81 132.14 237.82 Q138.14 233.84 144.15 229.86 Q150.16 225.88 156.16 221.90 Q162.17 217.92 168.18 213.95 Q174.18 209.98 180.19 206.01 Q186.19 202.04 192.20 198.08 Q198.21 194.11 204.21 190.15 Q210.22 186.19 216.23 182.24 Q222.23 178.28 228.24 174.33 Q234.25 170.39 240.25 166.44 Q246.26 162.51 252.27 158.57 Q258.28 154.65 264.29 150.73 Q270.30 146.83 276.31 142.94 Q282.33 139.09 288.35 135.25 Q294.37 131.50 300.40 127.77 Q306.46 124.21 312.51 120.69 Q318.61 117.54 324.70 114.46 Q330.90 112.16 337.09 109.99 Q343.46 109.44 349.84 109.15 Q356.58 112.24 363.32 115.90 Q370.80 126.62 378.28 138.57 Q387.24 165.39 396.19 195.18 Q408.10 256.66 420.00 326.00" stroke="#00658f" stroke-width="3.5" stroke-linejoin="round" fill="none"/>
+<g transform="translate(349.84 109.15)" fill="#00658f">
+<circle r="6" stroke="#fff" stroke-width="2"/>
+<text y="-13" text-anchor="middle" font-weight="bold">16.94</text>
+</g>
+<path d="M0.00 326.00 Q1.13 325.25 2.26 324.50 Q8.32 320.47 14.39 316.44 Q20.46 312.41 26.53 308.38 Q32.60 304.35 38.68 300.33 Q44.77 296.30 50.86 292.27 Q56.98 288.23 63.10 284.20 Q69.27 280.14 75.45 276.09 Q81.74 271.99 88.04 267.91 Q94.56 263.73 101.08 259.59 Q108.06 255.28 115.05 251.05 Q122.95 246.51 130.86 242.14 Q140.60 237.27 150.35 232.80 Q163.79 227.60 177.22 223.52 Q198.02 218.82 218.83 217.58 Q254.38 218.05 289.93 230.27 Q354.96 256.66 420.00 326.00" stroke="#b74c12" stroke-dasharray="9 5" stroke-width="3.5" stroke-linejoin="round" fill="none"/>
+<g transform="translate(218.83 217.58)" fill="#b74c12">
+<circle r="6" stroke="#fff" stroke-width="2"/>
+<text y="-13" text-anchor="middle" font-weight="bold">8.47</text>
+</g>
+</g>
+</g></svg>
