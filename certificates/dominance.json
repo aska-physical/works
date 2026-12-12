@@ -1,0 +1,195 @@
+{
+  "a": 10,
+  "coefficients": {
+    "boundary": "432/390625",
+    "evaporation": "3/625",
+    "lattice": "18/15625",
+    "surface": "504/9765625",
+    "viscous": "1/500"
+  },
+  "pairs": [
+    {
+      "exponent": 1,
+      "higher": "evaporation",
+      "lower": "viscous",
+      "threshold": "4/25"
+    },
+    {
+      "exponent": 3,
+      "higher": "lattice",
+      "lower": "viscous",
+      "threshold": "36/15625"
+    },
+    {
+      "exponent": 4,
+      "higher": "boundary",
+      "lower": "viscous",
+      "threshold": "72/390625"
+    },
+    {
+      "exponent": 5,
+      "higher": "surface",
+      "lower": "viscous",
+      "threshold": "72/9765625"
+    },
+    {
+      "exponent": 2,
+      "higher": "lattice",
+      "lower": "evaporation",
+      "threshold": "9/625"
+    },
+    {
+      "exponent": 3,
+      "higher": "boundary",
+      "lower": "evaporation",
+      "threshold": "18/15625"
+    },
+    {
+      "exponent": 4,
+      "higher": "surface",
+      "lower": "evaporation",
+      "threshold": "18/390625"
+    },
+    {
+      "exponent": 1,
+      "higher": "boundary",
+      "lower": "lattice",
+      "threshold": "2/25"
+    },
+    {
+      "exponent": 2,
+      "higher": "surface",
+      "lower": "lattice",
+      "threshold": "2/625"
+    },
+    {
+      "exponent": 1,
+      "higher": "surface",
+      "lower": "boundary",
+      "threshold": "1/25"
+    }
+  ],
+  "probes": [
+    {
+      "leaders": [
+        "surface"
+      ],
+      "rates": {
+        "boundary": "144/25",
+        "evaporation": "1/25",
+        "lattice": "36/25",
+        "surface": "288/25",
+        "viscous": "1/200"
+      },
+      "y": "1/50"
+    },
+    {
+      "leaders": [
+        "boundary",
+        "surface"
+      ],
+      "rates": {
+        "boundary": "9/50",
+        "evaporation": "1/100",
+        "lattice": "9/100",
+        "surface": "9/50",
+        "viscous": "1/400"
+      },
+      "y": "1/25"
+    },
+    {
+      "leaders": [
+        "boundary"
+      ],
+      "rates": {
+        "boundary": "16/675",
+        "evaporation": "1/225",
+        "lattice": "4/225",
+        "surface": "32/2025",
+        "viscous": "1/600"
+      },
+      "y": "3/50"
+    },
+    {
+      "leaders": [
+        "lattice",
+        "boundary"
+      ],
+      "rates": {
+        "boundary": "9/1600",
+        "evaporation": "1/400",
+        "lattice": "9/1600",
+        "surface": "9/3200",
+        "viscous": "1/800"
+      },
+      "y": "2/25"
+    },
+    {
+      "leaders": [
+        "lattice"
+      ],
+      "rates": {
+        "boundary": "144/78125",
+        "evaporation": "1/625",
+        "lattice": "36/15625",
+        "surface": "288/390625",
+        "viscous": "1/1000"
+      },
+      "y": "1/10"
+    },
+    {
+      "leaders": [
+        "evaporation",
+        "lattice"
+      ],
+      "rates": {
+        "boundary": "1/1350",
+        "evaporation": "1/900",
+        "lattice": "1/900",
+        "surface": "1/4050",
+        "viscous": "1/1200"
+      },
+      "y": "3/25"
+    },
+    {
+      "leaders": [
+        "evaporation"
+      ],
+      "rates": {
+        "boundary": "144/420175",
+        "evaporation": "1/1225",
+        "lattice": "36/60025",
+        "surface": "288/2941225",
+        "viscous": "1/1400"
+      },
+      "y": "7/50"
+    },
+    {
+      "leaders": [
+        "viscous",
+        "evaporation"
+      ],
+      "rates": {
+        "boundary": "9/51200",
+        "evaporation": "1/1600",
+        "lattice": "9/25600",
+        "surface": "9/204800",
+        "viscous": "1/1600"
+      },
+      "y": "4/25"
+    },
+    {
+      "leaders": [
+        "viscous"
+      ],
+      "rates": {
+        "boundary": "16/164025",
+        "evaporation": "1/2025",
+        "lattice": "4/18225",
+        "surface": "32/1476225",
+        "viscous": "1/1800"
+      },
+      "y": "9/50"
+    }
+  ]
+}
