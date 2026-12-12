@@ -1,0 +1,208 @@
+[
+  {
+    "enclosure": [
+      "1570796326794896619/500000000000000000",
+      "3141592653589793239/1000000000000000000"
+    ],
+    "kind": "theorem",
+    "machin": [
+      "6718758133902934949214239962785319167504959092029518092/2138647136899061028079661453666179440915584564208984375",
+      "2940581455989450004908274733846944242484900637124736/936016148570167288772807484841905534267425537109375"
+    ],
+    "name": "Rational enclosure of pi",
+    "native_enclosure": [
+      "103993/33102",
+      "104348/33215"
+    ],
+    "surrogate": "355/113"
+  },
+  {
+    "efficiency": "4/5",
+    "heat_J_m": "600000",
+    "isotherms": [
+      {
+        "critical_C": 500,
+        "pi_distance_m": "8/105"
+      },
+      {
+        "critical_C": 650,
+        "pi_distance_m": "2/35"
+      },
+      {
+        "critical_C": 800,
+        "pi_distance_m": "8/175"
+      }
+    ],
+    "k_W_m_K": 35,
+    "kind": "theorem",
+    "name": "Trailing centreline and inverse isotherm",
+    "net_W": "2400",
+    "power_W": 3000,
+    "preheat_C": 50,
+    "samples": [
+      {
+        "pi_rise_K": "48000/7",
+        "r_m": "1/200",
+        "sum_m": "0",
+        "xi_m": "-1/200"
+      },
+      {
+        "pi_rise_K": "24000/7",
+        "r_m": "1/100",
+        "sum_m": "0",
+        "xi_m": "-1/100"
+      },
+      {
+        "pi_rise_K": "12000/7",
+        "r_m": "1/50",
+        "sum_m": "0",
+        "xi_m": "-1/50"
+      }
+    ],
+    "speed_m_s": "1/250"
+  },
+  {
+    "crossings": [
+      {
+        "critical_C": 500,
+        "pi_time_s": "400/21",
+        "rate_over_pi": "189/8"
+      },
+      {
+        "critical_C": 650,
+        "pi_time_s": "100/7",
+        "rate_over_pi": "42"
+      },
+      {
+        "critical_C": 800,
+        "pi_time_s": "80/7",
+        "rate_over_pi": "525/8"
+      }
+    ],
+    "kind": "theorem",
+    "name": "Centreline cooling at a crossing"
+  },
+  {
+    "kind": "theorem",
+    "name": "Time from 800 to 500 degrees",
+    "trials": [
+      {
+        "enclosure_s": [
+          "160000000000000000000/65973445725385658019",
+          "80000000000000000000/32986722862692828999"
+        ],
+        "inside": false,
+        "pi_t85_s": "160/21",
+        "preheat_C": 50
+      },
+      {
+        "enclosure_s": [
+          "100000000000000000000/21991148575128552673",
+          "50000000000000000000/10995574287564276333"
+        ],
+        "inside": true,
+        "pi_t85_s": "100/7",
+        "preheat_C": 200
+      },
+      {
+        "enclosure_s": [
+          "800000000000000000000/65973445725385658019",
+          "400000000000000000000/32986722862692828999"
+        ],
+        "inside": false,
+        "pi_t85_s": "800/21",
+        "preheat_C": 350
+      }
+    ],
+    "window_s": [
+      3,
+      8
+    ]
+  },
+  {
+    "critical_C": 800,
+    "kind": "theorem",
+    "name": "Quadratic preheat reduction",
+    "trials": [
+      {
+        "preheat_C": 50,
+        "rate_over_pi": "525/8",
+        "ratio": "1",
+        "rise_K": "750"
+      },
+      {
+        "preheat_C": 200,
+        "rate_over_pi": "42",
+        "ratio": "16/25",
+        "rise_K": "600"
+      },
+      {
+        "preheat_C": 350,
+        "rate_over_pi": "189/8",
+        "ratio": "9/25",
+        "rise_K": "450"
+      }
+    ]
+  },
+  {
+    "critical_C": 800,
+    "kind": "theorem",
+    "limit_K_s": 150,
+    "name": "Heat input and the cooling limit",
+    "trials": [
+      {
+        "comparison": "above",
+        "critical_heat_over_pi": "262500",
+        "heat_J_m": "600000",
+        "preheat_C": 50,
+        "rate_over_pi": "525/8",
+        "speed_m_s": "1/250"
+      },
+      {
+        "comparison": "below",
+        "critical_heat_over_pi": "168000",
+        "heat_J_m": "600000",
+        "preheat_C": 200,
+        "rate_over_pi": "42",
+        "speed_m_s": "1/250"
+      },
+      {
+        "comparison": "above",
+        "critical_heat_over_pi": "168000",
+        "heat_J_m": "400000",
+        "preheat_C": 200,
+        "rate_over_pi": "63",
+        "speed_m_s": "3/500"
+      }
+    ]
+  },
+  {
+    "capacity_J_m3_K": 4000000,
+    "critical_C": 575,
+    "critical_thickness_squared_m2": "1/2500",
+    "kind": "theorem",
+    "name": "Thickness and the two limiting rates",
+    "preheat_C": 200,
+    "thick_rate_over_pi": "525/32",
+    "trials": [
+      {
+        "sheet_rate_over_pi": "21/128",
+        "tau_squared": "1/100",
+        "thick_to_sheet": "100",
+        "thickness_m": "1/500"
+      },
+      {
+        "sheet_rate_over_pi": "525/32",
+        "tau_squared": "1",
+        "thick_to_sheet": "1",
+        "thickness_m": "1/50"
+      },
+      {
+        "sheet_rate_over_pi": "525/8",
+        "tau_squared": "4",
+        "thick_to_sheet": "1/4",
+        "thickness_m": "1/25"
+      }
+    ]
+  }
+]
