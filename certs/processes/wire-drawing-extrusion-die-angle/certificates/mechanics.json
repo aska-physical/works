@@ -1,0 +1,215 @@
+{
+  "back_pull": {
+    "B": "1",
+    "back": "1/4",
+    "free_maximum_reduction": "1/2",
+    "free_mean_pressure": "16/25",
+    "maximum_reduction": "3/7",
+    "mean_pressure": "87/200",
+    "obstruction": {
+      "area_ratio": "9/16",
+      "free_stress": "7/8",
+      "required_stress": "65/64"
+    },
+    "profile": [
+      {
+        "area_ratio": "1",
+        "free_pressure": "1",
+        "free_stress": "0",
+        "pressure": "3/4",
+        "stress": "1/4"
+      },
+      {
+        "area_ratio": "81/100",
+        "free_pressure": "31/50",
+        "free_stress": "19/50",
+        "pressure": "167/400",
+        "stress": "233/400"
+      },
+      {
+        "area_ratio": "16/25",
+        "free_pressure": "7/25",
+        "free_stress": "18/25",
+        "pressure": "3/25",
+        "stress": "22/25"
+      }
+    ]
+  },
+  "draft": {
+    "B": "1/2",
+    "flux": "200",
+    "passes": [
+      {
+        "back": "1/10",
+        "diameters": [
+          10,
+          9
+        ],
+        "draw": "39/100",
+        "exit_pressure": "61/100",
+        "lengths": [
+          "5",
+          "500/81"
+        ],
+        "power": "58",
+        "reduction": "19/100",
+        "speeds": [
+          "2",
+          "200/81"
+        ],
+        "work": "145"
+      },
+      {
+        "back": "39/100",
+        "diameters": [
+          9,
+          8
+        ],
+        "draw": "17/25",
+        "exit_pressure": "8/25",
+        "lengths": [
+          "500/81",
+          "125/16"
+        ],
+        "power": "58",
+        "reduction": "17/81",
+        "speeds": [
+          "200/81",
+          "25/8"
+        ],
+        "work": "145"
+      },
+      {
+        "back": "17/25",
+        "diameters": [
+          8,
+          7
+        ],
+        "draw": "97/100",
+        "exit_pressure": "3/100",
+        "lengths": [
+          "125/16",
+          "500/49"
+        ],
+        "power": "58",
+        "reduction": "15/64",
+        "speeds": [
+          "25/8",
+          "200/49"
+        ],
+        "work": "145"
+      }
+    ],
+    "power": "174",
+    "reduction": "51/100",
+    "volume": "500",
+    "work": "435"
+  },
+  "extrusion": {
+    "B": "1/2",
+    "area_ratio": "4/9",
+    "constant_shear": "1/8",
+    "diameter": 10,
+    "die_pressure": "3/2",
+    "mu_container": "1/12",
+    "rows": [
+      {
+        "direct": "3/2",
+        "direct_exponential": [
+          "3/2",
+          "3/2"
+        ],
+        "indirect": "3/2",
+        "length": 0,
+        "length_ratio": "0"
+      },
+      {
+        "direct": "7/4",
+        "direct_exponential": [
+          "10508289723786588287359903979154601/5930050140694123855805688053760000",
+          "28908305030136904378527095846654307373/16313567937049534727321447835893760000"
+        ],
+        "indirect": "3/2",
+        "length": 5,
+        "length_ratio": "1/2"
+      },
+      {
+        "direct": "2",
+        "direct_exponential": [
+          "153753076114956111394055453/73445928755600716922880000",
+          "1469110642278405644370199853417/701775849259764850198118400000"
+        ],
+        "indirect": "3/2",
+        "length": 10,
+        "length_ratio": "1"
+      },
+      {
+        "direct": "5/2",
+        "direct_exponential": [
+          "63028858808271333913459/21573396736836453258750",
+          "5294424139894792048730567/1812165325894262073735000"
+        ],
+        "indirect": "3/2",
+        "length": 20,
+        "length_ratio": "2"
+      }
+    ]
+  },
+  "prescribed_strain": {
+    "friction_slope": "-1",
+    "gap_coefficients_ascending": [
+      "1/64",
+      "-1/4",
+      "1"
+    ],
+    "k": "1",
+    "minimum": {
+      "alpha": "1/8",
+      "friction": "1/8",
+      "homogeneous": "1/2",
+      "redundant": "1/8",
+      "total": "3/4"
+    },
+    "mu": "1/32",
+    "redundant_slope": "1",
+    "shallow": {
+      "alpha": "1/64",
+      "excess_over_minimum": "49/64",
+      "friction": "1",
+      "homogeneous": "1/2",
+      "redundant": "1/64",
+      "total": "97/64"
+    },
+    "steep": {
+      "alpha": "1/2",
+      "excess_over_minimum": "9/32",
+      "friction": "1/32",
+      "homogeneous": "1/2",
+      "redundant": "1/2",
+      "total": "33/32"
+    }
+  },
+  "wire": {
+    "diameters": [
+      9,
+      7
+    ],
+    "k": "1",
+    "minimum_work": [
+      "348752536988245413560619964303033396290673733/462975421225427484347990016000000000000000000",
+      "1011382357265911702011055340802035917274772481/1342628721553739704609171046400000000000000000"
+    ],
+    "mu": "1/32",
+    "optimum": [
+      "31332044067891411/250000000000000000",
+      "25065635254313129/200000000000000000"
+    ],
+    "reduction": "32/81",
+    "strain": [
+      "1525054220446990033557302283046277/3034155720542961561422987368857600",
+      "22113286196481355486580883144009029/43995257947872942640633316848435200"
+    ],
+    "terms": 14,
+    "z": "1/8"
+  }
+}
