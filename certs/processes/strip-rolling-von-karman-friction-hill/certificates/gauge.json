@@ -1,0 +1,47 @@
+[
+  {
+    "compliance": "21/788",
+    "draft": "4",
+    "elastic_pressure": "8",
+    "exit_gap": "1/2",
+    "length": "56",
+    "mean_pressure": "76/5",
+    "mu": "1/4",
+    "obstructed": true,
+    "quadratic_residual": "-10584/5",
+    "radius": "197",
+    "radius_update": "6571/5",
+    "threshold": "5/8",
+    "yield_pressure": "4"
+  },
+  {
+    "compliance": "21/788",
+    "draft": "4",
+    "elastic_pressure": "8",
+    "exit_gap": "5/8",
+    "length": "56",
+    "mean_pressure": "44/3",
+    "mu": "1/4",
+    "obstructed": true,
+    "quadratic_residual": "-1960",
+    "radius": "197",
+    "radius_update": "1275",
+    "threshold": "5/8",
+    "yield_pressure": "4"
+  },
+  {
+    "compliance": "21/788",
+    "draft": "4",
+    "elastic_pressure": "8",
+    "exit_gap": "5",
+    "length": "56",
+    "mean_pressure": "8",
+    "mu": "1/4",
+    "obstructed": false,
+    "quadratic_residual": "0",
+    "radius": "197",
+    "radius_update": "785",
+    "threshold": "5/8",
+    "yield_pressure": "4"
+  }
+]

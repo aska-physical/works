@@ -1,0 +1,20 @@
+{
+  "bits": {
+    "cosine": "3f7458cd",
+    "cosine2": "3f693966",
+    "diameter": "45d8f000",
+    "draft": "439e0000",
+    "drive": "3db634d8",
+    "margin": "33800000",
+    "mu": "3ea00000",
+    "mu2": "3dc80000",
+    "radius": "4558f000",
+    "ratio": "3d3a7334",
+    "sine2": "3db634d0"
+  },
+  "cleared_margin": -28,
+  "draft": 316,
+  "mu": "5/16",
+  "radius": 3471,
+  "rounded_margin": "1/16777216"
+}
