@@ -1,0 +1,899 @@
+[
+  {
+    "data": {
+      "identity_powers": [
+        -2,
+        1
+      ],
+      "settings": [
+        {
+          "dof_nm": "965000/8649",
+          "half_pitch_nm": "4825/93",
+          "k1": "1/4",
+          "k2": "1/2",
+          "na": "93/100",
+          "system": "dry DUV",
+          "wavelength_nm": "193"
+        },
+        {
+          "dof_nm": "386000/2883",
+          "half_pitch_nm": "1930/31",
+          "k1": "3/10",
+          "k2": "3/5",
+          "na": "93/100",
+          "system": "dry DUV",
+          "wavelength_nm": "193"
+        },
+        {
+          "dof_nm": "1930000/8649",
+          "half_pitch_nm": "9650/93",
+          "k1": "1/2",
+          "k2": "1",
+          "na": "93/100",
+          "system": "dry DUV",
+          "wavelength_nm": "193"
+        },
+        {
+          "dof_nm": "193/2",
+          "half_pitch_nm": "193/4",
+          "k1": "1/4",
+          "k2": "1/2",
+          "na": "1",
+          "system": "dry DUV ceiling",
+          "wavelength_nm": "193"
+        },
+        {
+          "dof_nm": "579/5",
+          "half_pitch_nm": "579/10",
+          "k1": "3/10",
+          "k2": "3/5",
+          "na": "1",
+          "system": "dry DUV ceiling",
+          "wavelength_nm": "193"
+        },
+        {
+          "dof_nm": "193",
+          "half_pitch_nm": "193/2",
+          "k1": "1/2",
+          "k2": "1",
+          "na": "1",
+          "system": "dry DUV ceiling",
+          "wavelength_nm": "193"
+        },
+        {
+          "dof_nm": "38600/729",
+          "half_pitch_nm": "965/27",
+          "k1": "1/4",
+          "k2": "1/2",
+          "na": "27/20",
+          "system": "immersion DUV",
+          "wavelength_nm": "193"
+        },
+        {
+          "dof_nm": "15440/243",
+          "half_pitch_nm": "386/9",
+          "k1": "3/10",
+          "k2": "3/5",
+          "na": "27/20",
+          "system": "immersion DUV",
+          "wavelength_nm": "193"
+        },
+        {
+          "dof_nm": "77200/729",
+          "half_pitch_nm": "1930/27",
+          "k1": "1/2",
+          "k2": "1",
+          "na": "27/20",
+          "system": "immersion DUV",
+          "wavelength_nm": "193"
+        },
+        {
+          "dof_nm": "7500/121",
+          "half_pitch_nm": "225/22",
+          "k1": "1/4",
+          "k2": "1/2",
+          "na": "33/100",
+          "system": "EUV",
+          "wavelength_nm": "27/2"
+        },
+        {
+          "dof_nm": "9000/121",
+          "half_pitch_nm": "135/11",
+          "k1": "3/10",
+          "k2": "3/5",
+          "na": "33/100",
+          "system": "EUV",
+          "wavelength_nm": "27/2"
+        },
+        {
+          "dof_nm": "15000/121",
+          "half_pitch_nm": "225/11",
+          "k1": "1/2",
+          "k2": "1",
+          "na": "33/100",
+          "system": "EUV",
+          "wavelength_nm": "27/2"
+        },
+        {
+          "dof_nm": "2700/121",
+          "half_pitch_nm": "135/22",
+          "k1": "1/4",
+          "k2": "1/2",
+          "na": "11/20",
+          "system": "high-NA EUV",
+          "wavelength_nm": "27/2"
+        },
+        {
+          "dof_nm": "3240/121",
+          "half_pitch_nm": "81/11",
+          "k1": "3/10",
+          "k2": "3/5",
+          "na": "11/20",
+          "system": "high-NA EUV",
+          "wavelength_nm": "27/2"
+        },
+        {
+          "dof_nm": "5400/121",
+          "half_pitch_nm": "135/11",
+          "k1": "1/2",
+          "k2": "1",
+          "na": "11/20",
+          "system": "high-NA EUV",
+          "wavelength_nm": "27/2"
+        }
+      ]
+    },
+    "kind": "theorem",
+    "name": "Quadratic loss of depth of focus"
+  },
+  {
+    "data": {
+      "full_pupil": [
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "intensity": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "mask": [
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "kind": "theorem",
+    "name": "Shifted mask orders and intensity differences"
+  },
+  {
+    "data": {
+      "forbidden_image": {
+        "contrast_denominator": [
+          0,
+          2
+        ],
+        "contrast_numerator": [
+          0,
+          0
+        ],
+        "intensity_support": [
+          0
+        ],
+        "maximum": [
+          0,
+          1
+        ],
+        "minimum": [
+          0,
+          1
+        ]
+      },
+      "minimum_k1": "1/4",
+      "samples": [
+        {
+          "forbidden": 1,
+          "k1": "1023/4096",
+          "pitch_nm": "53075/512",
+          "positive_order": "0",
+          "rectangular_mtf": "0",
+          "sigma": "0",
+          "system": "dry DUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "1/4",
+          "pitch_nm": "9650/93",
+          "positive_order": "0",
+          "rectangular_mtf": "0",
+          "sigma": "0",
+          "system": "dry DUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "1/2",
+          "pitch_nm": "19300/93",
+          "positive_order": "1",
+          "rectangular_mtf": "1/2",
+          "sigma": "0",
+          "system": "dry DUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "5/8",
+          "pitch_nm": "24125/93",
+          "positive_order": "1",
+          "rectangular_mtf": "3/5",
+          "sigma": "0",
+          "system": "dry DUV"
+        },
+        {
+          "forbidden": 1,
+          "k1": "1023/4096",
+          "pitch_nm": "53075/512",
+          "positive_order": "0",
+          "rectangular_mtf": "0",
+          "sigma": "1/2",
+          "system": "dry DUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "1/4",
+          "pitch_nm": "9650/93",
+          "positive_order": "0",
+          "rectangular_mtf": "0",
+          "sigma": "1/2",
+          "system": "dry DUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "1/3",
+          "pitch_nm": "38600/279",
+          "positive_order": "0",
+          "rectangular_mtf": "1/4",
+          "sigma": "1/2",
+          "system": "dry DUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "5/12",
+          "pitch_nm": "48250/279",
+          "positive_order": "3/10",
+          "rectangular_mtf": "2/5",
+          "sigma": "1/2",
+          "system": "dry DUV"
+        },
+        {
+          "forbidden": 1,
+          "k1": "1023/4096",
+          "pitch_nm": "53075/512",
+          "positive_order": "0",
+          "rectangular_mtf": "0",
+          "sigma": "1",
+          "system": "dry DUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "1/4",
+          "pitch_nm": "9650/93",
+          "positive_order": "0",
+          "rectangular_mtf": "0",
+          "sigma": "1",
+          "system": "dry DUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "5/16",
+          "pitch_nm": "24125/186",
+          "positive_order": "1/5",
+          "rectangular_mtf": "1/5",
+          "sigma": "1",
+          "system": "dry DUV"
+        },
+        {
+          "forbidden": 1,
+          "k1": "1023/4096",
+          "pitch_nm": "197439/2048",
+          "positive_order": "0",
+          "rectangular_mtf": "0",
+          "sigma": "0",
+          "system": "dry DUV ceiling"
+        },
+        {
+          "forbidden": 0,
+          "k1": "1/4",
+          "pitch_nm": "193/2",
+          "positive_order": "0",
+          "rectangular_mtf": "0",
+          "sigma": "0",
+          "system": "dry DUV ceiling"
+        },
+        {
+          "forbidden": 0,
+          "k1": "1/2",
+          "pitch_nm": "193",
+          "positive_order": "1",
+          "rectangular_mtf": "1/2",
+          "sigma": "0",
+          "system": "dry DUV ceiling"
+        },
+        {
+          "forbidden": 0,
+          "k1": "5/8",
+          "pitch_nm": "965/4",
+          "positive_order": "1",
+          "rectangular_mtf": "3/5",
+          "sigma": "0",
+          "system": "dry DUV ceiling"
+        },
+        {
+          "forbidden": 1,
+          "k1": "1023/4096",
+          "pitch_nm": "197439/2048",
+          "positive_order": "0",
+          "rectangular_mtf": "0",
+          "sigma": "1/2",
+          "system": "dry DUV ceiling"
+        },
+        {
+          "forbidden": 0,
+          "k1": "1/4",
+          "pitch_nm": "193/2",
+          "positive_order": "0",
+          "rectangular_mtf": "0",
+          "sigma": "1/2",
+          "system": "dry DUV ceiling"
+        },
+        {
+          "forbidden": 0,
+          "k1": "1/3",
+          "pitch_nm": "386/3",
+          "positive_order": "0",
+          "rectangular_mtf": "1/4",
+          "sigma": "1/2",
+          "system": "dry DUV ceiling"
+        },
+        {
+          "forbidden": 0,
+          "k1": "5/12",
+          "pitch_nm": "965/6",
+          "positive_order": "3/10",
+          "rectangular_mtf": "2/5",
+          "sigma": "1/2",
+          "system": "dry DUV ceiling"
+        },
+        {
+          "forbidden": 1,
+          "k1": "1023/4096",
+          "pitch_nm": "197439/2048",
+          "positive_order": "0",
+          "rectangular_mtf": "0",
+          "sigma": "1",
+          "system": "dry DUV ceiling"
+        },
+        {
+          "forbidden": 0,
+          "k1": "1/4",
+          "pitch_nm": "193/2",
+          "positive_order": "0",
+          "rectangular_mtf": "0",
+          "sigma": "1",
+          "system": "dry DUV ceiling"
+        },
+        {
+          "forbidden": 0,
+          "k1": "5/16",
+          "pitch_nm": "965/8",
+          "positive_order": "1/5",
+          "rectangular_mtf": "1/5",
+          "sigma": "1",
+          "system": "dry DUV ceiling"
+        },
+        {
+          "forbidden": 1,
+          "k1": "1023/4096",
+          "pitch_nm": "329065/4608",
+          "positive_order": "0",
+          "rectangular_mtf": "0",
+          "sigma": "0",
+          "system": "immersion DUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "1/4",
+          "pitch_nm": "1930/27",
+          "positive_order": "0",
+          "rectangular_mtf": "0",
+          "sigma": "0",
+          "system": "immersion DUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "1/2",
+          "pitch_nm": "3860/27",
+          "positive_order": "1",
+          "rectangular_mtf": "1/2",
+          "sigma": "0",
+          "system": "immersion DUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "5/8",
+          "pitch_nm": "4825/27",
+          "positive_order": "1",
+          "rectangular_mtf": "3/5",
+          "sigma": "0",
+          "system": "immersion DUV"
+        },
+        {
+          "forbidden": 1,
+          "k1": "1023/4096",
+          "pitch_nm": "329065/4608",
+          "positive_order": "0",
+          "rectangular_mtf": "0",
+          "sigma": "1/2",
+          "system": "immersion DUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "1/4",
+          "pitch_nm": "1930/27",
+          "positive_order": "0",
+          "rectangular_mtf": "0",
+          "sigma": "1/2",
+          "system": "immersion DUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "1/3",
+          "pitch_nm": "7720/81",
+          "positive_order": "0",
+          "rectangular_mtf": "1/4",
+          "sigma": "1/2",
+          "system": "immersion DUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "5/12",
+          "pitch_nm": "9650/81",
+          "positive_order": "3/10",
+          "rectangular_mtf": "2/5",
+          "sigma": "1/2",
+          "system": "immersion DUV"
+        },
+        {
+          "forbidden": 1,
+          "k1": "1023/4096",
+          "pitch_nm": "329065/4608",
+          "positive_order": "0",
+          "rectangular_mtf": "0",
+          "sigma": "1",
+          "system": "immersion DUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "1/4",
+          "pitch_nm": "1930/27",
+          "positive_order": "0",
+          "rectangular_mtf": "0",
+          "sigma": "1",
+          "system": "immersion DUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "5/16",
+          "pitch_nm": "4825/54",
+          "positive_order": "1/5",
+          "rectangular_mtf": "1/5",
+          "sigma": "1",
+          "system": "immersion DUV"
+        },
+        {
+          "forbidden": 1,
+          "k1": "1023/4096",
+          "pitch_nm": "20925/1024",
+          "positive_order": "0",
+          "rectangular_mtf": "0",
+          "sigma": "0",
+          "system": "EUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "1/4",
+          "pitch_nm": "225/11",
+          "positive_order": "0",
+          "rectangular_mtf": "0",
+          "sigma": "0",
+          "system": "EUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "1/2",
+          "pitch_nm": "450/11",
+          "positive_order": "1",
+          "rectangular_mtf": "1/2",
+          "sigma": "0",
+          "system": "EUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "5/8",
+          "pitch_nm": "1125/22",
+          "positive_order": "1",
+          "rectangular_mtf": "3/5",
+          "sigma": "0",
+          "system": "EUV"
+        },
+        {
+          "forbidden": 1,
+          "k1": "1023/4096",
+          "pitch_nm": "20925/1024",
+          "positive_order": "0",
+          "rectangular_mtf": "0",
+          "sigma": "1/2",
+          "system": "EUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "1/4",
+          "pitch_nm": "225/11",
+          "positive_order": "0",
+          "rectangular_mtf": "0",
+          "sigma": "1/2",
+          "system": "EUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "1/3",
+          "pitch_nm": "300/11",
+          "positive_order": "0",
+          "rectangular_mtf": "1/4",
+          "sigma": "1/2",
+          "system": "EUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "5/12",
+          "pitch_nm": "375/11",
+          "positive_order": "3/10",
+          "rectangular_mtf": "2/5",
+          "sigma": "1/2",
+          "system": "EUV"
+        },
+        {
+          "forbidden": 1,
+          "k1": "1023/4096",
+          "pitch_nm": "20925/1024",
+          "positive_order": "0",
+          "rectangular_mtf": "0",
+          "sigma": "1",
+          "system": "EUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "1/4",
+          "pitch_nm": "225/11",
+          "positive_order": "0",
+          "rectangular_mtf": "0",
+          "sigma": "1",
+          "system": "EUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "5/16",
+          "pitch_nm": "1125/44",
+          "positive_order": "1/5",
+          "rectangular_mtf": "1/5",
+          "sigma": "1",
+          "system": "EUV"
+        },
+        {
+          "forbidden": 1,
+          "k1": "1023/4096",
+          "pitch_nm": "12555/1024",
+          "positive_order": "0",
+          "rectangular_mtf": "0",
+          "sigma": "0",
+          "system": "high-NA EUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "1/4",
+          "pitch_nm": "135/11",
+          "positive_order": "0",
+          "rectangular_mtf": "0",
+          "sigma": "0",
+          "system": "high-NA EUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "1/2",
+          "pitch_nm": "270/11",
+          "positive_order": "1",
+          "rectangular_mtf": "1/2",
+          "sigma": "0",
+          "system": "high-NA EUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "5/8",
+          "pitch_nm": "675/22",
+          "positive_order": "1",
+          "rectangular_mtf": "3/5",
+          "sigma": "0",
+          "system": "high-NA EUV"
+        },
+        {
+          "forbidden": 1,
+          "k1": "1023/4096",
+          "pitch_nm": "12555/1024",
+          "positive_order": "0",
+          "rectangular_mtf": "0",
+          "sigma": "1/2",
+          "system": "high-NA EUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "1/4",
+          "pitch_nm": "135/11",
+          "positive_order": "0",
+          "rectangular_mtf": "0",
+          "sigma": "1/2",
+          "system": "high-NA EUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "1/3",
+          "pitch_nm": "180/11",
+          "positive_order": "0",
+          "rectangular_mtf": "1/4",
+          "sigma": "1/2",
+          "system": "high-NA EUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "5/12",
+          "pitch_nm": "225/11",
+          "positive_order": "3/10",
+          "rectangular_mtf": "2/5",
+          "sigma": "1/2",
+          "system": "high-NA EUV"
+        },
+        {
+          "forbidden": 1,
+          "k1": "1023/4096",
+          "pitch_nm": "12555/1024",
+          "positive_order": "0",
+          "rectangular_mtf": "0",
+          "sigma": "1",
+          "system": "high-NA EUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "1/4",
+          "pitch_nm": "135/11",
+          "positive_order": "0",
+          "rectangular_mtf": "0",
+          "sigma": "1",
+          "system": "high-NA EUV"
+        },
+        {
+          "forbidden": 0,
+          "k1": "5/16",
+          "pitch_nm": "675/44",
+          "positive_order": "1/5",
+          "rectangular_mtf": "1/5",
+          "sigma": "1",
+          "system": "high-NA EUV"
+        }
+      ]
+    },
+    "kind": "theorem",
+    "name": "No dense modulation below quarter-wave half-pitch"
+  },
+  {
+    "data": {
+      "rays": [
+        {
+          "layers": [
+            {
+              "index": "39/25",
+              "normal_squared": "6111/10000",
+              "required_sine": "45/52",
+              "status": "forward"
+            },
+            {
+              "index": "36/25",
+              "normal_squared": "2511/10000",
+              "required_sine": "15/16",
+              "status": "forward"
+            },
+            {
+              "index": "17/10",
+              "normal_squared": "427/400",
+              "required_sine": "27/34",
+              "status": "forward"
+            }
+          ],
+          "na": "27/20"
+        },
+        {
+          "layers": [
+            {
+              "index": "39/25",
+              "normal_squared": "15687/10000",
+              "required_sine": "31/52",
+              "status": "forward"
+            },
+            {
+              "index": "1",
+              "normal_squared": "1351/10000",
+              "required_sine": "93/100",
+              "status": "forward"
+            },
+            {
+              "index": "17/10",
+              "normal_squared": "20251/10000",
+              "required_sine": "93/170",
+              "status": "forward"
+            }
+          ],
+          "na": "93/100"
+        },
+        {
+          "layers": [
+            {
+              "index": "39/25",
+              "normal_squared": "896/625",
+              "required_sine": "25/39",
+              "status": "forward"
+            },
+            {
+              "index": "1",
+              "normal_squared": "0",
+              "required_sine": "1",
+              "status": "grazing"
+            }
+          ],
+          "na": "1"
+        },
+        {
+          "layers": [
+            {
+              "index": "39/25",
+              "normal_squared": "6111/10000",
+              "required_sine": "45/52",
+              "status": "forward"
+            },
+            {
+              "index": "27/20",
+              "normal_squared": "0",
+              "required_sine": "1",
+              "status": "grazing"
+            }
+          ],
+          "na": "27/20"
+        },
+        {
+          "layers": [
+            {
+              "index": "39/25",
+              "normal_squared": "6111/10000",
+              "required_sine": "45/52",
+              "status": "forward"
+            },
+            {
+              "index": "36/25",
+              "normal_squared": "2511/10000",
+              "required_sine": "15/16",
+              "status": "forward"
+            },
+            {
+              "index": "27/20",
+              "normal_squared": "0",
+              "required_sine": "1",
+              "status": "grazing"
+            }
+          ],
+          "na": "27/20"
+        }
+      ]
+    },
+    "kind": "theorem",
+    "name": "Tangential refraction invariant"
+  },
+  {
+    "data": {
+      "rays": [
+        {
+          "layers": [
+            {
+              "index": "39/25",
+              "normal_squared": "6111/10000",
+              "required_sine": "45/52",
+              "status": "forward"
+            },
+            {
+              "index": "36/25",
+              "normal_squared": "2511/10000",
+              "required_sine": "15/16",
+              "status": "forward"
+            },
+            {
+              "index": "13/10",
+              "normal_squared": "-53/400",
+              "required_sine": "27/26",
+              "status": "evanescent"
+            }
+          ],
+          "na": "27/20"
+        },
+        {
+          "layers": [
+            {
+              "index": "39/25",
+              "normal_squared": "6111/10000",
+              "required_sine": "45/52",
+              "status": "forward"
+            },
+            {
+              "index": "1",
+              "normal_squared": "-329/400",
+              "required_sine": "27/20",
+              "status": "evanescent"
+            }
+          ],
+          "na": "27/20"
+        }
+      ]
+    },
+    "kind": "counterexample",
+    "name": "Immersion alone cannot transmit into a low-index resist"
+  }
+]
