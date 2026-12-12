@@ -1,0 +1,6 @@
+{"bulk":"10","high":"-83/795","kind":"counterexample","low":"878/795","name":"Pb–Sn","single_phase":"Pb-rich"}
+{"bulk":"99","high":"269/265","kind":"counterexample","low":"-4/265","name":"Pb–Sn","single_phase":"Sn-rich"}
+{"bulk":"1","high":"-65/9818","kind":"counterexample","low":"9883/9818","name":"Al–Si","single_phase":"Al-rich"}
+{"bulk":"999/10","high":"9825/9818","kind":"counterexample","low":"-7/9818","name":"Al–Si","single_phase":"Si-rich"}
+{"bulk":"2","high":"-7/228","kind":"counterexample","low":"235/228","name":"Fe–Fe₃C eutectic","single_phase":"austenite"}
+{"bulk":"1/100","high":"-2/1113","kind":"counterexample","low":"1115/1113","name":"Fe–Fe₃C eutectoid","single_phase":"ferrite"}

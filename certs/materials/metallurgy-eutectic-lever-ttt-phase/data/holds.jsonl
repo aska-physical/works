@@ -1,0 +1,5 @@
+{"bulk":"19/25","finish_s":60,"pearlite_max":0,"pearlite_min":0,"seconds":"1","start_s":5,"temperature_C":650}
+{"bulk":"19/25","finish_s":60,"pearlite_max":0,"pearlite_min":0,"seconds":"5","start_s":5,"temperature_C":650}
+{"bulk":"19/25","finish_s":60,"pearlite_max":1,"pearlite_min":0,"seconds":"25/2","start_s":5,"temperature_C":650}
+{"bulk":"19/25","finish_s":60,"pearlite_max":1,"pearlite_min":1,"seconds":"60","start_s":5,"temperature_C":650}
+{"bulk":"19/25","finish_s":60,"pearlite_max":1,"pearlite_min":1,"seconds":"90","start_s":5,"temperature_C":650}
