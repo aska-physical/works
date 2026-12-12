@@ -1,0 +1,12 @@
+{"anode_resistance":"596/273","equilibrium":"150","exchange_amps":10,"last_mA":38369,"soc":"1/4","temperature":273,"thermal_voltage":"70161/2980","u_lower":"17531906355/4294967296","u_upper":"4382976589/1073741824"}
+{"anode_resistance":"2","equilibrium":"150","exchange_amps":10,"last_mA":38672,"soc":"1/4","temperature":298,"thermal_voltage":"257/10","u_lower":"8827192765/2147483648","u_upper":"17654385531/4294967296"}
+{"anode_resistance":"596/313","equilibrium":"150","exchange_amps":10,"last_mA":38687,"soc":"1/4","temperature":313,"thermal_voltage":"80441/2980","u_lower":"17660757491/4294967296","u_upper":"4415189373/1073741824"}
+{"anode_resistance":"596/273","equilibrium":"120","exchange_amps":10,"last_mA":29498,"soc":"1/2","temperature":273,"thermal_voltage":"70161/2980","u_lower":"13988263161/4294967296","u_upper":"6994131581/2147483648"}
+{"anode_resistance":"2","equilibrium":"120","exchange_amps":10,"last_mA":29588,"soc":"1/2","temperature":298,"thermal_voltage":"257/10","u_lower":"7011877909/2147483648","u_upper":"14023755819/4294967296"}
+{"anode_resistance":"596/313","equilibrium":"120","exchange_amps":10,"last_mA":29522,"soc":"1/2","temperature":313,"thermal_voltage":"80441/2980","u_lower":"13997844957/4294967296","u_upper":"6998922479/2147483648"}
+{"anode_resistance":"596/273","equilibrium":"90","exchange_amps":10,"last_mA":21265,"soc":"3/4","temperature":273,"thermal_voltage":"70161/2980","u_lower":"2708920127/1073741824","u_upper":"10835680509/4294967296"}
+{"anode_resistance":"2","equilibrium":"90","exchange_amps":10,"last_mA":21239,"soc":"3/4","temperature":298,"thermal_voltage":"257/10","u_lower":"2706559329/1073741824","u_upper":"10826237317/4294967296"}
+{"anode_resistance":"596/313","equilibrium":"90","exchange_amps":10,"last_mA":21144,"soc":"3/4","temperature":313,"thermal_voltage":"80441/2980","u_lower":"10791064681/4294967296","u_upper":"5395532341/2147483648"}
+{"anode_resistance":"596/273","equilibrium":"60","exchange_amps":10,"last_mA":13685,"soc":"1","temperature":273,"thermal_voltage":"70161/2980","u_lower":"8143066665/4294967296","u_upper":"4071533333/2147483648"}
+{"anode_resistance":"2","equilibrium":"60","exchange_amps":10,"last_mA":13624,"soc":"1","temperature":298,"thermal_voltage":"257/10","u_lower":"4061265019/2147483648","u_upper":"8122530039/4294967296"}
+{"anode_resistance":"596/313","equilibrium":"60","exchange_amps":10,"last_mA":13541,"soc":"1","temperature":313,"thermal_voltage":"80441/2980","u_lower":"2023685529/1073741824","u_upper":"8094742117/4294967296"}
