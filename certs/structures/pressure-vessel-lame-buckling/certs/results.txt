@@ -1,0 +1,18 @@
+10 theorems verified
+  Lamé equilibrium and both boundary tractions
+  Constant radial plus hoop stress and uniform axial strain
+  Closed-end Tresca and squared von Mises reductions
+  Inner-wall hoop maximum under internal pressure alone
+  Strict thin-wall underprediction of hoop and Tresca stresses
+  Infinite-wall Tresca and von Mises pressure ceilings
+  Strict rational enclosure of pi squared
+  Four end conditions and sixteenfold Euler load separation
+  Squared critical slenderness and short-column yield obstruction
+  First-yield capacity loss under equal end eccentricities
+6 counterexamples verified against the following claims
+  A thin-wall pass ensures a positive bore Tresca margin
+  The hoop correction is internal pressure times a/(a+b)
+  Hoop stress always peaks at the bore, even under greater external pressure
+  Euler stress is attainable for a short elastic column
+  Concentric first-yield capacity survives eccentric loading
+  Binary32 subtraction of squares is as accurate as the factored product
