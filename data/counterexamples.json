@@ -1,0 +1,64 @@
+{
+  "binary32_preserves_charge": {
+    "after_crossing_word": 1056964616,
+    "before_crossing_word": 1056964592,
+    "capacity_uAs": 3600000000,
+    "charge_per_step_uAs": 1800,
+    "crossing_step": 61681,
+    "crossing_word": 1056964608,
+    "drift": "-5013/10485760",
+    "exact_soc": "83/160",
+    "final_charge_uAs": 1867500000,
+    "final_word": 1057271160,
+    "increment_word": 889599933,
+    "rounded_soc": "1086895/2097152",
+    "start_soc": "15/32",
+    "steps": 100000
+  },
+  "finite_drive_always_dissipates": {
+    "current": 0,
+    "j0": 0,
+    "u": 3
+  },
+  "full_transfer_always_fits": {
+    "negative": 2900,
+    "positive": 3000,
+    "surplus": 100
+  },
+  "half_round_trip_at_peak": {
+    "amps": 20,
+    "discharge": "1/2",
+    "energy": "1/3",
+    "ocv": 4,
+    "resistance": "1/10"
+  },
+  "odd_for_every_alpha": {
+    "alpha": "2/3",
+    "forward": "7/2",
+    "match_lower": 3,
+    "match_upper": 4,
+    "reverse": "-7/4",
+    "z": 2
+  },
+  "positive_output_implies_thermal_margin": {
+    "amps": 10,
+    "cooling": 9,
+    "heat": 10,
+    "ocv": 4,
+    "resistance": "1/10"
+  },
+  "square_time_implies_rational_thickness": {
+    "initial": 1,
+    "k": 1,
+    "square": 3,
+    "time": 1
+  },
+  "wall_is_admissible": {
+    "above_margin": -3,
+    "above_wall": 31,
+    "at_wall": 30,
+    "equilibrium": 120,
+    "loss": 30,
+    "resistance": 3
+  }
+}
