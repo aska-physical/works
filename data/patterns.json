@@ -1,0 +1,537 @@
+[
+  {
+    "data": {
+      "alternating": {
+        "contrast": "1",
+        "extrema": [
+          0,
+          16
+        ],
+        "field": [
+          0,
+          2,
+          0,
+          2,
+          0
+        ],
+        "intensity_coefficients": [
+          8,
+          0,
+          4
+        ],
+        "pair_factors": [
+          0,
+          2,
+          0,
+          2,
+          0
+        ],
+        "slot_signs": [
+          1,
+          -1
+        ]
+      },
+      "binary": {
+        "contrast": "0",
+        "extrema": [
+          4,
+          4
+        ],
+        "field": [
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        "intensity_coefficients": [
+          4,
+          0,
+          0
+        ],
+        "pair_factors": [
+          2,
+          0,
+          2,
+          0,
+          2
+        ],
+        "slot_signs": [
+          1,
+          1
+        ]
+      },
+      "frequencies": [
+        "-1/80",
+        "-1/160",
+        "0",
+        "1/160",
+        "1/80"
+      ],
+      "na": "27/20",
+      "orders": [
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ],
+      "pitch": 80,
+      "pupil": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "slot_width": 40,
+      "wavelength": 193
+    },
+    "kind": "theorem",
+    "name": "Alternating phase restores coherent contrast"
+  },
+  {
+    "data": {
+      "census": [
+        {
+          "bipartite": 1,
+          "obstructed": 0,
+          "vertices": 1
+        },
+        {
+          "bipartite": 2,
+          "obstructed": 0,
+          "vertices": 2
+        },
+        {
+          "bipartite": 7,
+          "obstructed": 1,
+          "vertices": 3
+        },
+        {
+          "bipartite": 41,
+          "obstructed": 23,
+          "vertices": 4
+        },
+        {
+          "bipartite": 376,
+          "obstructed": 648,
+          "vertices": 5
+        }
+      ],
+      "grating": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "rectangles": [
+          [
+            0,
+            0,
+            40,
+            500
+          ],
+          [
+            80,
+            0,
+            120,
+            500
+          ],
+          [
+            160,
+            0,
+            200,
+            500
+          ],
+          [
+            240,
+            0,
+            280,
+            500
+          ],
+          [
+            320,
+            0,
+            360,
+            500
+          ],
+          [
+            400,
+            0,
+            440,
+            500
+          ],
+          [
+            480,
+            0,
+            520,
+            500
+          ],
+          [
+            560,
+            0,
+            600,
+            500
+          ]
+        ],
+        "spacing": 120,
+        "witness": {
+          "colours": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "kind": "theorem",
+    "name": "Two-mask spacing and bipartite graphs"
+  },
+  {
+    "data": {
+      "mandrels": [
+        [
+          40,
+          80
+        ],
+        [
+          200,
+          240
+        ],
+        [
+          360,
+          400
+        ],
+        [
+          520,
+          560
+        ]
+      ],
+      "pitch": 160,
+      "spacer_pitch": 80,
+      "spacers": [
+        [
+          0,
+          40
+        ],
+        [
+          80,
+          120
+        ],
+        [
+          160,
+          200
+        ],
+        [
+          240,
+          280
+        ],
+        [
+          320,
+          360
+        ],
+        [
+          400,
+          440
+        ],
+        [
+          480,
+          520
+        ],
+        [
+          560,
+          600
+        ]
+      ],
+      "thickness": 40,
+      "width": 40
+    },
+    "kind": "theorem",
+    "name": "Uniform spacer pitch after mandrel removal"
+  },
+  {
+    "data": {
+      "stitched": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "rectangles": [
+          [
+            -18,
+            -70,
+            1,
+            0
+          ],
+          [
+            -1,
+            -70,
+            18,
+            0
+          ],
+          [
+            -82,
+            19,
+            -9,
+            31
+          ],
+          [
+            9,
+            19,
+            82,
+            31
+          ]
+        ],
+        "spacing": 20,
+        "witness": {
+          "colours": [
+            0,
+            1,
+            1,
+            0
+          ]
+        }
+      },
+      "whole": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "rectangles": [
+          [
+            -18,
+            -70,
+            18,
+            0
+          ],
+          [
+            -82,
+            19,
+            -9,
+            31
+          ],
+          [
+            9,
+            19,
+            82,
+            31
+          ]
+        ],
+        "spacing": 20,
+        "witness": {
+          "odd_cycle": [
+            1,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "kind": "counterexample",
+    "name": "Three-feature T-junction conflict"
+  },
+  {
+    "data": {
+      "stitched": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "rectangles": [
+          [
+            -18,
+            -70,
+            1,
+            0
+          ],
+          [
+            -1,
+            -70,
+            18,
+            0
+          ],
+          [
+            -28,
+            18,
+            -11,
+            26
+          ],
+          [
+            -82,
+            36,
+            -9,
+            48
+          ],
+          [
+            9,
+            36,
+            82,
+            48
+          ],
+          [
+            11,
+            18,
+            28,
+            26
+          ]
+        ],
+        "spacing": 20,
+        "witness": {
+          "colours": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        }
+      },
+      "whole": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "rectangles": [
+          [
+            -18,
+            -70,
+            18,
+            0
+          ],
+          [
+            -28,
+            18,
+            -11,
+            26
+          ],
+          [
+            -82,
+            36,
+            -9,
+            48
+          ],
+          [
+            9,
+            36,
+            82,
+            48
+          ],
+          [
+            11,
+            18,
+            28,
+            26
+          ]
+        ],
+        "spacing": 20,
+        "witness": {
+          "odd_cycle": [
+            2,
+            1,
+            0,
+            4,
+            3
+          ]
+        }
+      }
+    },
+    "kind": "counterexample",
+    "name": "Five-feature T-junction conflict"
+  }
+]
