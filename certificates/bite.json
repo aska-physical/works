@@ -1,0 +1,100 @@
+[
+  {
+    "cosine": "9/10",
+    "draft": "1",
+    "geometric_max": [
+      "2",
+      "2"
+    ],
+    "margin": "425/16",
+    "mu": "3/4",
+    "radius": "5",
+    "self_entry": true,
+    "small_angle_max": "45/16",
+    "tangent2": "19/81"
+  },
+  {
+    "cosine": "4/5",
+    "draft": "2",
+    "geometric_max": [
+      "2",
+      "2"
+    ],
+    "margin": "0",
+    "mu": "3/4",
+    "radius": "5",
+    "self_entry": true,
+    "small_angle_max": "45/16",
+    "tangent2": "9/16"
+  },
+  {
+    "cosine": "3/4",
+    "draft": "5/2",
+    "geometric_max": [
+      "2",
+      "2"
+    ],
+    "margin": "-775/64",
+    "mu": "3/4",
+    "radius": "5",
+    "self_entry": false,
+    "small_angle_max": "45/16",
+    "tangent2": "7/9"
+  },
+  {
+    "cosine": "7/10",
+    "draft": "3",
+    "geometric_max": [
+      "2",
+      "2"
+    ],
+    "margin": "-375/16",
+    "mu": "3/4",
+    "radius": "5",
+    "self_entry": false,
+    "small_angle_max": "45/16",
+    "tangent2": "51/49"
+  },
+  {
+    "cosine": "23/32",
+    "draft": "45/16",
+    "geometric_max": [
+      "2",
+      "2"
+    ],
+    "margin": "-78975/4096",
+    "mu": "3/4",
+    "radius": "5",
+    "self_entry": false,
+    "small_angle_max": "45/16",
+    "tangent2": "495/529"
+  },
+  {
+    "cosine": "9/10",
+    "draft": "1",
+    "geometric_max": [
+      "0",
+      "0"
+    ],
+    "margin": "-19",
+    "mu": "0",
+    "radius": "5",
+    "self_entry": false,
+    "small_angle_max": "0",
+    "tangent2": "19/81"
+  },
+  {
+    "cosine": "3313/3471",
+    "draft": "316",
+    "geometric_max": [
+      "1457292747146973065823/4611686018427387904",
+      "2914585494293946135117/9223372036854775808"
+    ],
+    "margin": "-7/64",
+    "mu": "5/16",
+    "radius": "3471",
+    "self_entry": false,
+    "small_angle_max": "86775/256",
+    "tangent2": "1071872/10975969"
+  }
+]
