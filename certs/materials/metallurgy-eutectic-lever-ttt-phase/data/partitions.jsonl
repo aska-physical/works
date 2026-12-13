@@ -1,0 +1,28 @@
+{"bulk":"183/10","high":"0","low":"1","name":"Pb–Sn","phase":"Pb-rich","primary":"1","reacted":"0","reacted_high":"0","reacted_low":"0"}
+{"bulk":"40","high":"217/795","low":"578/795","name":"Pb–Sn","phase":"Pb-rich","primary":"219/436","reacted":"217/436","reacted_high":"217/795","reacted_low":"77903/346620"}
+{"bulk":"60","high":"139/265","low":"126/265","name":"Pb–Sn","phase":"Pb-rich","primary":"19/436","reacted":"417/436","reacted_high":"139/265","reacted_low":"49901/115540"}
+{"bulk":"619/10","high":"436/795","low":"359/795","name":"Pb–Sn","phase":"none","primary":"0","reacted":"1","reacted_high":"436/795","reacted_low":"359/795"}
+{"bulk":"70","high":"517/795","low":"278/795","name":"Pb–Sn","phase":"Sn-rich","primary":"81/359","reacted":"278/359","reacted_high":"121208/285405","reacted_low":"278/795"}
+{"bulk":"90","high":"239/265","low":"26/265","name":"Pb–Sn","phase":"Sn-rich","primary":"281/359","reacted":"78/359","reacted_high":"11336/95135","reacted_low":"26/265"}
+{"bulk":"489/5","high":"1","low":"0","name":"Pb–Sn","phase":"Sn-rich","primary":"1","reacted":"0","reacted_high":"0","reacted_low":"0"}
+{"bulk":"33/20","high":"0","low":"1","name":"Al–Si","phase":"Al-rich","primary":"1","reacted":"0","reacted_high":"0","reacted_low":"0"}
+{"bulk":"7","high":"535/9818","low":"9283/9818","name":"Al–Si","phase":"Al-rich","primary":"112/219","reacted":"107/219","reacted_high":"535/9818","reacted_low":"933361/2150142"}
+{"bulk":"10","high":"835/9818","low":"8983/9818","name":"Al–Si","phase":"Al-rich","primary":"52/219","reacted":"167/219","reacted_high":"835/9818","reacted_low":"1456741/2150142"}
+{"bulk":"63/5","high":"1095/9818","low":"8723/9818","name":"Al–Si","phase":"none","primary":"0","reacted":"1","reacted_high":"1095/9818","reacted_low":"8723/9818"}
+{"bulk":"15","high":"1335/9818","low":"8483/9818","name":"Al–Si","phase":"Si-rich","primary":"240/8723","reacted":"8483/8723","reacted_high":"9288885/85642414","reacted_low":"8483/9818"}
+{"bulk":"20","high":"1835/9818","low":"7983/9818","name":"Al–Si","phase":"Si-rich","primary":"740/8723","reacted":"7983/8723","reacted_high":"8741385/85642414","reacted_low":"7983/9818"}
+{"bulk":"9983/100","high":"1","low":"0","name":"Al–Si","phase":"Si-rich","primary":"1","reacted":"0","reacted_high":"0","reacted_low":"0"}
+{"bulk":"107/50","high":"0","low":"1","name":"Fe–Fe₃C eutectic","phase":"austenite","primary":"1","reacted":"0","reacted_high":"0","reacted_low":"0"}
+{"bulk":"3","high":"43/228","low":"185/228","name":"Fe–Fe₃C eutectic","phase":"austenite","primary":"65/108","reacted":"43/108","reacted_high":"43/228","reacted_low":"215/1026"}
+{"bulk":"7/2","high":"17/57","low":"40/57","name":"Fe–Fe₃C eutectic","phase":"austenite","primary":"10/27","reacted":"17/27","reacted_high":"17/57","reacted_low":"170/513"}
+{"bulk":"43/10","high":"9/19","low":"10/19","name":"Fe–Fe₃C eutectic","phase":"none","primary":"0","reacted":"1","reacted_high":"9/19","reacted_low":"10/19"}
+{"bulk":"9/2","high":"59/114","low":"55/114","name":"Fe–Fe₃C eutectic","phase":"cementite","primary":"1/12","reacted":"11/12","reacted_high":"33/76","reacted_low":"55/114"}
+{"bulk":"21/4","high":"311/456","low":"145/456","name":"Fe–Fe₃C eutectic","phase":"cementite","primary":"19/48","reacted":"29/48","reacted_high":"87/304","reacted_low":"145/456"}
+{"bulk":"67/10","high":"1","low":"0","name":"Fe–Fe₃C eutectic","phase":"cementite","primary":"1","reacted":"0","reacted_high":"0","reacted_low":"0"}
+{"bulk":"11/500","high":"0","low":"1","name":"Fe–Fe₃C eutectoid","phase":"ferrite","primary":"1","reacted":"0","reacted_high":"0","reacted_low":"0"}
+{"bulk":"1/5","high":"89/3339","low":"3250/3339","name":"Fe–Fe₃C eutectoid","phase":"ferrite","primary":"280/369","reacted":"89/369","reacted_high":"89/3339","reacted_low":"9790/45633"}
+{"bulk":"2/5","high":"3/53","low":"50/53","name":"Fe–Fe₃C eutectoid","phase":"ferrite","primary":"20/41","reacted":"21/41","reacted_high":"3/53","reacted_low":"990/2173"}
+{"bulk":"19/25","high":"41/371","low":"330/371","name":"Fe–Fe₃C eutectoid","phase":"none","primary":"0","reacted":"1","reacted_high":"41/371","reacted_low":"330/371"}
+{"bulk":"1","high":"163/1113","low":"950/1113","name":"Fe–Fe₃C eutectoid","phase":"cementite","primary":"4/99","reacted":"95/99","reacted_high":"3895/36729","reacted_low":"950/1113"}
+{"bulk":"6/5","high":"589/3339","low":"2750/3339","name":"Fe–Fe₃C eutectoid","phase":"cementite","primary":"2/27","reacted":"25/27","reacted_high":"1025/10017","reacted_low":"2750/3339"}
+{"bulk":"67/10","high":"1","low":"0","name":"Fe–Fe₃C eutectoid","phase":"cementite","primary":"1","reacted":"0","reacted_high":"0","reacted_low":"0"}

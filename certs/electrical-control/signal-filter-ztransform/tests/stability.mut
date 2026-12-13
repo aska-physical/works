@@ -1,0 +1,48 @@
+p + value * q => p - value * q
+zip(padded, reversed(padded)) => zip(padded, padded)
+r = row[-1] => r = row[0]
+pivot = 1 - r * r => pivot = 1 + r * r
+k.append(str(r)) => k.insert(0, str(r))
+"reverse": vector(reversed(row)) => "reverse": vector(row)
+"pivot": str(pivot) => "pivot": str(1 - abs(r))
+pivot <= 0 => pivot < Q(1, 100)
+(p - r * q) / pivot => (p + r * q) / pivot
+(p - r * q) / pivot => p - r * q
+zip(row, reversed(row)) => zip(row, row)
+step_up(reversed(k)) => step_up(k)
+rows = [a[::2], a[1::2] => rows = [a[::2], a[1::2][::-1]
+u, v = rows[-2:] => v, u = rows[-2:]
+u[i] - u[0] * v[i] / v[0] => u[i] + u[0] * v[i] / v[0]
+u[0] * v[i] / v[0] => u[0] * v[i]
+out[i + j] += x * y => out[i - j] += x * y
+comb(n, i) * a ** (n - i) => comb(n, i) * a ** i
+return 2 / period => return 1 / period
+_power(c, -c, n - i) => _power(c, c, n - i)
+_power(1, 1, i) => _power(1, -1, i)
+p + v * q for p, q => p - v * q for p, q
+Q(d[-1]) => Q(d[0])
+_power(c, 1, i) => _power(c, -1, i)
+Q(d[n - i]) => Q(d[i])
+multiply(out, [c, -1]) => multiply(out, [c, 1])
+(2 * c) ** n => c ** n
+for v in reversed(out) => for v in out
+(1 - t*t) / (1 + t*t) => (1 + t*t) / (1 + t*t)
+2*t / (1 + t*t) => t / (1 + t*t)
+(x+1)**2 + y*y => (x+1)**2 - y*y
+2*c*y / norm => c*y / norm
+b = a[::-1] => b = a.copy()
+b[j] * b[j+i] => b[j] * b[j]
+lags[:0:-1] + lags => lags[1:] + lags
++ lags, multiply(a, b) => + lags, multiply(a, a)
+u * re - v * im + value => u * re + v * im + value
+u * im + v * re => u * im - v * re
+norm = x*x + y*y => norm = x*x - y*y
+den = (c-u)**2 + v*v => den = (c+u)**2 + v*v
+(c*c-u*u-v*v) / den => (c*c-u*u+v*v) / den
+2*c*v / den => c*v / den
+1 - x*x - y*y => 1 - x*x + y*y
+residual = _pole_residual(d, x, y) => residual = _pole_residual(a, x, y)
+-1/r, r - 1/r => -1/r, r + 1/r
+tail*tail / (r*r - 1) => tail*tail / (r*r + 1)
+b[1] + r*b[0] => b[1] - r*b[0]
+causal.append(r * causal[-1]) => causal.append(causal[-1] / r)

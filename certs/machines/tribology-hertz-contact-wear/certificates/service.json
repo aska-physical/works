@@ -1,0 +1,196 @@
+{
+  "counterexamples": {
+    "Two smooth surfaces leave the ratio undefined": {
+      "rejected": true,
+      "roughness_squared": 0
+    },
+    "Zero film precludes fluid separation": {
+      "lambda_squared": "0",
+      "minimum": "0",
+      "positive_film": false,
+      "regime": "boundary",
+      "rq1": 3,
+      "rq2": 4
+    },
+    "Zero hardness obstructs finite wear": {
+      "H_V": 0,
+      "K_W_s": "5",
+      "rejected": true
+    }
+  },
+  "theorems": {
+    "Archard scaling": {
+      "depth": [
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "volume": [
+        1,
+        1,
+        0,
+        1,
+        -1
+      ]
+    },
+    "Ball life under doubled load": {
+      "at_double_load": "3375/343",
+      "life": "27000/343",
+      "reduction": "8"
+    },
+    "Dimensionless Hersey number": [
+      {
+        "Hersey": "1/500000",
+        "frequency": 40,
+        "pressure": 1000000,
+        "viscosity": "1/20"
+      },
+      {
+        "Hersey": "1/500000",
+        "frequency": 20,
+        "pressure": 1000000,
+        "viscosity": "1/10"
+      },
+      {
+        "Hersey": "1/500000",
+        "frequency": 80,
+        "pressure": 2000000,
+        "viscosity": "1/20"
+      },
+      {
+        "Hersey": "0",
+        "frequency": 0,
+        "pressure": 1000000,
+        "viscosity": "1/20"
+      }
+    ],
+    "Film ratio partition": [
+      {
+        "lambda_squared": "24999999990000000001/25000000000000000000",
+        "minimum": "4999999999/1000000000",
+        "positive_film": true,
+        "regime": "boundary",
+        "rq1": 3,
+        "rq2": 4
+      },
+      {
+        "lambda_squared": "1",
+        "minimum": "5",
+        "positive_film": true,
+        "regime": "mixed",
+        "rq1": 3,
+        "rq2": 4
+      },
+      {
+        "lambda_squared": "25000000010000000001/25000000000000000000",
+        "minimum": "5000000001/1000000000",
+        "positive_film": true,
+        "regime": "mixed",
+        "rq1": 3,
+        "rq2": 4
+      },
+      {
+        "lambda_squared": "224999999970000000001/25000000000000000000",
+        "minimum": "14999999999/1000000000",
+        "positive_film": true,
+        "regime": "mixed",
+        "rq1": 3,
+        "rq2": 4
+      },
+      {
+        "lambda_squared": "9",
+        "minimum": "15",
+        "positive_film": true,
+        "regime": "full EHL",
+        "rq1": 3,
+        "rq2": 4
+      },
+      {
+        "lambda_squared": "225000000030000000001/25000000000000000000",
+        "minimum": "15000000001/1000000000",
+        "positive_film": true,
+        "regime": "full EHL",
+        "rq1": 3,
+        "rq2": 4
+      },
+      {
+        "lambda_squared": "1/2",
+        "minimum": "1",
+        "positive_film": true,
+        "regime": "boundary",
+        "rq1": 1,
+        "rq2": 1
+      },
+      {
+        "lambda_squared": "2",
+        "minimum": "2",
+        "positive_film": true,
+        "regime": "mixed",
+        "rq1": 1,
+        "rq2": 1
+      },
+      {
+        "lambda_squared": "25/2",
+        "minimum": "5",
+        "positive_film": true,
+        "regime": "full EHL",
+        "rq1": 1,
+        "rq2": 1
+      }
+    ],
+    "Roller life under doubled load": {
+      "at_double_load_cubed": "576650390625/282475249",
+      "life_cubed": "590490000000000/282475249",
+      "reduction_cubed": "1024",
+      "ten_cubed": 1000
+    },
+    "Volume balance and wear depth": {
+      "K": "1/100000",
+      "area": 25,
+      "cases": [
+        {
+          "depth": "1/10000",
+          "distance": 1000,
+          "force": 500,
+          "hardness": 2000,
+          "pressure": "20",
+          "volume": "1/400"
+        },
+        {
+          "depth": "1/5000",
+          "distance": 1000,
+          "force": 1000,
+          "hardness": 2000,
+          "pressure": "40",
+          "volume": "1/200"
+        },
+        {
+          "depth": "1/5000",
+          "distance": 2000,
+          "force": 500,
+          "hardness": 2000,
+          "pressure": "20",
+          "volume": "1/200"
+        },
+        {
+          "depth": "1/20000",
+          "distance": 1000,
+          "force": 500,
+          "hardness": 4000,
+          "pressure": "20",
+          "volume": "1/800"
+        },
+        {
+          "depth": "0",
+          "distance": 0,
+          "force": 500,
+          "hardness": 2000,
+          "pressure": "20",
+          "volume": "0"
+        }
+      ]
+    }
+  }
+}

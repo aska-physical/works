@@ -1,0 +1,197 @@
+{
+  "Cleared lossy port": {
+    "motional floor": {
+      "Cm Cm Rm Rm s": 1
+    },
+    "motional imaginary": {},
+    "motional real": {
+      "Cm Cm Cm Rm Rm s": 1,
+      "Cm x x": 1
+    },
+    "normalised reactance": {
+      "C0 Cm Rm Rm": -1,
+      "C0 Cm Rm Rm x": -1,
+      "C0 Lm x x": -1,
+      "Cm Lm x": 1
+    },
+    "port floor": {
+      "C0 C0 Cm Cm Rm Rm s": 1
+    },
+    "reciprocal norm": {
+      "C0 C0 Cm Cm Cm Cm Rm Rm Rm Rm s s": 1,
+      "C0 C0 Cm Cm Rm Rm s x x": 2,
+      "C0 C0 x x x x": 1,
+      "C0 Cm Cm Cm Rm Rm s x": -2,
+      "C0 Cm x x x": -2,
+      "Cm Cm Cm Cm Rm Rm s": 1,
+      "Cm Cm x x": 1
+    }
+  },
+  "Damping barrier": {
+    "above series": {
+      "a x": -4,
+      "h": 4,
+      "h x": 4,
+      "x x": 4
+    },
+    "at series": {
+      "h": -1
+    },
+    "below series": {
+      "a u": -1,
+      "a u u": -1,
+      "h": -1,
+      "h u": -1,
+      "u u": -1
+    },
+    "strict remainder": {
+      "h x": 4
+    }
+  },
+  "Effective coupling": {
+    "capacitance ratio": {
+      "C0 Cm": 1,
+      "Cm Cm": 1
+    },
+    "complement": {
+      "C0": 1
+    },
+    "frequency gap": {
+      "Cm": 1
+    }
+  },
+  "Lossless impedance": {
+    "parallel denominator": {
+      "C0": 1,
+      "C0 Cm Lm s": -1,
+      "Cm": 1
+    },
+    "terminal reactance": {
+      "C0": -1,
+      "C0 Cm Cm Lm Lm s s": -1,
+      "C0 Cm Lm s": 2,
+      "Cm": -1,
+      "Cm Cm Lm s": 1
+    }
+  },
+  "Lossless inductive band": {
+    "above parallel": {
+      "Cm u": -1,
+      "u u": -1
+    },
+    "at series": {},
+    "below series": {
+      "Cm u": -1,
+      "u u": -1
+    },
+    "inside": {
+      "gap y": 1
+    }
+  },
+  "Monotone pulling and limits": {
+    "drop": {
+      "Cm u": 1
+    },
+    "large load slack": {
+      "C0 Cm": 1
+    },
+    "small load slack": {
+      "CL CL Cm": 1
+    }
+  },
+  "Series load cancellation": {
+    "gap above series": {
+      "Cm": 1
+    },
+    "gap below parallel": {
+      "CL Cm": 1
+    },
+    "reactance numerator": {
+      "C0 x": 1,
+      "CL x": 1,
+      "Cm": -1
+    },
+    "root after clearing": {},
+    "slope": {
+      "C0": 1,
+      "CL": 1
+    }
+  },
+  "Series zero and parallel pole": {
+    "denominator at pole": {},
+    "denominator at zero": {
+      "Cm": 1
+    },
+    "numerator at pole": {
+      "Cm": 1
+    },
+    "series numerator at zero": {}
+  },
+  "Sharp lossy band criterion": {
+    "height at half b": {
+      "a a": 1,
+      "a h": -2,
+      "h": -4,
+      "h h": 1
+    },
+    "merit threshold": {
+      "a a": 1,
+      "a u": -2,
+      "a u u": -1
+    },
+    "non-positive vertex": {
+      "a x": 1,
+      "h": -1,
+      "h x": -1,
+      "x x": -1
+    },
+    "vertex": {
+      "a x": 4,
+      "h": -4,
+      "h x": -4,
+      "x x": -4
+    }
+  },
+  "Shunt merit and motional quality": {
+    "merit squared": {
+      "C0 C0 Cm Cm Lm Rm Rm": 1
+    },
+    "quality conversion": {
+      "C0 C0 C0 C0 Cm Cm Lm Lm Rm Rm": 1,
+      "C0 C0 C0 Cm Cm Cm Lm Lm Rm Rm": 2,
+      "C0 C0 Cm Cm Cm Cm Lm Lm Rm Rm": 1
+    },
+    "strict correction": {
+      "C0 Cm": 2,
+      "Cm Cm": 1
+    }
+  },
+  "Static shunt obstruction": {
+    "added shunt": {
+      "Cm Cm Rm Rm s u": -1,
+      "u x x": -1
+    },
+    "merit denominator rise": {
+      "C0 Rm Rm u": 2,
+      "Rm Rm u u": 1
+    },
+    "pole gap contraction": {
+      "Cm u": 1
+    }
+  },
+  "Strict constitutive energy": {
+    "coupling margin": {
+      "compliance permittivity": 1,
+      "d d": -1
+    },
+    "square completion": {
+      "compliance compliance stress stress": 1,
+      "compliance d field stress": 2,
+      "compliance field field permittivity": 1
+    },
+    "test direction": {
+      "compliance compliance permittivity": 1,
+      "compliance d d": -1
+    }
+  }
+}

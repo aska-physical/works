@@ -1,0 +1,59 @@
+{
+  "counterexamples": [
+    "Two low-voltage diode increments disappear from a binary32 current trace"
+  ],
+  "data": {
+    "dark_bits": 730643660,
+    "half_spacing": "1/536870912",
+    "light_bits": 1025758986,
+    "photocurrent": "1/25",
+    "samples": [
+      {
+        "current": "1/25",
+        "exponential": 1,
+        "millivolts": 0,
+        "picoamps": 40000000000
+      },
+      {
+        "current": "39981999999/1000000000000",
+        "exponential": 2,
+        "millivolts": 18,
+        "picoamps": 39981999999
+      },
+      {
+        "current": "39963999997/1000000000000",
+        "exponential": 4,
+        "millivolts": 36,
+        "picoamps": 39963999997
+      }
+    ],
+    "saturation": "1/1000000000000",
+    "shunt": "1000/1",
+    "subtractions": [
+      {
+        "current_bits": 1025758986,
+        "factor": 1,
+        "loss_bits": 730643660
+      },
+      {
+        "current_bits": 1025758986,
+        "factor": 3,
+        "loss_bits": 743643954
+      },
+      {
+        "current_bits": 1025758986,
+        "factor": 1862,
+        "loss_bits": 822077773
+      },
+      {
+        "current_bits": 1025758985,
+        "factor": 1863,
+        "loss_bits": 822085182
+      }
+    ],
+    "voltage_step": "9/500"
+  },
+  "theorems": [
+    "The half-spacing bound for loss of a normal binary32 subtraction"
+  ]
+}
