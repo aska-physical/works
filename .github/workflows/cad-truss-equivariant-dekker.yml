@@ -1,0 +1,118 @@
+name: CAD & Truss Equivariant Dekker Verification
+
+on:
+  push:
+    paths:
+      - "certs/structures/cad-truss-equivariant-dekker/**"
+      - ".github/workflows/cad-truss-equivariant-dekker.yml"
+  pull_request:
+    paths:
+      - "certs/structures/cad-truss-equivariant-dekker/**"
+      - ".github/workflows/cad-truss-equivariant-dekker.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cad-truss-equivariant-dekker-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify-python-c11:
+    name: Python ${{ matrix.python-version }} + C11 Parity & Mutations
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Verify C11 parity, mutations, hygiene, and 100k benchmark
+        run: |
+          gcc --version
+          python3 --version
+          bash certs/structures/cad-truss-equivariant-dekker/check.sh --with-bench
+
+  verify-lean:
+    name: Lean 4.36.0 Soundness Certificates & leanchecker --fresh
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Lean 4.36.0 (SHA-256 verified)
+        env:
+          LEAN_VERSION: "4.36.0"
+          LEAN_TARBALL_SHA256: "2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb"
+        run: |
+          set -euo pipefail
+          if ! command -v zstd >/dev/null 2>&1; then
+            sudo apt-get update && sudo apt-get install -y zstd
+          fi
+          mkdir -p "${RUNNER_TEMP}/lean-toolchain"
+          curl -fsSL "https://github.com/leanprover/lean4/releases/download/v${LEAN_VERSION}/lean-${LEAN_VERSION}-linux.tar.zst" \
+            -o "${RUNNER_TEMP}/lean.tar.zst"
+          echo "${LEAN_TARBALL_SHA256}  ${RUNNER_TEMP}/lean.tar.zst" | sha256sum -c -
+          tar --zstd -xf "${RUNNER_TEMP}/lean.tar.zst" -C "${RUNNER_TEMP}/lean-toolchain" --strip-components=1
+          echo "${RUNNER_TEMP}/lean-toolchain/bin" >> "$GITHUB_PATH"
+
+      - name: Build Lean certificates, audit axioms, and run leanchecker --fresh
+        run: |
+          set -euo pipefail
+          lean --version
+          lake --version
+          WORK="${RUNNER_TEMP}/lean_build"
+          cp -r certs/structures/cad-truss-equivariant-dekker/lean "$WORK"
+          cd "$WORK"
+          lake build 2>&1 | tee "${RUNNER_TEMP}/lake_build.log"
+          LEAN_PATH=".lake/build/lib/lean" leanchecker --fresh EquivariantDekkerCerts
+          LEAN_PATH=".lake/build/lib/lean" leanchecker --fresh VerifyAxioms
+          python3 -I -B - "$WORK" "${RUNNER_TEMP}/lake_build.log" <<'PY'
+          import pathlib
+          import re
+          import sys
+
+          lean_dir = pathlib.Path(sys.argv[1])
+          log_text = pathlib.Path(sys.argv[2]).read_text(encoding="utf-8")
+
+          cert_src = (lean_dir / "EquivariantDekkerCerts.lean").read_text(encoding="utf-8")
+          cert_no_block = re.sub(r"/-.*?-/", "", cert_src, flags=re.S)
+          cert_no_comments = re.sub(r"--.*", "", cert_no_block)
+          for tok in [r"\bsorry\b", r"\baxiom\b", r"\bnative_decide\b", r"\bimplemented_by\b", r"\bunsafe\b", r"\bpartial\b"]:
+              if re.search(tok, cert_no_comments):
+                  raise SystemExit(f"Forbidden Lean token {tok}")
+
+          if re.search(r"\bwarning:", log_text):
+              raise SystemExit("Lean build emitted warnings")
+
+          ax_lines = [
+              ln.strip()
+              for ln in log_text.splitlines()
+              if "EquivariantDekkerCerts." in ln
+              and ("depends on axioms:" in ln or "does not depend on any axioms" in ln)
+          ]
+          if len(ax_lines) != 35:
+              raise SystemExit(f"Expected 35 audited theorems, found {len(ax_lines)}")
+
+          allowed = {"propext"}
+          for ln in ax_lines:
+              if "does not depend on any axioms" in ln:
+                  continue
+              m = re.search(r"depends on axioms:\s*\[([^\]]*)\]", ln)
+              if not m:
+                  raise SystemExit(f"Unparseable axiom line: {ln}")
+              used = {a.strip() for a in m.group(1).split(",") if a.strip()}
+              extra = used - allowed
+              if extra:
+                  raise SystemExit(f"Disallowed axioms {sorted(extra)} in: {ln}")
+
+          print("CI_LEAN_VERIFY_PASS: 35/35 theorems, axioms subset of {propext}, leanchecker --fresh RC=0")
+          PY
