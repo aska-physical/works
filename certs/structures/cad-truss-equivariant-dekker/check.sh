@@ -22,8 +22,11 @@ for arg in "$@"; do
   esac
 done
 
-TMP_BASE="${RUNNER_TEMP:-/var/tmp}"
-BUILD_DIR="$(mktemp -d "${TMP_BASE}/cad_truss_verify.XXXXXX")"
+if [ -n "${RUNNER_TEMP:-}" ]; then
+  BUILD_DIR="$(mktemp -d "${RUNNER_TEMP}/cad_truss_verify.XXXXXX")"
+else
+  BUILD_DIR="$(mktemp -d -t cad_truss_verify.XXXXXX)"
+fi
 trap 'rm -rf "$BUILD_DIR"' EXIT
 
 export CUDA_VISIBLE_DEVICES=""

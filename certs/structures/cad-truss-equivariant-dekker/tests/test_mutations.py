@@ -505,7 +505,7 @@ def run_mutation_suite() -> int:
         base_fail_f = _verify_all_checks(base_fma, fs_f, fc_f)
         _expect(len(base_fail_f) == 0, f"baseline FMA failed: {base_fail_f}")
 
-        # 14 distinct adversarial C11 mutations (all MUST be killed)
+        # 15 distinct adversarial C11 mutations (all MUST be killed)
         mutations: List[Tuple[str, str, str, str, bool]] = [
             (
                 "M01_weaken_orient2d_errbound_t0",

@@ -81,7 +81,7 @@ Per-family breakdown `(2D arch / 3D tripod / 4x4 Pratt / 6x6 Howe)` shows FMA sh
 
 ### Exact Holm-Bonferroni Significance Across All Three Domains
 
-All 11 preregistered exact two-sided McNemar and Fisher tests clear $p_{\mathrm{Holm}} < 2.3 \times 10^{-7}$:
+All 11 preregistered exact one-sided McNemar and Fisher tests clear $p_{\mathrm{Holm}} < 2.3 \times 10^{-7}$:
 
 | Test | Raw $p$-value | Holm-adjusted $p$-value |
 |---|---:|---:|

@@ -1226,8 +1226,7 @@ edg_truss_verdict_t edg_truss_spd_guard(int n, const double *A)
     /* Fast exact diagonal negativity check (e_i^T A e_i = A_{ii} < 0 proves buckling) */
     for (int i = 0; i < n; ++i) {
         if (A[i * n + i] < 0.0) {
-            /* Escalate only if full exact inertia is requested? Fast verdict: unstable! */
-            /* Wait: verify if exact inertia counts match or keep Tier 0 stability verdict */
+            /* Negative diagonal entry proves indefinite/buckled (e_i^T A e_i < 0) at Tier 0 */
             v.stability = -1;
             v.n_neg = 1;
             v.tier = EDG_TIER_FAST;
