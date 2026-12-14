@@ -1,0 +1,10 @@
+{
+  "exact_oracle_c11_asan_ubsan_sha256": "297c122ba71703c13a49ebb97e981af8ce51d9daf93cd0ebf7fa73dd8f08331c",
+  "exact_oracle_c11_o2_sha256": "297c122ba71703c13a49ebb97e981af8ce51d9daf93cd0ebf7fa73dd8f08331c",
+  "exact_oracle_python_sha256": "297c122ba71703c13a49ebb97e981af8ce51d9daf93cd0ebf7fa73dd8f08331c",
+  "guard_verdict_c11_fma_sha256": "887eb1da1d9353312d704a092aa70cceced7b3cb8890558a80e4a91c4a380883",
+  "guard_verdict_c11_strict_sha256": "887eb1da1d9353312d704a092aa70cceced7b3cb8890558a80e4a91c4a380883",
+  "guard_verdict_expected_sha256": "887eb1da1d9353312d704a092aa70cceced7b3cb8890558a80e4a91c4a380883",
+  "parity_all_match": true,
+  "total_instances": 4000
+}
