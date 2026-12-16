@@ -1,0 +1,24 @@
+name: Physical sign boundaries
+on:
+  pull_request:
+    paths:
+      - 'certs/electrical-control/physical-wilkinson-cliffs/**'
+      - '.github/workflows/physical-wilkinson-cliffs.yml'
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Check manifest and independent rational replay
+        working-directory: certs/electrical-control/physical-wilkinson-cliffs
+        run: |
+          set -euo pipefail
+          sha256sum -c SHA256SUMS
+          python3 -I -B verify.py --check certificate.json
+          python3 -I -B -W error verify.py | cmp - certificate.json
+          python3 -I -O -B -W error verify.py | cmp - certificate.json
