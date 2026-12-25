@@ -1,0 +1,65 @@
+{
+ "agreement": [
+  {
+   "exhaustive": true,
+   "islanding": 1,
+   "islanding_mismatches": 0,
+   "k": 1,
+   "largest_islanding_det": 0.0,
+   "max_abs_flow": 4.140975425752651,
+   "max_err_vs_refined": 8.881784197001252e-16,
+   "max_err_vs_spsolve": 2.6645352591003757e-15,
+   "sets": 80,
+   "smallest_connected_det": 0.015569062375757836
+  },
+  {
+   "exhaustive": true,
+   "islanding": 136,
+   "islanding_mismatches": 0,
+   "k": 2,
+   "largest_islanding_det": 4.141861828034737e-17,
+   "max_abs_flow": 5.810525466464956,
+   "max_err_vs_refined": 3.552713678800501e-15,
+   "max_err_vs_spsolve": 1.3322676295501878e-14,
+   "sets": 3160,
+   "smallest_connected_det": 0.00021231710209857664
+  },
+  {
+   "exhaustive": false,
+   "islanding": 440,
+   "islanding_mismatches": 0,
+   "k": 3,
+   "largest_islanding_det": 2.641002157237084e-17,
+   "max_abs_flow": 5.810525466464956,
+   "max_err_vs_refined": 3.552713678800501e-15,
+   "max_err_vs_spsolve": 1.687538997430238e-14,
+   "sets": 5000,
+   "smallest_connected_det": 5.418042798892585e-06
+  }
+ ],
+ "all_triples": {
+  "det_gap": [
+   3.219119313932837e-17,
+   2.676886464260883e-06
+  ],
+  "islanding": 7500,
+  "mismatches": 0,
+  "sets": 82160
+ },
+ "grid": {
+  "bridges": 1,
+  "buses": 57,
+  "components": 1,
+  "demand_mw": 1250.8,
+  "generation_within_capacity": true,
+  "grid": "IEEE-57",
+  "imbalance_pu": 2.831068712794149e-15,
+  "lines": 80,
+  "max_base_loading": 0.6029509548253575,
+  "max_nodal_residual_pu": 1.7763568394002505e-15,
+  "median_base_loading": 0.08222753512812832,
+  "n1_max_loading": 1.391099799662657,
+  "n1_overload_fraction": 0.012658227848101266,
+  "parallel_lines": 2
+ }
+}
