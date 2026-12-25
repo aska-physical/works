@@ -1,0 +1,4 @@
+include .gitignore SHA256SUMS
+recursive-include benchmarks *.py
+recursive-include tests *.py
+recursive-include results *.json

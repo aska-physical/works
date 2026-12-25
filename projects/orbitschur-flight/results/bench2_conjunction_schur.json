@@ -1,0 +1,370 @@
+{
+ "arms_identical_at_zero_correlation": true,
+ "benchmark": "conjunction_schur",
+ "blackout_update": {
+  "active_rows": 24,
+  "dense_refactorization_multiplications": 3981,
+  "ratio_vs_dense": 60.32,
+  "ratio_vs_structured": 8.697,
+  "scaled_covariances_agree_to_1e-9": true,
+  "structured_rebuild_multiplications": 574,
+  "woodbury_multiplications": 66
+ },
+ "disclaimer": "Mathematical/algorithmic research prototype evaluated on synthetic orbital and attitude scenarios only; NOT flight-certified avionics or operational space-traffic software.",
+ "information_audit": {
+  "calibration_floor_99pct_retention_95pct_confidence": {
+   "confidence_at_383": 0.9497834,
+   "confidence_at_384": 0.9500835,
+   "n": 384
+  },
+  "independent_residual_control": {
+   "identity_holds": true,
+   "lost_bits_exact": "0"
+  },
+  "same_covariance_fault": {
+   "identity_holds": true,
+   "lost_bits_exact": "2001/20020",
+   "record_information_bits": 1.0,
+   "score_information_bits": 0.90004995
+  }
+ },
+ "non_gaussian_fault": {
+  "false_alarm_rate": 0.01,
+  "faults": {
+   "1/2": {
+    "fourth_moment_exact": "5/2",
+    "mean_square": 1.0,
+    "power_chi_square_lower": 0.00433,
+    "power_chi_square_two_sided": 0.00267,
+    "power_chi_square_upper": 0.00433,
+    "power_kurtosis": 0.095
+   },
+   "3/10": {
+    "fourth_moment_exact": "141/50",
+    "mean_square": 1.0,
+    "power_chi_square_lower": 0.00833,
+    "power_chi_square_two_sided": 0.005,
+    "power_chi_square_upper": 0.00433,
+    "power_kurtosis": 0.015
+   },
+   "4/5": {
+    "fourth_moment_exact": "43/25",
+    "mean_square": 1.0,
+    "power_chi_square_lower": 0.0,
+    "power_chi_square_two_sided": 0.0,
+    "power_chi_square_upper": 0.0,
+    "power_kurtosis": 0.982
+   }
+  },
+  "gaussian_fourth_moment": 3,
+  "mean_square_nominal": 1.0,
+  "window_residuals": 32
+ },
+ "scenarios": {
+  "drag_dominated": {
+   "catalogs": 60,
+   "conjunctions_each": 500,
+   "first_catalog": {
+    "correlated": {
+     "false_fuel_mm_per_s_per_conjunction": 0.0631,
+     "false_maneuver_rate": 0.01068,
+     "false_maneuvers": 5,
+     "high_risk": 32,
+     "miss_rate": 0.03125,
+     "missed": 1,
+     "normalized_error_squared": 0.9919
+    },
+    "diagonal_pipeline": {
+     "false_fuel_mm_per_s_per_conjunction": 0.09459,
+     "false_maneuver_rate": 0.01923,
+     "false_maneuvers": 9,
+     "high_risk": 32,
+     "miss_rate": 0.0,
+     "missed": 0,
+     "normalized_error_squared": 1.258
+    },
+    "diagonal_same_stations": {
+     "false_fuel_mm_per_s_per_conjunction": 0.08806,
+     "false_maneuver_rate": 0.01709,
+     "false_maneuvers": 8,
+     "high_risk": 32,
+     "miss_rate": 0.0,
+     "missed": 0,
+     "normalized_error_squared": 1.227
+    }
+   },
+   "fraction_of_schedules_unchanged_by_correlation": [
+    0.5718,
+    0.0031
+   ],
+   "high_risk_total": 1725,
+   "mean_and_standard_error": {
+    "correlated": {
+     "false_fuel_mm_per_s_per_conjunction": [
+      0.123,
+      0.0053
+     ],
+     "false_maneuver_rate": [
+      0.02332,
+      0.00091
+     ],
+     "miss_rate": [
+      0.02082,
+      0.0037
+     ],
+     "miss_rate_at_correlated_false_count": [
+      0.01872,
+      0.0037
+     ],
+     "normalized_error_squared": [
+      1.004,
+      0.0052
+     ]
+    },
+    "diagonal_pipeline": {
+     "false_fuel_mm_per_s_per_conjunction": [
+      0.1282,
+      0.0053
+     ],
+     "false_maneuver_rate": [
+      0.02437,
+      0.00093
+     ],
+     "miss_rate": [
+      0.0282,
+      0.0039
+     ],
+     "miss_rate_at_correlated_false_count": [
+      0.02918,
+      0.0043
+     ],
+     "normalized_error_squared": [
+      1.271,
+      0.0065
+     ]
+    },
+    "diagonal_same_stations": {
+     "false_fuel_mm_per_s_per_conjunction": [
+      0.1304,
+      0.0054
+     ],
+     "false_maneuver_rate": [
+      0.02459,
+      0.00094
+     ],
+     "miss_rate": [
+      0.0273,
+      0.0038
+     ],
+     "miss_rate_at_correlated_false_count": [
+      0.02836,
+      0.004
+     ],
+     "normalized_error_squared": [
+      1.238,
+      0.0064
+     ]
+    }
+   },
+   "paired_excess_over_correlated": {
+    "false_fuel_mm_per_s_per_conjunction": {
+     "diagonal_pipeline": [
+      0.005141,
+      0.0029
+     ],
+     "diagonal_same_stations": [
+      0.007318,
+      0.0026
+     ]
+    },
+    "false_maneuver_rate": {
+     "diagonal_pipeline": [
+      0.001056,
+      0.0005
+     ],
+     "diagonal_same_stations": [
+      0.001269,
+      0.00044
+     ]
+    },
+    "miss_rate": {
+     "diagonal_pipeline": [
+      0.007379,
+      0.0034
+     ],
+     "diagonal_same_stations": [
+      0.006483,
+      0.0031
+     ]
+    },
+    "miss_rate_at_matched_false_count": {
+     "diagonal_pipeline": [
+      0.01047,
+      0.0038
+     ],
+     "diagonal_same_stations": [
+      0.009646,
+      0.0033
+     ]
+    }
+   },
+   "rho": 0.8
+  },
+  "moderate": {
+   "catalogs": 60,
+   "conjunctions_each": 500,
+   "first_catalog": {
+    "correlated": {
+     "false_fuel_mm_per_s_per_conjunction": 0.1144,
+     "false_maneuver_rate": 0.02564,
+     "false_maneuvers": 12,
+     "high_risk": 32,
+     "miss_rate": 0.0625,
+     "missed": 2,
+     "normalized_error_squared": 0.9943
+    },
+    "diagonal_pipeline": {
+     "false_fuel_mm_per_s_per_conjunction": 0.1477,
+     "false_maneuver_rate": 0.03205,
+     "false_maneuvers": 15,
+     "high_risk": 32,
+     "miss_rate": 0.0625,
+     "missed": 2,
+     "normalized_error_squared": 1.364
+    },
+    "diagonal_same_stations": {
+     "false_fuel_mm_per_s_per_conjunction": 0.168,
+     "false_maneuver_rate": 0.03419,
+     "false_maneuvers": 16,
+     "high_risk": 32,
+     "miss_rate": 0.0625,
+     "missed": 2,
+     "normalized_error_squared": 1.352
+    }
+   },
+   "fraction_of_schedules_unchanged_by_correlation": [
+    0.6461,
+    0.0026
+   ],
+   "high_risk_total": 1725,
+   "mean_and_standard_error": {
+    "correlated": {
+     "false_fuel_mm_per_s_per_conjunction": [
+      0.1834,
+      0.0066
+     ],
+     "false_maneuver_rate": [
+      0.03498,
+      0.0011
+     ],
+     "miss_rate": [
+      0.02977,
+      0.004
+     ],
+     "miss_rate_at_correlated_false_count": [
+      0.0259,
+      0.0038
+     ],
+     "normalized_error_squared": [
+      0.9953,
+      0.0048
+     ]
+    },
+    "diagonal_pipeline": {
+     "false_fuel_mm_per_s_per_conjunction": [
+      0.188,
+      0.0065
+     ],
+     "false_maneuver_rate": [
+      0.03584,
+      0.0011
+     ],
+     "miss_rate": [
+      0.03295,
+      0.0045
+     ],
+     "miss_rate_at_correlated_false_count": [
+      0.03649,
+      0.0051
+     ],
+     "normalized_error_squared": [
+      1.372,
+      0.0065
+     ]
+    },
+    "diagonal_same_stations": {
+     "false_fuel_mm_per_s_per_conjunction": [
+      0.1904,
+      0.0067
+     ],
+     "false_maneuver_rate": [
+      0.03612,
+      0.0012
+     ],
+     "miss_rate": [
+      0.03177,
+      0.0042
+     ],
+     "miss_rate_at_correlated_false_count": [
+      0.03527,
+      0.0045
+     ],
+     "normalized_error_squared": [
+      1.359,
+      0.0061
+     ]
+    }
+   },
+   "paired_excess_over_correlated": {
+    "false_fuel_mm_per_s_per_conjunction": {
+     "diagonal_pipeline": [
+      0.004584,
+      0.0039
+     ],
+     "diagonal_same_stations": [
+      0.007024,
+      0.0032
+     ]
+    },
+    "false_maneuver_rate": {
+     "diagonal_pipeline": [
+      0.0008593,
+      0.00066
+     ],
+     "diagonal_same_stations": [
+      0.001141,
+      0.00059
+     ]
+    },
+    "miss_rate": {
+     "diagonal_pipeline": [
+      0.003176,
+      0.0043
+     ],
+     "diagonal_same_stations": [
+      0.001998,
+      0.0031
+     ]
+    },
+    "miss_rate_at_matched_false_count": {
+     "diagonal_pipeline": [
+      0.01059,
+      0.0052
+     ],
+     "diagonal_same_stations": [
+      0.009362,
+      0.0038
+     ]
+    }
+   },
+   "rho": 0.8
+  }
+ },
+ "settings": {
+  "breach_radius_m": 200.0,
+  "maneuver_threshold": 0.1,
+  "stations": 12,
+  "tasked": 4,
+  "visible": 8
+ }
+}
