@@ -1,0 +1,448 @@
+{
+ "arithmetic": "int and Fraction only",
+ "benchmark": "telemetry_horizon",
+ "delay_H8": {
+  "feasible": {
+   "12": {
+    "autonomous_bits": 5,
+    "contraction_holds": true,
+    "digital_bits": 13,
+    "image_after_H": 32,
+    "packed_bits": 25,
+    "protected_bits": 1
+   },
+   "16": {
+    "autonomous_bits": 9,
+    "contraction_holds": true,
+    "digital_bits": 17,
+    "image_after_H": 512,
+    "packed_bits": 33,
+    "protected_bits": 1
+   },
+   "25": {
+    "autonomous_bits": 18,
+    "contraction_holds": true,
+    "digital_bits": 26,
+    "image_after_H": 262144,
+    "packed_bits": 50,
+    "protected_bits": 2
+   }
+  },
+  "walls": {
+   "17": {
+    "bits_that_fail": 1,
+    "capacity": 512,
+    "protected_bits": 2,
+    "smallest_alphabet_by_counting": 3,
+    "states_needed": 1024
+   },
+   "26": {
+    "bits_that_fail": 2,
+    "capacity": 262144,
+    "protected_bits": 3,
+    "smallest_alphabet_by_counting": 5,
+    "states_needed": 524288
+   }
+  }
+ },
+ "design_table": {
+  "delay_line_protected_bits_exact": {
+   "1": {
+    "1": 1,
+    "16": 1,
+    "2": 1,
+    "4": 1,
+    "8": 1
+   },
+   "12": {
+    "1": 6,
+    "16": 1,
+    "2": 4,
+    "4": 2,
+    "8": 1
+   },
+   "128": {
+    "1": 64,
+    "16": 7,
+    "2": 43,
+    "4": 25,
+    "8": 14
+   },
+   "16": {
+    "1": 8,
+    "16": 1,
+    "2": 5,
+    "4": 3,
+    "8": 1
+   },
+   "17": {
+    "1": 9,
+    "16": 1,
+    "2": 6,
+    "4": 3,
+    "8": 2
+   },
+   "2": {
+    "1": 1,
+    "16": 1,
+    "2": 1,
+    "4": 1,
+    "8": 1
+   },
+   "25": {
+    "1": 13,
+    "16": 1,
+    "2": 8,
+    "4": 5,
+    "8": 2
+   },
+   "26": {
+    "1": 13,
+    "16": 1,
+    "2": 9,
+    "4": 5,
+    "8": 3
+   },
+   "34": {
+    "1": 17,
+    "16": 2,
+    "2": 11,
+    "4": 7,
+    "8": 3
+   },
+   "35": {
+    "1": 18,
+    "16": 2,
+    "2": 12,
+    "4": 7,
+    "8": 4
+   },
+   "4": {
+    "1": 2,
+    "16": 1,
+    "2": 1,
+    "4": 1,
+    "8": 1
+   },
+   "64": {
+    "1": 32,
+    "16": 3,
+    "2": 21,
+    "4": 13,
+    "8": 7
+   },
+   "8": {
+    "1": 4,
+    "16": 1,
+    "2": 3,
+    "4": 1,
+    "8": 1
+   }
+  },
+  "fault_group_downlink_bits_lower_bound": {
+   "128": {
+    "1": 4,
+    "10": 1,
+    "12": 1,
+    "16": 1,
+    "2": 3,
+    "4": 2,
+    "6": 2,
+    "8": 2
+   },
+   "16": {
+    "1": 3,
+    "10": 1,
+    "12": 1,
+    "16": 1,
+    "2": 2,
+    "4": 2,
+    "6": 1,
+    "8": 1
+   },
+   "256": {
+    "1": 5,
+    "10": 2,
+    "12": 1,
+    "16": 1,
+    "2": 4,
+    "4": 3,
+    "6": 2,
+    "8": 2
+   },
+   "32": {
+    "1": 3,
+    "10": 1,
+    "12": 1,
+    "16": 1,
+    "2": 3,
+    "4": 2,
+    "6": 2,
+    "8": 1
+   },
+   "60": {
+    "1": 4,
+    "10": 1,
+    "12": 1,
+    "16": 1,
+    "2": 3,
+    "4": 2,
+    "6": 2,
+    "8": 1
+   },
+   "61": {
+    "1": 4,
+    "10": 1,
+    "12": 1,
+    "16": 1,
+    "2": 3,
+    "4": 2,
+    "6": 2,
+    "8": 2
+   },
+   "64": {
+    "1": 4,
+    "10": 1,
+    "12": 1,
+    "16": 1,
+    "2": 3,
+    "4": 2,
+    "6": 2,
+    "8": 2
+   },
+   "8": {
+    "1": 2,
+    "10": 1,
+    "12": 1,
+    "16": 1,
+    "2": 2,
+    "4": 1,
+    "6": 1,
+    "8": 1
+   }
+  },
+  "fault_group_symbols_lower_bound": {
+   "128": {
+    "1": 16,
+    "10": 2,
+    "12": 2,
+    "16": 2,
+    "2": 8,
+    "4": 4,
+    "6": 3,
+    "8": 3
+   },
+   "16": {
+    "1": 6,
+    "10": 2,
+    "12": 2,
+    "16": 2,
+    "2": 4,
+    "4": 3,
+    "6": 2,
+    "8": 2
+   },
+   "256": {
+    "1": 23,
+    "10": 3,
+    "12": 2,
+    "16": 2,
+    "2": 10,
+    "4": 5,
+    "6": 3,
+    "8": 3
+   },
+   "32": {
+    "1": 8,
+    "10": 2,
+    "12": 2,
+    "16": 2,
+    "2": 5,
+    "4": 3,
+    "6": 3,
+    "8": 2
+   },
+   "60": {
+    "1": 11,
+    "10": 2,
+    "12": 2,
+    "16": 2,
+    "2": 6,
+    "4": 4,
+    "6": 3,
+    "8": 2
+   },
+   "61": {
+    "1": 11,
+    "10": 2,
+    "12": 2,
+    "16": 2,
+    "2": 6,
+    "4": 4,
+    "6": 3,
+    "8": 3
+   },
+   "64": {
+    "1": 11,
+    "10": 2,
+    "12": 2,
+    "16": 2,
+    "2": 6,
+    "4": 4,
+    "6": 3,
+    "8": 3
+   },
+   "8": {
+    "1": 4,
+    "10": 2,
+    "12": 2,
+    "16": 2,
+    "2": 3,
+    "4": 2,
+    "6": 2,
+    "8": 2
+   }
+  }
+ },
+ "disclaimer": "Mathematical/algorithmic research prototype evaluated on synthetic orbital and attitude scenarios only; NOT flight-certified avionics or operational space-traffic software.",
+ "horizons": {
+  "8bit_half": {
+   "H": 8,
+   "d": [
+    254,
+    127,
+    63,
+    31,
+    15,
+    7,
+    3,
+    1,
+    0
+   ]
+  },
+  "q15_half": {
+   "H": 16,
+   "d": [
+    65535,
+    32767,
+    16383,
+    8191,
+    4095,
+    2047,
+    1023,
+    511,
+    255,
+    127,
+    63,
+    31,
+    15,
+    7,
+    3,
+    1,
+    0
+   ]
+  }
+ },
+ "idle_capacity": {
+  "N_2(9)": 60,
+  "N_3(9)": 2195,
+  "certificate": {
+   "cut_size": 60,
+   "disjoint_cycles": 60,
+   "length": 9,
+   "peeling_rounds": 55,
+   "windows": 512
+  }
+ },
+ "light_time_60s_tick_H8": {
+  "jupiter": {
+   "digital_bits": 45,
+   "distance_m": 778000000000,
+   "one_way_ticks": 44,
+   "protected_bits_to_hold_that_delay": 5
+  },
+  "mars_far": {
+   "digital_bits": 24,
+   "distance_m": 401000000000,
+   "one_way_ticks": 23,
+   "protected_bits_to_hold_that_delay": 2
+  },
+  "mars_near": {
+   "digital_bits": 5,
+   "distance_m": 56000000000,
+   "one_way_ticks": 4,
+   "protected_bits_to_hold_that_delay": 1
+  },
+  "moon": {
+   "digital_bits": 2,
+   "distance_m": 384400000,
+   "one_way_ticks": 1,
+   "protected_bits_to_hold_that_delay": 1
+  }
+ },
+ "safe_mode_example": {
+  "by_horizon": {
+   "0": {
+    "autonomous_minimum": 6,
+    "feedback_counting_minimum": 6,
+    "largest_image": 6
+   },
+   "1": {
+    "autonomous_minimum": 5,
+    "feedback_counting_minimum": 2,
+    "largest_image": 4
+   },
+   "2": {
+    "autonomous_minimum": 5,
+    "feedback_counting_minimum": 2,
+    "largest_image": 3
+   },
+   "3": {
+    "autonomous_minimum": 5,
+    "feedback_counting_minimum": 2,
+    "largest_image": 2
+   },
+   "4": {
+    "autonomous_minimum": 5,
+    "feedback_counting_minimum": 2,
+    "largest_image": 2
+   },
+   "5": {
+    "autonomous_minimum": 5,
+    "feedback_counting_minimum": 2,
+    "largest_image": 2
+   }
+  },
+  "states": [
+   "nominal",
+   "safe_hold",
+   "detumble",
+   "sun_acquisition",
+   "isolate_a",
+   "isolate_b"
+  ]
+ },
+ "symmetry_codes_H8": {
+  "cyclic_order_16_binary": {
+   "colliding_window_pairs": 0,
+   "counting_bound": 2,
+   "idle_bound": 2,
+   "states": 16,
+   "symbols": 2
+  },
+  "dihedral_order_64_ternary": {
+   "colliding_window_pairs": 0,
+   "counting_bound": 2,
+   "idle_bound": 3,
+   "states": 64,
+   "symbols": 3
+  },
+  "dihedral_order_8_binary": {
+   "colliding_window_pairs": 0,
+   "counting_bound": 2,
+   "idle_bound": 2,
+   "states": 8,
+   "symbols": 2
+  }
+ }
+}

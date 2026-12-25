@@ -1,0 +1,22 @@
+{
+ "blackout_speedup_vs_dense": 22.46,
+ "blackout_speedup_vs_structured": 6.065,
+ "disclaimer": "Mathematical/algorithmic research prototype evaluated on synthetic orbital and attitude scenarios only; NOT flight-certified avionics or operational space-traffic software.",
+ "machine": "x86_64, CPython 3.14.8, gcc -O3 -std=c99",
+ "note": "medians, one thread; not reproducible byte for byte",
+ "ns_per_step": {
+  "rk4_python": 3650.0,
+  "rodrigues_python": 1869.0,
+  "wy_c99": 15.72,
+  "wy_c99_with_python_list_conversion": 387.5,
+  "wy_python": 1350.0
+ },
+ "steps": 100000,
+ "us_per_station_blackout_24_rows": {
+  "dense_refactorization": 299.1,
+  "structured_rebuild": 80.75,
+  "woodbury": 13.31
+ },
+ "wy_speedup_c99_over_python": 85.91,
+ "wy_speedup_c99_with_list_conversion": 3.48
+}
