@@ -26,7 +26,6 @@ jobs:
       OPENBLAS_NUM_THREADS: "1"
       MKL_NUM_THREADS: "1"
       OMP_NUM_THREADS: "1"
-      SPINCONTROL_WY_CACHE: ${{ runner.temp }}/spincontrol-wy-native
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
@@ -38,6 +37,7 @@ jobs:
       - run: sha256sum -c SHA256SUMS
       - name: Compare the three isolated test runs
         run: |
+          export SPINCONTROL_WY_CACHE="$RUNNER_TEMP/spincontrol-wy-native"
           python3 -I -B tests/verify_all.py > "$RUNNER_TEMP/spincontrol-normal.json"
           python3 -I -O -B tests/verify_all.py > "$RUNNER_TEMP/spincontrol-optimized.json"
           python3 -I -B -W error tests/verify_all.py > "$RUNNER_TEMP/spincontrol-strict.json"

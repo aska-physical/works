@@ -2,99 +2,99 @@
  "cost_relative_to_exact_at_matched_accuracy": {
   "N32": {
    "cayley_bloch": {
-    "0.0001": 22.2,
-    "0.01": 2.08,
-    "1e-06": 355.0,
+    "0.0001": 21.9,
+    "0.01": 2.06,
+    "1e-06": 351.0,
     "1e-08": null,
     "1e-10": null
    },
    "rk4_bloch": {
     "0.0001": 1.45,
-    "0.01": 0.726,
-    "1e-06": 5.81,
+    "0.01": 0.725,
+    "1e-06": 5.8,
     "1e-08": 17.4,
-    "1e-10": 46.5
+    "1e-10": 46.4
    }
   },
   "N8": {
    "cayley_bloch": {
-    "0.0001": 66.5,
-    "0.01": 8.32,
-    "1e-06": 710.0,
+    "0.0001": 65.8,
+    "0.01": 8.22,
+    "1e-06": 702.0,
     "1e-08": null,
     "1e-10": null
    },
    "rk4_bloch": {
-    "0.0001": 5.81,
+    "0.0001": 5.8,
     "0.01": 2.18,
     "1e-06": 17.4,
-    "1e-08": 69.7,
+    "1e-08": 69.6,
     "1e-10": 186.0
    }
   }
  },
  "loss_and_gradient_ms": {
   "members": 147,
-  "native_cayley_bloch": 0.379,
-  "native_exact": 0.547,
-  "native_rk4_bloch": 0.397,
-  "numpy_exact": 47.6,
-  "numpy_expm_frechet": 212.0,
+  "native_cayley_bloch": 0.376,
+  "native_exact": 0.549,
+  "native_rk4_bloch": 0.398,
+  "numpy_exact": 51.5,
+  "numpy_expm_frechet": 205.0,
   "slices": 256
  },
  "one_design_mean_fidelity": [
   {
    "evaluations": 158,
    "scheme": "exact",
-   "seconds": 0.0372,
+   "seconds": 0.0364,
    "slices": 8
   },
   {
    "evaluations": 273,
    "scheme": "exact",
-   "seconds": 0.0764,
+   "seconds": 0.0776,
    "slices": 32
   },
   {
    "evaluations": 280,
    "scheme": "rk4",
-   "seconds": 0.0515,
+   "seconds": 0.0532,
    "slices": 32
   },
   {
    "evaluations": 284,
    "scheme": "cayley",
-   "seconds": 0.0727,
+   "seconds": 0.0733,
    "slices": 32
   },
   {
    "evaluations": 272,
    "scheme": "exact",
-   "seconds": 0.205,
+   "seconds": 0.215,
    "slices": 256
   },
   {
    "evaluations": 162,
    "scheme": "rk4",
-   "seconds": 0.0963,
+   "seconds": 0.0999,
    "slices": 256
   }
  ],
  "prefix_scan_numpy": [
   {
    "sequential_depth": 255,
-   "sequential_ms": 0.369,
+   "sequential_ms": 0.383,
    "slices": 256,
    "tree_depth": 8,
-   "tree_ms": 0.14,
+   "tree_ms": 0.145,
    "tree_multiplications": 1793
   },
   {
    "sequential_depth": 4095,
-   "sequential_ms": 6.16,
+   "sequential_ms": 6.31,
    "slices": 4096,
    "tree_depth": 12,
-   "tree_ms": 3.18,
+   "tree_ms": 3.33,
    "tree_multiplications": 45057
   }
  ]
