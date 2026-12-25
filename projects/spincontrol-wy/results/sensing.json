@@ -1,0 +1,745 @@
+{
+ "best": {
+  "cpmg_hard": {
+   "chi_mean": 0.00402902,
+   "eta_nT_per_rtHz": 166.32,
+   "pulses": 8,
+   "rabi_error": 0.05,
+   "response_retained": 0.818768,
+   "total_us": 8.0
+  },
+  "cpmg_hard_no_pulse_error": {
+   "chi_mean": 0.171748,
+   "eta_nT_per_rtHz": 37.1829,
+   "pulses": 256,
+   "rabi_error": 0.0,
+   "response_retained": 0.842111,
+   "total_us": 256.0
+  },
+  "tapered_shaped_keep0.8": {
+   "chi_mean": 0.0769689,
+   "eta_nT_per_rtHz": 53.5613,
+   "full_band_dB": 19.4224,
+   "near_band_dB": 19.4224,
+   "pulses": 64,
+   "rabi_error": 0.05,
+   "response_retained": 0.818949,
+   "third_harmonic_dB": 18.9016,
+   "total_us": 64.0
+  },
+  "tapered_shaped_keep0.9": {
+   "chi_mean": 0.0769714,
+   "eta_nT_per_rtHz": 53.5615,
+   "full_band_dB": 19.4218,
+   "near_band_dB": 19.4218,
+   "pulses": 64,
+   "rabi_error": 0.05,
+   "response_retained": 0.818947,
+   "third_harmonic_dB": 18.9014,
+   "total_us": 64.0
+  },
+  "tapered_shaped_keep0.95": {
+   "chi_mean": 0.15541,
+   "eta_nT_per_rtHz": 55.3941,
+   "full_band_dB": 21.3482,
+   "near_band_dB": 21.3482,
+   "pulses": 64,
+   "rabi_error": 0.05,
+   "response_retained": 0.791852,
+   "third_harmonic_dB": 14.2482,
+   "total_us": 64.0
+  },
+  "xy8_corpse_in_bb1": {
+   "chi_mean": 0.159083,
+   "eta_nT_per_rtHz": 37.9408,
+   "pulses": 256,
+   "rabi_error": 0.05,
+   "response_retained": 0.82529,
+   "total_us": 256.0
+  },
+  "xy8_hard": {
+   "chi_mean": 0.163937,
+   "eta_nT_per_rtHz": 37.8302,
+   "pulses": 256,
+   "rabi_error": 0.05,
+   "response_retained": 0.827702,
+   "total_us": 256.0
+  },
+  "xy8_hard_no_pulse_error": {
+   "chi_mean": 0.171748,
+   "eta_nT_per_rtHz": 37.1829,
+   "pulses": 256,
+   "rabi_error": 0.0,
+   "response_retained": 0.842111,
+   "total_us": 256.0
+  },
+  "xy8_shaped": {
+   "chi_mean": 0.161895,
+   "eta_nT_per_rtHz": 37.7465,
+   "pulses": 256,
+   "rabi_error": 0.05,
+   "response_retained": 0.829538,
+   "total_us": 256.0
+  }
+ },
+ "monte_carlo_64_pulses": {
+  "cpmg_hard": {
+   "predicted": 0.0175132,
+   "simulated": 0.050619,
+   "standard_error": 0.00174458
+  },
+  "xy8_corpse_in_bb1": {
+   "predicted": 0.929894,
+   "simulated": 0.934035,
+   "standard_error": 0.00213526
+  },
+  "xy8_hard": {
+   "predicted": 0.941727,
+   "simulated": 0.944857,
+   "standard_error": 0.00210936
+  },
+  "xy8_shaped": {
+   "predicted": 0.936656,
+   "simulated": 0.939972,
+   "standard_error": 0.0021997
+  }
+ },
+ "selectivity": {
+  "finite_train": [
+   {
+    "coth": 20.0167,
+    "leaky_accumulator": 4.90245,
+    "phase_accumulation": 5.0,
+    "pulses": 5
+   },
+   {
+    "coth": 20.0167,
+    "leaky_accumulator": 10.0187,
+    "phase_accumulation": 11.0,
+    "pulses": 11
+   },
+   {
+    "coth": 20.0167,
+    "leaky_accumulator": 15.6492,
+    "phase_accumulation": 21.0,
+    "pulses": 21
+   },
+   {
+    "coth": 20.0167,
+    "leaky_accumulator": 19.7741,
+    "phase_accumulation": 51.0,
+    "pulses": 51
+   },
+   {
+    "coth": 20.0167,
+    "leaky_accumulator": 20.015,
+    "phase_accumulation": 101.0,
+    "pulses": 101
+   }
+  ],
+  "finite_width": [
+   {
+    "coth": 20.0167,
+    "duty_cycle": 0.1,
+    "measured": 20.0167
+   },
+   {
+    "coth": 20.0167,
+    "duty_cycle": 0.5,
+    "measured": 20.0167
+   },
+   {
+    "coth": 20.0167,
+    "duty_cycle": 0.9,
+    "measured": 20.0167
+   }
+  ],
+  "saturation": [
+   {
+    "closed_form": 20.0147,
+    "coth": 20.0167,
+    "measured": 20.0147,
+    "theta_deg": 0.0405142,
+    "theta_over_knee": 0.01
+   },
+   {
+    "closed_form": 19.8188,
+    "coth": 20.0167,
+    "measured": 19.8188,
+    "theta_deg": 0.405142,
+    "theta_over_knee": 0.1
+   },
+   {
+    "closed_form": 10.024,
+    "coth": 20.0167,
+    "measured": 10.024,
+    "theta_deg": 4.05142,
+    "theta_over_knee": 1.0
+   },
+   {
+    "closed_form": 1.0,
+    "coth": 20.0167,
+    "measured": 1.0,
+    "theta_deg": 17.9679,
+    "theta_over_knee": 4.43496
+   },
+   {
+    "closed_form": 0.194225,
+    "coth": 20.0167,
+    "measured": 0.194225,
+    "theta_deg": 45.0,
+    "theta_over_knee": 11.1072
+   },
+   {
+    "closed_form": 0.0748597,
+    "coth": 20.0167,
+    "measured": 0.0748597,
+    "theta_deg": 90.0,
+    "theta_over_knee": 22.2144
+   }
+  ],
+  "small_angle": [
+   {
+    "coth": 100.003,
+    "h_over_T2": 0.02,
+    "measured": 100.003,
+    "relative_error": 4.99971e-09
+   },
+   {
+    "coth": 20.0167,
+    "h_over_T2": 0.1,
+    "measured": 20.0167,
+    "relative_error": 1.99709e-10
+   },
+   {
+    "coth": 4.08299,
+    "h_over_T2": 0.5,
+    "measured": 4.08299,
+    "relative_error": 7.71627e-12
+   },
+   {
+    "coth": 1.31304,
+    "h_over_T2": 2.0,
+    "measured": 1.31304,
+    "relative_error": 2.98428e-13
+   }
+  ]
+ },
+ "settings": {
+  "T2_markov_us": 500.0,
+  "contrast": 0.03,
+  "overhead_us": 5.0,
+  "pulse_width_ns": {
+   "corpse_in_bb1": 166.667,
+   "hard": 20.0,
+   "shaped": 140.0
+  },
+  "rabi_MHz": 25,
+  "seed": 20241225,
+  "signal_MHz": 0.5,
+  "spacing_us": 1.0
+ },
+ "trains": {
+  "cpmg_hard": [
+   {
+    "chi_mean": 0.00402902,
+    "eta_nT_per_rtHz": 166.32,
+    "pulses": 8,
+    "rabi_error": 0.05,
+    "response_retained": 0.818768,
+    "total_us": 8.0
+   },
+   {
+    "chi_mean": 0.00661634,
+    "eta_nT_per_rtHz": 179.158,
+    "pulses": 16,
+    "rabi_error": 0.05,
+    "response_retained": 0.490823,
+    "total_us": 16.0
+   },
+   {
+    "chi_mean": 0.01126,
+    "eta_nT_per_rtHz": 261.884,
+    "pulses": 32,
+    "rabi_error": 0.05,
+    "response_retained": 0.230097,
+    "total_us": 32.0
+   },
+   {
+    "chi_mean": 0.0245496,
+    "eta_nT_per_rtHz": 2504.62,
+    "full_band_dB": -17.9153,
+    "near_band_dB": -17.9153,
+    "pulses": 64,
+    "rabi_error": 0.05,
+    "response_retained": 0.0175132,
+    "third_harmonic_dB": 9.41204,
+    "total_us": 64.0
+   },
+   {
+    "chi_mean": 0.0504979,
+    "eta_nT_per_rtHz": 267.876,
+    "pulses": 128,
+    "rabi_error": 0.05,
+    "response_retained": 0.129192,
+    "total_us": 128.0
+   },
+   {
+    "chi_mean": 0.0986958,
+    "eta_nT_per_rtHz": 382.11,
+    "pulses": 256,
+    "rabi_error": 0.05,
+    "response_retained": 0.0819455,
+    "total_us": 256.0
+   },
+   {
+    "chi_mean": 0.19449,
+    "eta_nT_per_rtHz": 537.871,
+    "pulses": 512,
+    "rabi_error": 0.05,
+    "response_retained": 0.0683579,
+    "total_us": 512.0
+   }
+  ],
+  "cpmg_hard_no_pulse_error": [
+   {
+    "chi_mean": 0.0053377,
+    "eta_nT_per_rtHz": 136.919,
+    "pulses": 8,
+    "rabi_error": 0.0,
+    "response_retained": 0.994582,
+    "total_us": 8.0
+   },
+   {
+    "chi_mean": 0.0107038,
+    "eta_nT_per_rtHz": 88.8896,
+    "pulses": 16,
+    "rabi_error": 0.0,
+    "response_retained": 0.98926,
+    "total_us": 16.0
+   },
+   {
+    "chi_mean": 0.0214388,
+    "eta_nT_per_rtHz": 61.5703,
+    "pulses": 32,
+    "rabi_error": 0.0,
+    "response_retained": 0.978697,
+    "total_us": 32.0
+   },
+   {
+    "chi_mean": 0.0429113,
+    "eta_nT_per_rtHz": 45.7916,
+    "pulses": 64,
+    "rabi_error": 0.0,
+    "response_retained": 0.957906,
+    "total_us": 64.0
+   },
+   {
+    "chi_mean": 0.085857,
+    "eta_nT_per_rtHz": 37.7136,
+    "pulses": 128,
+    "rabi_error": 0.0,
+    "response_retained": 0.917639,
+    "total_us": 128.0
+   },
+   {
+    "chi_mean": 0.171748,
+    "eta_nT_per_rtHz": 37.1829,
+    "pulses": 256,
+    "rabi_error": 0.0,
+    "response_retained": 0.842111,
+    "total_us": 256.0
+   },
+   {
+    "chi_mean": 0.343531,
+    "eta_nT_per_rtHz": 51.8444,
+    "pulses": 512,
+    "rabi_error": 0.0,
+    "response_retained": 0.709194,
+    "total_us": 512.0
+   }
+  ],
+  "tapered_shaped_keep0.8": [
+   {
+    "chi_mean": 0.0769689,
+    "eta_nT_per_rtHz": 53.5613,
+    "full_band_dB": 19.4224,
+    "near_band_dB": 19.4224,
+    "pulses": 64,
+    "rabi_error": 0.05,
+    "response_retained": 0.818949,
+    "third_harmonic_dB": 18.9016,
+    "total_us": 64.0
+   }
+  ],
+  "tapered_shaped_keep0.9": [
+   {
+    "chi_mean": 0.0769714,
+    "eta_nT_per_rtHz": 53.5615,
+    "full_band_dB": 19.4218,
+    "near_band_dB": 19.4218,
+    "pulses": 64,
+    "rabi_error": 0.05,
+    "response_retained": 0.818947,
+    "third_harmonic_dB": 18.9014,
+    "total_us": 64.0
+   }
+  ],
+  "tapered_shaped_keep0.95": [
+   {
+    "chi_mean": 0.15541,
+    "eta_nT_per_rtHz": 55.3941,
+    "full_band_dB": 21.3482,
+    "near_band_dB": 21.3482,
+    "pulses": 64,
+    "rabi_error": 0.05,
+    "response_retained": 0.791852,
+    "third_harmonic_dB": 14.2482,
+    "total_us": 64.0
+   }
+  ],
+  "xy8_corpse_in_bb1": [
+   {
+    "chi_mean": 0.00494306,
+    "eta_nT_per_rtHz": 141.435,
+    "pulses": 8,
+    "rabi_error": 0.05,
+    "response_retained": 0.962827,
+    "total_us": 8.0
+   },
+   {
+    "chi_mean": 0.0099135,
+    "eta_nT_per_rtHz": 91.785,
+    "pulses": 16,
+    "rabi_error": 0.05,
+    "response_retained": 0.958053,
+    "total_us": 16.0
+   },
+   {
+    "chi_mean": 0.0198569,
+    "eta_nT_per_rtHz": 63.5256,
+    "pulses": 32,
+    "rabi_error": 0.05,
+    "response_retained": 0.948574,
+    "total_us": 32.0
+   },
+   {
+    "chi_mean": 0.0397459,
+    "eta_nT_per_rtHz": 47.171,
+    "full_band_dB": 17.54,
+    "near_band_dB": 17.54,
+    "pulses": 64,
+    "rabi_error": 0.05,
+    "response_retained": 0.929894,
+    "third_harmonic_dB": 12.0577,
+    "total_us": 64.0
+   },
+   {
+    "chi_mean": 0.0795248,
+    "eta_nT_per_rtHz": 38.7268,
+    "pulses": 128,
+    "rabi_error": 0.05,
+    "response_retained": 0.89363,
+    "total_us": 128.0
+   },
+   {
+    "chi_mean": 0.159083,
+    "eta_nT_per_rtHz": 37.9408,
+    "pulses": 256,
+    "rabi_error": 0.05,
+    "response_retained": 0.82529,
+    "total_us": 256.0
+   },
+   {
+    "chi_mean": 0.318198,
+    "eta_nT_per_rtHz": 52.2352,
+    "pulses": 512,
+    "rabi_error": 0.05,
+    "response_retained": 0.703888,
+    "total_us": 512.0
+   }
+  ],
+  "xy8_corpse_in_bb1_error_scan": [
+   {
+    "chi_mean": 0.159214,
+    "eta_nT_per_rtHz": 37.9293,
+    "pulses": 256,
+    "rabi_error": 0.0,
+    "response_retained": 0.825539,
+    "total_us": 256.0
+   },
+   {
+    "chi_mean": 0.158763,
+    "eta_nT_per_rtHz": 37.9701,
+    "pulses": 256,
+    "rabi_error": 0.1,
+    "response_retained": 0.824653,
+    "total_us": 256.0
+   },
+   {
+    "chi_mean": 0.158353,
+    "eta_nT_per_rtHz": 38.011,
+    "pulses": 256,
+    "rabi_error": 0.15,
+    "response_retained": 0.823766,
+    "total_us": 256.0
+   },
+   {
+    "chi_mean": 0.157692,
+    "eta_nT_per_rtHz": 38.0779,
+    "pulses": 256,
+    "rabi_error": 0.2,
+    "response_retained": 0.822318,
+    "total_us": 256.0
+   }
+  ],
+  "xy8_hard": [
+   {
+    "chi_mean": 0.00516467,
+    "eta_nT_per_rtHz": 139.388,
+    "pulses": 8,
+    "rabi_error": 0.05,
+    "response_retained": 0.976962,
+    "total_us": 8.0
+   },
+   {
+    "chi_mean": 0.0103548,
+    "eta_nT_per_rtHz": 90.4787,
+    "pulses": 16,
+    "rabi_error": 0.05,
+    "response_retained": 0.971884,
+    "total_us": 16.0
+   },
+   {
+    "chi_mean": 0.0207318,
+    "eta_nT_per_rtHz": 62.6539,
+    "pulses": 32,
+    "rabi_error": 0.05,
+    "response_retained": 0.961771,
+    "total_us": 32.0
+   },
+   {
+    "chi_mean": 0.0414636,
+    "eta_nT_per_rtHz": 46.5783,
+    "full_band_dB": 17.5176,
+    "near_band_dB": 17.5176,
+    "pulses": 64,
+    "rabi_error": 0.05,
+    "response_retained": 0.941727,
+    "third_harmonic_dB": 9.54895,
+    "total_us": 64.0
+   },
+   {
+    "chi_mean": 0.0827512,
+    "eta_nT_per_rtHz": 38.3484,
+    "pulses": 128,
+    "rabi_error": 0.05,
+    "response_retained": 0.902448,
+    "total_us": 128.0
+   },
+   {
+    "chi_mean": 0.163937,
+    "eta_nT_per_rtHz": 37.8302,
+    "pulses": 256,
+    "rabi_error": 0.05,
+    "response_retained": 0.827702,
+    "total_us": 256.0
+   },
+   {
+    "chi_mean": 0.315768,
+    "eta_nT_per_rtHz": 52.823,
+    "pulses": 512,
+    "rabi_error": 0.05,
+    "response_retained": 0.696055,
+    "total_us": 512.0
+   }
+  ],
+  "xy8_hard_error_scan": [
+   {
+    "chi_mean": 0.168387,
+    "eta_nT_per_rtHz": 37.4443,
+    "pulses": 256,
+    "rabi_error": 0.0,
+    "response_retained": 0.836233,
+    "total_us": 256.0
+   },
+   {
+    "chi_mean": 0.118214,
+    "eta_nT_per_rtHz": 45.8759,
+    "pulses": 256,
+    "rabi_error": 0.1,
+    "response_retained": 0.682541,
+    "total_us": 256.0
+   },
+   {
+    "chi_mean": 0.117567,
+    "eta_nT_per_rtHz": 83.1569,
+    "pulses": 256,
+    "rabi_error": 0.15,
+    "response_retained": 0.376543,
+    "total_us": 256.0
+   },
+   {
+    "chi_mean": 0.106484,
+    "eta_nT_per_rtHz": 90.3168,
+    "pulses": 256,
+    "rabi_error": 0.2,
+    "response_retained": 0.346693,
+    "total_us": 256.0
+   }
+  ],
+  "xy8_hard_no_pulse_error": [
+   {
+    "chi_mean": 0.0053377,
+    "eta_nT_per_rtHz": 136.919,
+    "pulses": 8,
+    "rabi_error": 0.0,
+    "response_retained": 0.994582,
+    "total_us": 8.0
+   },
+   {
+    "chi_mean": 0.0107038,
+    "eta_nT_per_rtHz": 88.8896,
+    "pulses": 16,
+    "rabi_error": 0.0,
+    "response_retained": 0.98926,
+    "total_us": 16.0
+   },
+   {
+    "chi_mean": 0.0214388,
+    "eta_nT_per_rtHz": 61.5703,
+    "pulses": 32,
+    "rabi_error": 0.0,
+    "response_retained": 0.978697,
+    "total_us": 32.0
+   },
+   {
+    "chi_mean": 0.0429113,
+    "eta_nT_per_rtHz": 45.7916,
+    "pulses": 64,
+    "rabi_error": 0.0,
+    "response_retained": 0.957906,
+    "total_us": 64.0
+   },
+   {
+    "chi_mean": 0.085857,
+    "eta_nT_per_rtHz": 37.7136,
+    "pulses": 128,
+    "rabi_error": 0.0,
+    "response_retained": 0.917639,
+    "total_us": 128.0
+   },
+   {
+    "chi_mean": 0.171748,
+    "eta_nT_per_rtHz": 37.1829,
+    "pulses": 256,
+    "rabi_error": 0.0,
+    "response_retained": 0.842111,
+    "total_us": 256.0
+   },
+   {
+    "chi_mean": 0.343531,
+    "eta_nT_per_rtHz": 51.8444,
+    "pulses": 512,
+    "rabi_error": 0.0,
+    "response_retained": 0.709194,
+    "total_us": 512.0
+   }
+  ],
+  "xy8_shaped": [
+   {
+    "chi_mean": 0.00503057,
+    "eta_nT_per_rtHz": 140.327,
+    "pulses": 8,
+    "rabi_error": 0.05,
+    "response_retained": 0.970425,
+    "total_us": 8.0
+   },
+   {
+    "chi_mean": 0.0100888,
+    "eta_nT_per_rtHz": 91.0743,
+    "pulses": 16,
+    "rabi_error": 0.05,
+    "response_retained": 0.965529,
+    "total_us": 16.0
+   },
+   {
+    "chi_mean": 0.020208,
+    "eta_nT_per_rtHz": 63.0448,
+    "pulses": 32,
+    "rabi_error": 0.05,
+    "response_retained": 0.955808,
+    "total_us": 32.0
+   },
+   {
+    "chi_mean": 0.0404486,
+    "eta_nT_per_rtHz": 46.8304,
+    "full_band_dB": 17.538,
+    "near_band_dB": 17.538,
+    "pulses": 64,
+    "rabi_error": 0.05,
+    "response_retained": 0.936656,
+    "third_harmonic_dB": 11.4445,
+    "total_us": 64.0
+   },
+   {
+    "chi_mean": 0.0809307,
+    "eta_nT_per_rtHz": 38.4743,
+    "pulses": 128,
+    "rabi_error": 0.05,
+    "response_retained": 0.899495,
+    "total_us": 128.0
+   },
+   {
+    "chi_mean": 0.161895,
+    "eta_nT_per_rtHz": 37.7465,
+    "pulses": 256,
+    "rabi_error": 0.05,
+    "response_retained": 0.829538,
+    "total_us": 256.0
+   },
+   {
+    "chi_mean": 0.323823,
+    "eta_nT_per_rtHz": 52.1141,
+    "pulses": 512,
+    "rabi_error": 0.05,
+    "response_retained": 0.705524,
+    "total_us": 512.0
+   }
+  ],
+  "xy8_shaped_error_scan": [
+   {
+    "chi_mean": 0.161886,
+    "eta_nT_per_rtHz": 37.747,
+    "pulses": 256,
+    "rabi_error": 0.0,
+    "response_retained": 0.829526,
+    "total_us": 256.0
+   },
+   {
+    "chi_mean": 0.161921,
+    "eta_nT_per_rtHz": 37.7448,
+    "pulses": 256,
+    "rabi_error": 0.1,
+    "response_retained": 0.829576,
+    "total_us": 256.0
+   },
+   {
+    "chi_mean": 0.161827,
+    "eta_nT_per_rtHz": 37.753,
+    "pulses": 256,
+    "rabi_error": 0.15,
+    "response_retained": 0.829396,
+    "total_us": 256.0
+   },
+   {
+    "chi_mean": 0.160909,
+    "eta_nT_per_rtHz": 37.8293,
+    "pulses": 256,
+    "rabi_error": 0.2,
+    "response_retained": 0.827723,
+    "total_us": 256.0
+   }
+  ]
+ }
+}
