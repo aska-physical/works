@@ -1,0 +1,490 @@
+{
+ "attack_size_prior_std": 2.463641298361422,
+ "audit": {
+  "added_site": 1,
+  "best_of_500_linear_processors": 2.5319097084721562,
+  "ceiling_nats": 2.5319097084716478,
+  "increment_nats": 0.752554120332642,
+  "one_target_after": {
+   "ceiling": 0.4161751512220529,
+   "processors": {
+    "linear": {
+     "nats": 0.42000590869966975,
+     "standard_error": 0.0023651102606722933
+    },
+    "quadratic": {
+     "nats": 0.41994615001644187,
+     "standard_error": 0.0023653862410047627
+    },
+    "random features": {
+     "nats": 0.4183951355491302,
+     "standard_error": 0.0023622559128831278
+    }
+   }
+  },
+  "one_target_before": {
+   "ceiling": 0.13439755533450612,
+   "processors": {
+    "linear": {
+     "nats": 0.13554083764952227,
+     "standard_error": 0.0015404975790047387
+    },
+    "quadratic": {
+     "nats": 0.1354873699987831,
+     "standard_error": 0.0015409263718475412
+    },
+    "random features": {
+     "nats": 0.13396815483365507,
+     "standard_error": 0.0015469921024152385
+    }
+   }
+  },
+  "schur_increment_nats": 0.7525541203326418,
+  "sites": [
+   4,
+   2,
+   12,
+   20
+  ],
+  "with_added_sensor_nats": 3.2844638288042898
+ },
+ "exhaustive_optimum": {
+  "rho": {
+   "0.0": {
+    "diagonal": 2.290845094490468,
+    "greedy": 2.290845094490468,
+    "greedy_with_swaps": 2.290845094490468,
+    "optimum": 2.2908450944904644
+   },
+   "0.5": {
+    "diagonal": 2.38514566033947,
+    "greedy": 2.4300420178865467,
+    "greedy_with_swaps": 2.4300420178865467,
+    "optimum": 2.4300420178865494
+   },
+   "0.9": {
+    "diagonal": 2.9210671922038594,
+    "greedy": 3.5557902060066695,
+    "greedy_with_swaps": 3.5557902060066695,
+    "optimum": 3.5557902060066695
+   },
+   "0.99": {
+    "diagonal": 3.265444933084569,
+    "greedy": 5.138717172137145,
+    "greedy_with_swaps": 5.138717172137145,
+    "optimum": 5.138717172137142
+   }
+  },
+  "sensors": 5,
+  "subsets": 142506
+ },
+ "fronts": 3,
+ "grid": "IEEE-30",
+ "rho": {
+  "0.0": {
+   "greedy": {
+    "celf_evaluations": 61,
+    "celf_information": 2.8998993663890964,
+    "celf_matches": true,
+    "certified_evaluations": 32,
+    "certified_matches": true,
+    "evaluations_full": 240,
+    "exchange_information": 2.9081660900851993,
+    "steps_with_rising_gain": 0
+   },
+   "median_ambient_deg": 0.02338726501402252,
+   "plans": {
+    "betweenness": {
+     "fdi_auc_diagonal": 0.6767893525,
+     "fdi_auc_whitened": 0.683170505,
+     "fdi_false_alarm_diagonal_nominal1pct": 0.0098,
+     "fdi_pd1_diagonal": 0.116,
+     "fdi_pd1_whitened": 0.11962120800232082,
+     "information_nats": 1.5128260725783433,
+     "mse_diagonal": 0.7286468385746643,
+     "mse_modes_whitened": 0.6848305093338102,
+     "mse_whitened": 0.7286468385746643,
+     "outage_auc_diagonal": 0.97411008,
+     "outage_auc_whitened": 0.97380006,
+     "outage_named_whitened": 0.8476,
+     "outage_pd1_diagonal": 0.9222,
+     "outage_pd1_whitened": 0.9167,
+     "snr_diagonal_geomean": 0.3838273584259991,
+     "snr_filter_gain_max": 1.0000000000000002,
+     "snr_whitened_geomean": 0.3838273584259991
+    },
+    "degree": {
+     "fdi_auc_diagonal": 0.7208682225,
+     "fdi_auc_whitened": 0.7239417175,
+     "fdi_false_alarm_diagonal_nominal1pct": 0.009,
+     "fdi_pd1_diagonal": 0.13735,
+     "fdi_pd1_whitened": 0.13179061415601886,
+     "information_nats": 1.6698218635612065,
+     "mse_diagonal": 0.7054370308113331,
+     "mse_modes_whitened": 0.6998210852397658,
+     "mse_whitened": 0.7054370308113331,
+     "outage_auc_diagonal": 0.97724827,
+     "outage_auc_whitened": 0.97643673,
+     "outage_named_whitened": 0.8596,
+     "outage_pd1_diagonal": 0.925,
+     "outage_pd1_whitened": 0.9232,
+     "snr_diagonal_geomean": 0.5017532810207619,
+     "snr_filter_gain_max": 1.0000000000000002,
+     "snr_whitened_geomean": 0.5017532810207619
+    },
+    "diagonal": {
+     "fdi_auc_diagonal": 0.93071202,
+     "fdi_auc_whitened": 0.92826674,
+     "fdi_false_alarm_diagonal_nominal1pct": 0.00955,
+     "fdi_pd1_diagonal": 0.5149,
+     "fdi_pd1_whitened": 0.5,
+     "information_nats": 2.8998993663890964,
+     "mse_diagonal": 0.5736895857804007,
+     "mse_modes_whitened": 0.7168455595982807,
+     "mse_whitened": 0.5736895857804007,
+     "outage_auc_diagonal": 0.97782915,
+     "outage_auc_whitened": 0.97801087,
+     "outage_named_whitened": 0.9024,
+     "outage_pd1_diagonal": 0.9327,
+     "outage_pd1_whitened": 0.9344,
+     "snr_diagonal_geomean": 1.3682355525374228,
+     "snr_filter_gain_max": 1.0000000000000002,
+     "snr_whitened_geomean": 1.368235552537423
+    },
+    "random": {
+     "fdi_auc_whitened": 0.7427658390625,
+     "fdi_pd1_whitened": 0.18933060427012421,
+     "information_nats": 1.7251270422552594,
+     "information_sd": 0.30272605806320146,
+     "mse_diagonal": 0.7158351532529025,
+     "mse_whitened": 0.7158351532529025,
+     "outage_auc_whitened": 0.9749493749999999,
+     "snr_whitened_geomean": 0.5635990179852326
+    },
+    "schur": {
+     "fdi_auc_diagonal": 0.9297874225,
+     "fdi_auc_whitened": 0.9283234675,
+     "fdi_false_alarm_diagonal_nominal1pct": 0.00905,
+     "fdi_pd1_diagonal": 0.51215,
+     "fdi_pd1_whitened": 0.5,
+     "information_nats": 2.8998993663890964,
+     "mse_diagonal": 0.5736895857804007,
+     "mse_modes_whitened": 0.7168455595982807,
+     "mse_whitened": 0.5736895857804007,
+     "outage_auc_diagonal": 0.97868292,
+     "outage_auc_whitened": 0.97914601,
+     "outage_named_whitened": 0.9024,
+     "outage_pd1_diagonal": 0.9381,
+     "outage_pd1_whitened": 0.9391,
+     "snr_diagonal_geomean": 1.3682355525374228,
+     "snr_filter_gain_max": 1.0000000000000002,
+     "snr_whitened_geomean": 1.368235552537423
+    }
+   }
+  },
+  "0.5": {
+   "greedy": {
+    "celf_evaluations": 52,
+    "celf_information": 3.2054245857568415,
+    "celf_matches": false,
+    "certified_evaluations": 86,
+    "certified_matches": true,
+    "evaluations_full": 240,
+    "exchange_information": 3.205424585756841,
+    "steps_with_rising_gain": 1
+   },
+   "median_ambient_deg": 0.02338726501402252,
+   "plans": {
+    "betweenness": {
+     "fdi_auc_diagonal": 0.69050383,
+     "fdi_auc_whitened": 0.728623435,
+     "fdi_false_alarm_diagonal_nominal1pct": 0.01055,
+     "fdi_pd1_diagonal": 0.1016,
+     "fdi_pd1_whitened": 0.18424122410831462,
+     "information_nats": 1.595944836103729,
+     "mse_diagonal": 0.7686421988917255,
+     "mse_modes_whitened": 0.7587021158099757,
+     "mse_whitened": 0.7157186212505651,
+     "outage_auc_diagonal": 0.97244845,
+     "outage_auc_whitened": 0.97799648,
+     "outage_named_whitened": 0.8639,
+     "outage_pd1_diagonal": 0.906,
+     "outage_pd1_whitened": 0.9306,
+     "snr_diagonal_geomean": 0.3112457444226315,
+     "snr_filter_gain_max": 1.4850033047213307,
+     "snr_whitened_geomean": 0.38198562897435384
+    },
+    "degree": {
+     "fdi_auc_diagonal": 0.7324049275,
+     "fdi_auc_whitened": 0.7638441675,
+     "fdi_false_alarm_diagonal_nominal1pct": 0.0091,
+     "fdi_pd1_diagonal": 0.12095,
+     "fdi_pd1_whitened": 0.20101625624821567,
+     "information_nats": 1.7858979595526672,
+     "mse_diagonal": 0.7389355697548377,
+     "mse_modes_whitened": 0.7638217434920507,
+     "mse_whitened": 0.6922250796806286,
+     "outage_auc_diagonal": 0.97645839,
+     "outage_auc_whitened": 0.97962327,
+     "outage_named_whitened": 0.8722,
+     "outage_pd1_diagonal": 0.9148,
+     "outage_pd1_whitened": 0.9342,
+     "snr_diagonal_geomean": 0.4297933446259326,
+     "snr_filter_gain_max": 1.4738068458337448,
+     "snr_whitened_geomean": 0.5021933346911084
+    },
+    "diagonal": {
+     "fdi_auc_diagonal": 0.91239081,
+     "fdi_auc_whitened": 0.9363370675,
+     "fdi_false_alarm_diagonal_nominal1pct": 0.02355,
+     "fdi_pd1_diagonal": 0.3746,
+     "fdi_pd1_whitened": 0.5471702133577195,
+     "information_nats": 3.021756812188626,
+     "mse_diagonal": 0.580964747002886,
+     "mse_modes_whitened": 0.7274160767225591,
+     "mse_whitened": 0.5578945317491968,
+     "outage_auc_diagonal": 0.9765274,
+     "outage_auc_whitened": 0.97893069,
+     "outage_named_whitened": 0.9056,
+     "outage_pd1_diagonal": 0.9282,
+     "outage_pd1_whitened": 0.9424,
+     "snr_diagonal_geomean": 1.1223251391929494,
+     "snr_filter_gain_max": 1.604587860564586,
+     "snr_whitened_geomean": 1.3324561406613429
+    },
+    "random": {
+     "fdi_auc_whitened": 0.758518921875,
+     "fdi_pd1_whitened": 0.23081545592241434,
+     "information_nats": 1.7554189739092494,
+     "information_sd": 0.3381616284618161,
+     "mse_diagonal": 0.749091771705921,
+     "mse_whitened": 0.7085010811892081,
+     "outage_auc_whitened": 0.9759856874999999,
+     "snr_whitened_geomean": 0.5035266842146677
+    },
+    "schur": {
+     "fdi_auc_diagonal": 0.8977521625,
+     "fdi_auc_whitened": 0.9468139025,
+     "fdi_false_alarm_diagonal_nominal1pct": 0.02705,
+     "fdi_pd1_diagonal": 0.2789,
+     "fdi_pd1_whitened": 0.5696796819429599,
+     "information_nats": 3.205424585756841,
+     "mse_diagonal": 0.5586179455762599,
+     "mse_modes_whitened": 0.7315679201684816,
+     "mse_whitened": 0.5134308627732361,
+     "outage_auc_diagonal": 0.98205357,
+     "outage_auc_whitened": 0.98521266,
+     "outage_named_whitened": 0.9352,
+     "outage_pd1_diagonal": 0.9482,
+     "outage_pd1_whitened": 0.9607,
+     "snr_diagonal_geomean": 1.0224890548462082,
+     "snr_filter_gain_max": 2.0820823755259883,
+     "snr_whitened_geomean": 1.352488231645767
+    }
+   }
+  },
+  "0.9": {
+   "greedy": {
+    "celf_evaluations": 47,
+    "celf_information": 4.351230133277442,
+    "celf_matches": false,
+    "certified_evaluations": 125,
+    "certified_matches": true,
+    "evaluations_full": 240,
+    "exchange_information": 4.79844797509996,
+    "steps_with_rising_gain": 2
+   },
+   "median_ambient_deg": 0.02338726501402252,
+   "plans": {
+    "betweenness": {
+     "fdi_auc_diagonal": 0.703962955,
+     "fdi_auc_whitened": 0.819387285,
+     "fdi_false_alarm_diagonal_nominal1pct": 0.01545,
+     "fdi_pd1_diagonal": 0.07055,
+     "fdi_pd1_whitened": 0.3510575717872344,
+     "information_nats": 2.2839560820530567,
+     "mse_diagonal": 0.8006384871453744,
+     "mse_modes_whitened": 0.7576318943660398,
+     "mse_whitened": 0.6353520530321224,
+     "outage_auc_diagonal": 0.9708855,
+     "outage_auc_whitened": 0.98430392,
+     "outage_named_whitened": 0.8818,
+     "outage_pd1_diagonal": 0.8987,
+     "outage_pd1_whitened": 0.954,
+     "snr_diagonal_geomean": 0.30920801414731264,
+     "snr_filter_gain_max": 3.419883122927644,
+     "snr_whitened_geomean": 0.6037527348556676
+    },
+    "degree": {
+     "fdi_auc_diagonal": 0.7400889925,
+     "fdi_auc_whitened": 0.8572158075,
+     "fdi_false_alarm_diagonal_nominal1pct": 0.01385,
+     "fdi_pd1_diagonal": 0.07705,
+     "fdi_pd1_whitened": 0.4321593155826265,
+     "information_nats": 2.58179972459102,
+     "mse_diagonal": 0.7657344009096412,
+     "mse_modes_whitened": 0.7651010344726413,
+     "mse_whitened": 0.6100311872543493,
+     "outage_auc_diagonal": 0.97528263,
+     "outage_auc_whitened": 0.98392336,
+     "outage_named_whitened": 0.8767,
+     "outage_pd1_diagonal": 0.9044,
+     "outage_pd1_whitened": 0.9532,
+     "snr_diagonal_geomean": 0.44002143677666905,
+     "snr_filter_gain_max": 3.493937760537233,
+     "snr_whitened_geomean": 0.7961468353747267
+    },
+    "diagonal": {
+     "fdi_auc_diagonal": 0.893971295,
+     "fdi_auc_whitened": 0.96492803,
+     "fdi_false_alarm_diagonal_nominal1pct": 0.0457,
+     "fdi_pd1_diagonal": 0.22405,
+     "fdi_pd1_whitened": 0.7604213686552032,
+     "information_nats": 3.786133244504855,
+     "mse_diagonal": 0.5867848759808743,
+     "mse_modes_whitened": 0.7211506932640274,
+     "mse_whitened": 0.5061825618806903,
+     "outage_auc_diagonal": 0.97585712,
+     "outage_auc_whitened": 0.98273673,
+     "outage_named_whitened": 0.9104,
+     "outage_pd1_diagonal": 0.9235,
+     "outage_pd1_whitened": 0.9521,
+     "snr_diagonal_geomean": 1.0255537914458592,
+     "snr_filter_gain_max": 5.155413905148625,
+     "snr_whitened_geomean": 1.7584635331995258
+    },
+    "random": {
+     "fdi_auc_whitened": 0.8203933203125,
+     "fdi_pd1_whitened": 0.3896721344760682,
+     "information_nats": 2.447808554008245,
+     "information_sd": 0.4908657505858612,
+     "mse_diagonal": 0.7756970664683356,
+     "mse_whitened": 0.6444361462661092,
+     "outage_auc_whitened": 0.9807196750000001,
+     "snr_whitened_geomean": 0.7414984614044287
+    },
+    "schur": {
+     "fdi_auc_diagonal": 0.878348765,
+     "fdi_auc_whitened": 0.9916805325,
+     "fdi_false_alarm_diagonal_nominal1pct": 0.053,
+     "fdi_pd1_diagonal": 0.1459,
+     "fdi_pd1_whitened": 0.8959797176919782,
+     "information_nats": 4.79844797509996,
+     "mse_diagonal": 0.5613563992205212,
+     "mse_modes_whitened": 0.7188297199787833,
+     "mse_whitened": 0.40949746868097575,
+     "outage_auc_diagonal": 0.98288493,
+     "outage_auc_whitened": 0.98695005,
+     "outage_named_whitened": 0.951,
+     "outage_pd1_diagonal": 0.9445,
+     "outage_pd1_whitened": 0.9711,
+     "snr_diagonal_geomean": 0.9533908141203066,
+     "snr_filter_gain_max": 10.013415830808146,
+     "snr_whitened_geomean": 2.3187833386742445
+    }
+   }
+  },
+  "0.99": {
+   "greedy": {
+    "celf_evaluations": 45,
+    "celf_information": 5.358154109466165,
+    "celf_matches": false,
+    "certified_evaluations": 113,
+    "certified_matches": true,
+    "evaluations_full": 240,
+    "exchange_information": 6.498037571779896,
+    "steps_with_rising_gain": 2
+   },
+   "median_ambient_deg": 0.02338726501402252,
+   "plans": {
+    "betweenness": {
+     "fdi_auc_diagonal": 0.70713239,
+     "fdi_auc_whitened": 0.862258945,
+     "fdi_false_alarm_diagonal_nominal1pct": 0.016,
+     "fdi_pd1_diagonal": 0.0634,
+     "fdi_pd1_whitened": 0.46506432912899004,
+     "information_nats": 2.7281262464682268,
+     "mse_diagonal": 0.8078376520024453,
+     "mse_modes_whitened": 0.7485732172323175,
+     "mse_whitened": 0.5908917990138048,
+     "outage_auc_diagonal": 0.97049604,
+     "outage_auc_whitened": 0.98660735,
+     "outage_named_whitened": 0.8877,
+     "outage_pd1_diagonal": 0.8985,
+     "outage_pd1_whitened": 0.9627,
+     "snr_diagonal_geomean": 0.312915214075167,
+     "snr_filter_gain_max": 5.801095374842061,
+     "snr_whitened_geomean": 0.7964358365906835
+    },
+    "degree": {
+     "fdi_auc_diagonal": 0.7412587375,
+     "fdi_auc_whitened": 0.905414915,
+     "fdi_false_alarm_diagonal_nominal1pct": 0.01595,
+     "fdi_pd1_diagonal": 0.0674,
+     "fdi_pd1_whitened": 0.6063645512152082,
+     "information_nats": 3.292272038931218,
+     "mse_diagonal": 0.7717641379194721,
+     "mse_modes_whitened": 0.7562214408808329,
+     "mse_whitened": 0.5625585008713663,
+     "outage_auc_diagonal": 0.97505757,
+     "outage_auc_whitened": 0.98540997,
+     "outage_named_whitened": 0.8868,
+     "outage_pd1_diagonal": 0.902,
+     "outage_pd1_whitened": 0.9602,
+     "snr_diagonal_geomean": 0.4486704106721491,
+     "snr_filter_gain_max": 6.743376543246146,
+     "snr_whitened_geomean": 1.1827943532120737
+    },
+    "diagonal": {
+     "fdi_auc_diagonal": 0.88959332,
+     "fdi_auc_whitened": 0.9722778225,
+     "fdi_false_alarm_diagonal_nominal1pct": 0.0511,
+     "fdi_pd1_diagonal": 0.1916,
+     "fdi_pd1_whitened": 0.8074549740191752,
+     "information_nats": 4.278870147090975,
+     "mse_diagonal": 0.5880944050009216,
+     "mse_modes_whitened": 0.7177155272645446,
+     "mse_whitened": 0.4852405428042813,
+     "outage_auc_diagonal": 0.97568186,
+     "outage_auc_whitened": 0.98506932,
+     "outage_named_whitened": 0.9127,
+     "outage_pd1_diagonal": 0.9219,
+     "outage_pd1_whitened": 0.96,
+     "snr_diagonal_geomean": 1.011029859799125,
+     "snr_filter_gain_max": 10.527595875061023,
+     "snr_whitened_geomean": 2.1204672734138827
+    },
+    "random": {
+     "fdi_auc_whitened": 0.8558291703124998,
+     "fdi_pd1_whitened": 0.47925346316262696,
+     "information_nats": 3.021976579357288,
+     "information_sd": 0.7317899395940567,
+     "mse_diagonal": 0.781683257789879,
+     "mse_whitened": 0.608738066280716,
+     "outage_auc_whitened": 0.9836382375000001,
+     "snr_whitened_geomean": 1.0313551449277065
+    },
+    "schur": {
+     "fdi_auc_diagonal": 0.87379028,
+     "fdi_auc_whitened": 0.99783406,
+     "fdi_false_alarm_diagonal_nominal1pct": 0.0589,
+     "fdi_pd1_diagonal": 0.13045,
+     "fdi_pd1_whitened": 0.9647933957561978,
+     "information_nats": 6.498037571779896,
+     "mse_diagonal": 0.5619725512904798,
+     "mse_modes_whitened": 0.7080077884167267,
+     "mse_whitened": 0.3653062457857257,
+     "outage_auc_diagonal": 0.98261764,
+     "outage_auc_whitened": 0.98707915,
+     "outage_named_whitened": 0.9574,
+     "outage_pd1_diagonal": 0.9435,
+     "outage_pd1_whitened": 0.9731,
+     "snr_diagonal_geomean": 0.9463862582046938,
+     "snr_filter_gain_max": 38.27341828590065,
+     "snr_whitened_geomean": 4.127662377561152
+    }
+   }
+  }
+ },
+ "sensors": 8
+}

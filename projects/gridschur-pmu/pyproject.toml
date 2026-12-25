@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gridschur-pmu"
+version = "0.1.0"
+description = "CPU-based power grid outage screening and sensor placement"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0 AND CC-BY-4.0"
+license-files = ["LICENSE", "NOTICE.md"]
+dependencies = ["numpy>=2.0", "scipy>=1.13"]
+
+[tool.setuptools]
+packages = ["gridschur_pmu"]
+
+[tool.setuptools.package-data]
+gridschur_pmu = ["_kernels.c"]

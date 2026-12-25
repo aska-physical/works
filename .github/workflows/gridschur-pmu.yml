@@ -1,0 +1,53 @@
+name: GridSchur-PMU
+
+on:
+  pull_request:
+    paths:
+      - projects/gridschur-pmu/**
+      - .github/workflows/gridschur-pmu.yml
+  push:
+    branches: [main]
+    paths:
+      - projects/gridschur-pmu/**
+      - .github/workflows/gridschur-pmu.yml
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: CPU verification
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: projects/gridschur-pmu
+    env:
+      CUDA_VISIBLE_DEVICES: ""
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: "3.12"
+      - run: sha256sum -c SHA256SUMS
+      - run: python3 -I -B -m pip install .
+      - name: Load the native kernels from the installed package
+        run: python3 -I -B -c 'import sys; from gridschur_pmu import _native; sys.exit(_native.lib() is None)'
+      - name: Compare the three isolated test runs
+        run: |
+          for suite in exact verify_all; do
+            normal="$RUNNER_TEMP/$suite-normal.txt"
+            optimized="$RUNNER_TEMP/$suite-optimized.txt"
+            strict="$RUNNER_TEMP/$suite-strict.txt"
+            python3 -I -B "tests/$suite.py" > "$normal"
+            python3 -I -O -B "tests/$suite.py" > "$optimized"
+            python3 -I -B -W error "tests/$suite.py" > "$strict"
+            cmp "$normal" "$optimized"
+            cmp "$normal" "$strict"
+            cat "$normal"
+          done
