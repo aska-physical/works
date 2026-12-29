@@ -1,0 +1,19 @@
+name: Packet loss and transient energy
+on:
+  pull_request:
+    paths:
+      - 'certs/electrical-control/ncs-packet-drop-jordan-cliffs/**'
+      - '.github/workflows/ncs-packet-drop-jordan-cliffs.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Replay the three experiments under isolation
+        working-directory: certs/electrical-control/ncs-packet-drop-jordan-cliffs
+        run: bash check.sh
