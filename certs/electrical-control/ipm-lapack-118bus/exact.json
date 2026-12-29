@@ -1,0 +1,47 @@
+{
+  "barrier": [
+    {
+      "augmented_lower": 16384,
+      "mu": "1/8192",
+      "normal_condition": 67108864,
+      "p": 24,
+      "small_root": "-1/2048"
+    },
+    {
+      "augmented_lower": 268435456,
+      "mu": "1/134217728",
+      "normal_condition": 18014398509481984,
+      "p": 53,
+      "small_root": "-1/67108864"
+    }
+  ],
+  "grid": {
+    "signed_states": 2880,
+    "terminal_sha256": "8b3f7f2a12f41b3f81c534c7825ed7322a1b994b30bfcc97bba4ec7c1e5d2576"
+  },
+  "lost_spd": {
+    "24": {
+      "bordered": 11,
+      "lauchli": 72,
+      "normal": 48,
+      "vandermonde": 36
+    },
+    "53": {
+      "bordered": 6,
+      "lauchli": 72,
+      "normal": 67,
+      "vandermonde": 57
+    }
+  },
+  "shift": {
+    "E_squared": [
+      "5/4",
+      "13/36"
+    ],
+    "dual_change_squared": "13/36",
+    "third_slack": [
+      "1/16",
+      "-5/48"
+    ]
+  }
+}
