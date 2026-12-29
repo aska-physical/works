@@ -1,0 +1,17 @@
+{
+ "cascade_s": 124.17775286599999,
+ "cascades_run": 24004513,
+ "grid": "Synthetic-500",
+ "max_lines_tripped": 158,
+ "screen_s": 3.5148573819999456,
+ "shed_over_10pct": 112181,
+ "threads": 8,
+ "triples": 70031500,
+ "with_overload_trips": 859362,
+ "worst_shed": 0.4397369921207428,
+ "worst_triple_lines": [
+  508,
+  514,
+  721
+ ]
+}
