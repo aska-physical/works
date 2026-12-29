@@ -1,0 +1,19 @@
+name: Passivity, exceptional points and interferometer meshes
+on:
+  pull_request:
+    paths:
+      - 'certs/photonics/passivity-ep-dac/**'
+      - '.github/workflows/photonic-passivity-ep-dac.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Check exact witnesses and paired optical meshes
+        working-directory: certs/photonics/passivity-ep-dac
+        run: bash check.sh
