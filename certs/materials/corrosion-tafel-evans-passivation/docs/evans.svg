@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 416" role="img" aria-labelledby="title desc">
+<title id="title">Evans diagram for two unequal electrodes</title>
+<desc id="desc">The anodic and cathodic branches meet at minus 360 millivolts and 10 microamperes on a logarithmic current axis.</desc>
+<rect width="800" height="416" fill="#fbfaf6"/>
+<g font-family="sans-serif" fill="#142c3f" font-size="15">
+<text x="30" y="40" font-size="24" font-weight="bold">Mixed potential</text>
+<text x="30" y="74">Potential (mV)</text>
+<path d="M394 35h32" stroke="#ae431b" stroke-width="4"/>
+<text x="435" y="40">Anode · 1 cm²</text>
+<path d="M590 35h32" stroke="#006c83" stroke-width="4" stroke-dasharray="8 4"/>
+<text x="631" y="40">Cathode · 4 cm²</text>
+<path d="M116 98v240 M116 98h624" stroke="#ccd4d3" fill="none"/>
+<text x="116" y="365" text-anchor="middle">0.1</text>
+<text x="99" y="103" text-anchor="end">−240</text>
+<path d="M272 98v240 M116 158h624" stroke="#ccd4d3" fill="none"/>
+<text x="272" y="365" text-anchor="middle">1</text>
+<text x="99" y="163" text-anchor="end">−300</text>
+<path d="M428 98v240 M116 218h624" stroke="#ccd4d3" fill="none"/>
+<text x="428" y="365" text-anchor="middle">10</text>
+<text x="99" y="223" text-anchor="end">−360</text>
+<path d="M584 98v240 M116 278h624" stroke="#ccd4d3" fill="none"/>
+<text x="584" y="365" text-anchor="middle">100</text>
+<text x="99" y="283" text-anchor="end">−420</text>
+<path d="M740 98v240 M116 338h624" stroke="#ccd4d3" fill="none"/>
+<text x="740" y="365" text-anchor="middle">1 000</text>
+<text x="99" y="343" text-anchor="end">−480</text>
+<polyline points="116,338 428,218 740,98" fill="none" stroke="#ae431b" stroke-width="4" stroke-dasharray="none"/>
+<polyline points="584,338 428,218 272,98" fill="none" stroke="#006c83" stroke-width="4" stroke-dasharray="10 5"/>
+<path d="M116 218H428V338" stroke="#142c3f" stroke-dasharray="3 4" fill="none"/>
+<circle cx="428" cy="218" r="7" stroke="#fbfaf6" stroke-width="3" fill="#142c3f"/>
+<text x="428" y="176" font-weight="bold" text-anchor="middle">−360 mV</text>
+<text x="428" y="195" text-anchor="middle">10 µA</text>
+<text x="428" y="398" text-anchor="middle">Total current magnitude (µA, logarithmic scale)</text>
+</g></svg>

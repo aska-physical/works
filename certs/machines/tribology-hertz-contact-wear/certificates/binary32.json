@@ -1,0 +1,88 @@
+{
+  "counterexamples": {
+    "A positive clearance can vanish when the radii are stored": {
+      "exact_curvature": "1/33554433",
+      "exact_radius": "33554433",
+      "gap": "1/33554432",
+      "steps": {
+        "ball": {
+          "value": "1",
+          "word": "3f800000"
+        },
+        "ball_curvature": {
+          "value": "1",
+          "word": "3f800000"
+        },
+        "curvature": {
+          "value": "0",
+          "word": "00000000"
+        },
+        "race": {
+          "value": "-1",
+          "word": "bf800000"
+        },
+        "race_curvature": {
+          "value": "-1",
+          "word": "bf800000"
+        }
+      }
+    },
+    "Curvature subtraction can miss the nearest effective radius": {
+      "exact_curvature": "3/103",
+      "exact_radius": "103/3",
+      "gap": "3/100",
+      "radius_error": "11/196608",
+      "relative_error": "11/6750208",
+      "steps": {
+        "ball": {
+          "value": "1",
+          "word": "3f800000"
+        },
+        "ball_curvature": {
+          "value": "1",
+          "word": "3f800000"
+        },
+        "curvature": {
+          "value": "30541/1048576",
+          "word": "3cee9a00"
+        },
+        "nearest_radius": {
+          "value": "9000277/262144",
+          "word": "42095555"
+        },
+        "race": {
+          "value": "-4320133/4194304",
+          "word": "bf83d70a"
+        },
+        "race_curvature": {
+          "value": "-1018035/1048576",
+          "word": "bf788b30"
+        },
+        "radius": {
+          "value": "2250073/65536",
+          "word": "42095564"
+        }
+      }
+    }
+  },
+  "theorems": {
+    "Independent relative clearance reduces radius error at three per cent": {
+      "absolute_error_ratio": "22",
+      "radius_error": "1/393216",
+      "steps": {
+        "gap": {
+          "value": "16106127/536870912",
+          "word": "3cf5c28f"
+        },
+        "radius": {
+          "value": "4500139/131072",
+          "word": "42095556"
+        },
+        "reciprocal": {
+          "value": "4369067/131072",
+          "word": "42055556"
+        }
+      }
+    }
+  }
+}

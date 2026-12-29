@@ -1,0 +1,273 @@
+{
+  "counterexamples": {
+    "binary32": {
+      "a0_bits": 1073741822,
+      "ac_bits": 1073741823,
+      "cycle_coefficient": 33554432,
+      "difference_bits": 0,
+      "exact_cycles": "140737488355328/140737463189505",
+      "exact_difference": "4194304/140737463189505",
+      "gap_bits": 872415232,
+      "naive_cycles_bits": 0,
+      "product_bits": 1082130429,
+      "rearranged_cycles_bits": 1065353218,
+      "rearranged_difference_bits": 855638018,
+      "reciprocal_a0_bits": 1056964609,
+      "reciprocal_ac_bits": 1056964609
+    },
+    "failed_screen_below_net_yield": {
+      "half_width": "1/10",
+      "net_stress": "250",
+      "stress_screen_passed": false
+    },
+    "finite_endpoint": {
+      "a0": 1,
+      "ac": 2,
+      "ratio": "3"
+    },
+    "negative_R": {
+      "R": "-1/2",
+      "arrested": false,
+      "delta_K2_over_pi": "100",
+      "effective_range": "100",
+      "inputs": {
+        "Y": 1,
+        "a": "1/100",
+        "maximum": 100,
+        "minimum": -50,
+        "threshold2_over_pi": 16
+      },
+      "naive_to_effective_rate_m4": "81/16",
+      "nominal_range": 150
+    },
+    "undetected_leak": {
+      "detection_limit": 1,
+      "leak_rate": "1/2",
+      "state": "subcritical"
+    },
+    "zero_poisson": {
+      "inputs": {
+        "E": 70000,
+        "a": "1/1000",
+        "gamma": "1/10000",
+        "nu": "0",
+        "sigma": 50
+      },
+      "plane_strain": {
+        "E_prime": "70000",
+        "G_over_pi": "1/28000",
+        "critical_G": "1/5000",
+        "critical_sigma2_times_pi": "14000"
+      },
+      "plane_stress": {
+        "E_prime": "70000",
+        "G_over_pi": "1/28000",
+        "critical_G": "1/5000",
+        "critical_sigma2_times_pi": "14000"
+      }
+    }
+  },
+  "theorems": {
+    "fatigue_threshold": {
+      "cases": [
+        {
+          "R": "1/5",
+          "a": "1/500",
+          "arrested": true,
+          "delta_K2_over_pi": "64/5",
+          "effective_range": "80"
+        },
+        {
+          "R": "1/5",
+          "a": "1/400",
+          "arrested": true,
+          "delta_K2_over_pi": "16",
+          "effective_range": "80"
+        },
+        {
+          "R": "1/5",
+          "a": "1/320",
+          "arrested": false,
+          "delta_K2_over_pi": "20",
+          "effective_range": "80"
+        }
+      ],
+      "inputs": {
+        "Y": 1,
+        "maximum": 100,
+        "minimum": 20,
+        "threshold2_over_pi": 16
+      }
+    },
+    "griffith_irwin": {
+      "inputs": {
+        "E": 70000,
+        "a": "1/1000",
+        "gamma": "1/10000",
+        "nu": "3/10",
+        "sigma": 50
+      },
+      "plane_strain": {
+        "E_prime": "1000000/13",
+        "G_over_pi": "13/400000",
+        "critical_G": "1/5000",
+        "critical_sigma2_times_pi": "200000/13"
+      },
+      "plane_stress": {
+        "E_prime": "70000",
+        "G_over_pi": "1/28000",
+        "critical_G": "1/5000",
+        "critical_sigma2_times_pi": "14000"
+      }
+    },
+    "initial_flaw_sensitivity": {
+      "finite_fraction": "99/100",
+      "half_initial_ratio": "199/99",
+      "infinite_endpoint_coefficient": "30517578125/2592"
+    },
+    "leak_before_break_screen": {
+      "boundary": [
+        {
+          "margin_over_pi": "72/5",
+          "subcritical": true,
+          "t": "9/1000"
+        },
+        {
+          "margin_over_pi": "0",
+          "subcritical": false,
+          "t": "1/100"
+        },
+        {
+          "margin_over_pi": "-72/5",
+          "subcritical": false,
+          "t": "11/1000"
+        }
+      ],
+      "inputs": {
+        "Y": "6/5",
+        "sigma": 100,
+        "toughness2": 900
+      },
+      "screens": [
+        {
+          "K2_over_pi": "144",
+          "critical_t_times_pi": "1/16",
+          "state": "subcritical",
+          "t": "1/100"
+        },
+        {
+          "K2_over_pi": "288",
+          "critical_t_times_pi": "1/16",
+          "state": "critical or above",
+          "t": "1/50"
+        }
+      ],
+      "toughness2_over_pi": 144
+    },
+    "paris_2": {
+      "cycles_lower": "22235243/400",
+      "cycles_upper": "55588107501/1000000",
+      "inputs": {
+        "C": "1/1000000000",
+        "Y": "6/5",
+        "a0": "1/500",
+        "ac": "1/100",
+        "delta": 80,
+        "m": 2
+      },
+      "primitive": {
+        "coefficient": "2",
+        "logarithmic": true,
+        "power": 0
+      },
+      "scaled_life": {
+        "coefficient": "1953125/18",
+        "log_argument": "5"
+      }
+    },
+    "paris_3": {
+      "cycles_lower": "12545092029/250000",
+      "cycles_upper": "50180368117/1000000",
+      "inputs": {
+        "C": "1/10000000000",
+        "Y": "6/5",
+        "a0": "1/500",
+        "ac": "1/100",
+        "delta": 80,
+        "m": 3
+      },
+      "primitive": {
+        "coefficient": "-2",
+        "logarithmic": false,
+        "power": -1
+      },
+      "scaled_life": {
+        "coefficient": "9765625/432",
+        "first_radicand": "500",
+        "last_radicand": "100"
+      }
+    },
+    "paris_4": {
+      "cycles_lower": "118100168447/100000",
+      "cycles_upper": "1181001684471/1000000",
+      "inputs": {
+        "C": "1/100000000000",
+        "Y": "6/5",
+        "a0": "1/10000",
+        "ac": "1/100",
+        "delta": 80,
+        "m": 4
+      },
+      "primitive": {
+        "coefficient": "-1",
+        "logarithmic": false,
+        "power": -2
+      },
+      "scaled_life": {
+        "coefficient": "13427734375/1152"
+      }
+    },
+    "pi_bounds": {
+      "lower": "3141592653589793/1000000000000000",
+      "native_lower": "333/106",
+      "native_upper": "355/113",
+      "upper": "1570796326794897/500000000000000"
+    },
+    "size_effect": {
+      "a": "1/100",
+      "doubled": {
+        "K2_over_pi": "288",
+        "fracture_sigma2_times_pi": "31250",
+        "margin2_times_pi": "25/8",
+        "state": "critical or above",
+        "transition_a_times_pi": "1/324"
+      },
+      "initial": {
+        "K2_over_pi": "144",
+        "fracture_sigma2_times_pi": "62500",
+        "margin2_times_pi": "25/4",
+        "state": "subcritical",
+        "transition_a_times_pi": "1/324"
+      },
+      "inputs": {
+        "Y": "6/5",
+        "sigma": 100,
+        "strength": 450,
+        "toughness2": 900
+      }
+    },
+    "small_scale_yielding": {
+      "inputs": {
+        "Y": 1,
+        "a": "1/100",
+        "limit": "1/10",
+        "sigma": 225,
+        "strength": 450
+      },
+      "strain_radius": "1/2400",
+      "strain_within_limit": true,
+      "stress_radius": "1/800",
+      "stress_within_limit": false
+    }
+  }
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "green": "25",
+    "length": "20",
+    "rho": "125/128",
+    "rho0": "1/2",
+    "rho_max": "62500000/63521199",
+    "rho_min": "62500000/64481201",
+    "shrinkage": "1/5",
+    "target": "20",
+    "tolerance": "1/20",
+    "tool_factor": "5/4",
+    "within": true
+  },
+  {
+    "green": "48",
+    "length": "42",
+    "rho": "1536/1715",
+    "rho0": "3/5",
+    "rho_max": "1536/1715",
+    "rho_min": "66355200/74618461",
+    "shrinkage": "1/8",
+    "target": "841/20",
+    "tolerance": "1/20",
+    "tool_factor": "8/7",
+    "within": true
+  },
+  {
+    "green": "48",
+    "length": "42",
+    "rho": "1536/1715",
+    "rho0": "3/5",
+    "rho_max": "530841600/594823321",
+    "rho_min": "19660800/22188041",
+    "shrinkage": "1/8",
+    "target": "421/10",
+    "tolerance": "1/20",
+    "tool_factor": "8/7",
+    "within": false
+  },
+  {
+    "green": "15",
+    "length": "15",
+    "rho": "4/5",
+    "rho0": "4/5",
+    "rho_max": "4/5",
+    "rho_min": "4/5",
+    "shrinkage": "0",
+    "target": "15",
+    "tolerance": "0",
+    "tool_factor": "1",
+    "within": true
+  }
+]

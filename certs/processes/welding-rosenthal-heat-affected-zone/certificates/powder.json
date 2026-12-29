@@ -1,0 +1,276 @@
+[
+  {
+    "coefficient": 9,
+    "floor_J_mm3": 100,
+    "hatch_mm": "1/10",
+    "key_limit": 30,
+    "kind": "theorem",
+    "layer_mm": "1/20",
+    "name": "Energy, overlap and enthalpy partition",
+    "trials": [
+      {
+        "depth_um": 50,
+        "energy_J_mm3": "100",
+        "enthalpy_squared": "900",
+        "obstructions": [],
+        "power_W": 200,
+        "speed_mm_s": 400,
+        "width_um": 100
+      },
+      {
+        "depth_um": 49,
+        "energy_J_mm3": "100",
+        "enthalpy_squared": "900",
+        "obstructions": [
+          "shallow"
+        ],
+        "power_W": 200,
+        "speed_mm_s": 400,
+        "width_um": 100
+      },
+      {
+        "depth_um": 50,
+        "energy_J_mm3": "100",
+        "enthalpy_squared": "900",
+        "obstructions": [
+          "narrow"
+        ],
+        "power_W": 200,
+        "speed_mm_s": 400,
+        "width_um": 99
+      },
+      {
+        "depth_um": 49,
+        "energy_J_mm3": "100",
+        "enthalpy_squared": "900",
+        "obstructions": [
+          "narrow",
+          "shallow"
+        ],
+        "power_W": 200,
+        "speed_mm_s": 400,
+        "width_um": 99
+      },
+      {
+        "depth_um": 50,
+        "energy_J_mm3": "200/3",
+        "enthalpy_squared": "300",
+        "obstructions": [
+          "low energy"
+        ],
+        "power_W": 100,
+        "speed_mm_s": 300,
+        "width_um": 100
+      },
+      {
+        "depth_um": 49,
+        "energy_J_mm3": "200/3",
+        "enthalpy_squared": "300",
+        "obstructions": [
+          "low energy",
+          "shallow"
+        ],
+        "power_W": 100,
+        "speed_mm_s": 300,
+        "width_um": 100
+      },
+      {
+        "depth_um": 50,
+        "energy_J_mm3": "200/3",
+        "enthalpy_squared": "300",
+        "obstructions": [
+          "low energy",
+          "narrow"
+        ],
+        "power_W": 100,
+        "speed_mm_s": 300,
+        "width_um": 99
+      },
+      {
+        "depth_um": 49,
+        "energy_J_mm3": "200/3",
+        "enthalpy_squared": "300",
+        "obstructions": [
+          "low energy",
+          "narrow",
+          "shallow"
+        ],
+        "power_W": 100,
+        "speed_mm_s": 300,
+        "width_um": 99
+      },
+      {
+        "depth_um": 50,
+        "energy_J_mm3": "100",
+        "enthalpy_squared": "1800",
+        "obstructions": [
+          "keyhole"
+        ],
+        "power_W": 400,
+        "speed_mm_s": 800,
+        "width_um": 100
+      },
+      {
+        "depth_um": 49,
+        "energy_J_mm3": "100",
+        "enthalpy_squared": "1800",
+        "obstructions": [
+          "shallow",
+          "keyhole"
+        ],
+        "power_W": 400,
+        "speed_mm_s": 800,
+        "width_um": 100
+      },
+      {
+        "depth_um": 50,
+        "energy_J_mm3": "100",
+        "enthalpy_squared": "1800",
+        "obstructions": [
+          "narrow",
+          "keyhole"
+        ],
+        "power_W": 400,
+        "speed_mm_s": 800,
+        "width_um": 99
+      },
+      {
+        "depth_um": 49,
+        "energy_J_mm3": "100",
+        "enthalpy_squared": "1800",
+        "obstructions": [
+          "narrow",
+          "shallow",
+          "keyhole"
+        ],
+        "power_W": 400,
+        "speed_mm_s": 800,
+        "width_um": 99
+      },
+      {
+        "depth_um": 50,
+        "energy_J_mm3": "80",
+        "enthalpy_squared": "1440",
+        "obstructions": [
+          "low energy",
+          "keyhole"
+        ],
+        "power_W": 400,
+        "speed_mm_s": 1000,
+        "width_um": 100
+      },
+      {
+        "depth_um": 49,
+        "energy_J_mm3": "80",
+        "enthalpy_squared": "1440",
+        "obstructions": [
+          "low energy",
+          "shallow",
+          "keyhole"
+        ],
+        "power_W": 400,
+        "speed_mm_s": 1000,
+        "width_um": 100
+      },
+      {
+        "depth_um": 50,
+        "energy_J_mm3": "80",
+        "enthalpy_squared": "1440",
+        "obstructions": [
+          "low energy",
+          "narrow",
+          "keyhole"
+        ],
+        "power_W": 400,
+        "speed_mm_s": 1000,
+        "width_um": 99
+      },
+      {
+        "depth_um": 49,
+        "energy_J_mm3": "80",
+        "enthalpy_squared": "1440",
+        "obstructions": [
+          "low energy",
+          "narrow",
+          "shallow",
+          "keyhole"
+        ],
+        "power_W": 400,
+        "speed_mm_s": 1000,
+        "width_um": 99
+      }
+    ]
+  },
+  {
+    "kind": "theorem",
+    "name": "Simultaneous scaling of power and speed",
+    "trials": [
+      {
+        "aspect_ratio_factor": "1/2",
+        "energy_ratio": "1",
+        "enthalpy_squared_ratio": "1/2",
+        "factor": "1/2",
+        "front_rate_ratio": "1/2"
+      },
+      {
+        "aspect_ratio_factor": "1",
+        "energy_ratio": "1",
+        "enthalpy_squared_ratio": "1",
+        "factor": "1",
+        "front_rate_ratio": "1"
+      },
+      {
+        "aspect_ratio_factor": "3/2",
+        "energy_ratio": "1",
+        "enthalpy_squared_ratio": "3/2",
+        "factor": "3/2",
+        "front_rate_ratio": "3/2"
+      },
+      {
+        "aspect_ratio_factor": "2",
+        "energy_ratio": "1",
+        "enthalpy_squared_ratio": "2",
+        "factor": "2",
+        "front_rate_ratio": "2"
+      }
+    ]
+  },
+  {
+    "coefficient": 9,
+    "floor_J_mm3": 100,
+    "gradient_K_mm": 1000,
+    "hatch_mm": "1/10",
+    "key_limit": 36,
+    "kind": "counterexample",
+    "layer_mm": "1/20",
+    "name": "Equal energy density across the keyhole limit",
+    "phi": 30,
+    "tracks": [
+      {
+        "depth_mm": "3/50",
+        "depth_to_width": "1/2",
+        "energy_J_mm3": "100",
+        "enthalpy_squared": "900",
+        "front_rate_K_s": "400000",
+        "line_energy_J_mm": "1/2",
+        "obstructions": [],
+        "power_W": 200,
+        "speed_mm_s": 400
+      },
+      {
+        "depth_mm": "3/25",
+        "depth_to_width": "1",
+        "energy_J_mm3": "100",
+        "enthalpy_squared": "1800",
+        "front_rate_K_s": "800000",
+        "line_energy_J_mm": "1/2",
+        "obstructions": [
+          "keyhole"
+        ],
+        "power_W": 400,
+        "speed_mm_s": 800
+      }
+    ],
+    "width_mm": "3/25"
+  }
+]

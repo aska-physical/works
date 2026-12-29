@@ -1,0 +1,44 @@
+round(Q(x) * 256) => int(Q(x) * 256)
+Q(code, 256) => Q(code, 255)
+x.numerator.bit_length() - x.denominator.bit_length() => x.numerator.bit_length() + x.denominator.bit_length()
+if abs(x) < Q(2) ** e: => if abs(x) > Q(2) ** e:
+max(-126, e) - 23 => max(-126, e) - 24
+round(x / unit) * unit => (x // unit) * unit
+-int(v * scale**j) => int(v * scale**j)
+scale**j) for j => scale) for j
+state = [1] + [0] => state = [0] + [1]
+zip(state, taps) => zip(state, taps[:-1])
+[u] + state[:-1] => [u] + state[1:]
+u // scale**t => u // scale**(t - 1)
+fixed12 if fmt == "fixed12" else binary32 => binary32 if fmt == "fixed12" else fixed12
+comb(order, j) * (-pole)**j => comb(order, j) * pole**j
+comb(order, j) => comb(order - 1, j)
+range(order + 1) => range(order)
+direct = list(map(quantize, a)) => direct = a.copy()
+-2 * pole, pole**2 => -pole, pole**2
+pole**2])) => pole]))
+"section": jury(section) => "section": jury(a)
+reversed(tables["a"]["k"]) => tables["a"]["k"]
+quantize(v) for v => Q(v) for v
+lattice = step_up(k) => lattice = step_up(k[::-1])
+tables["lattice"] = jury(lattice) => tables["lattice"] = jury(a)
+abs(v) >= 1 for v in k => abs(v) >= Q(99, 100) for v in k
+vector(k[::-1]) != => vector(k) !=
+for v in direct: => for v in reversed(direct):
+p = p * z + v => p = (p + v) * z
+evaluate(1), evaluate(lo) => evaluate(-1), evaluate(lo)
+comb(t + order - 1, t) => comb(t + order, t)
+pole**t) // 1 => pole**(t + 1)) // 1
+_impulse_floors(direct, times) => _impulse_floors(a, times)
+-(p + q), p * q => p + q, p * q
+p * q] => p + q]
+y, prev = initial => prev, y = initial
+y - q * prev => y + q * prev
+d = y - c => d = c - y
+Q(prev), Q(y) => Q(y), Q(prev)
+a[2] * exact[-2] => a[2] * exact[-1]
+c * p**t + d * q**t => c * q**t + d * p**t
+round(-a[1] * u - a[2] * v) => int(-a[1] * u - a[2] * v)
+a[2] * v) => a[2] * u)
+state = [sample, u] => state = [sample, v]
+start = states.index(state) => start = states.index(state) + 1

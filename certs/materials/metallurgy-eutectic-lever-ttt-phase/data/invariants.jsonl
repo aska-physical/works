@@ -1,0 +1,4 @@
+{"components":2,"constituent":"eutectic","freedom":0,"name":"Pb–Sn","phases":["Pb-rich","liquid","Sn-rich"],"temperature_C":183,"wt_percent":["183/10","619/10","489/5"]}
+{"components":2,"constituent":"eutectic","freedom":0,"name":"Al–Si","phases":["Al-rich","liquid","Si-rich"],"temperature_C":577,"wt_percent":["33/20","63/5","9983/100"]}
+{"components":2,"constituent":"ledeburite","freedom":0,"name":"Fe–Fe₃C eutectic","phases":["austenite","liquid","cementite"],"temperature_C":1147,"wt_percent":["107/50","43/10","67/10"]}
+{"components":2,"constituent":"pearlite","freedom":0,"name":"Fe–Fe₃C eutectoid","phases":["ferrite","austenite","cementite"],"temperature_C":727,"wt_percent":["11/500","19/25","67/10"]}

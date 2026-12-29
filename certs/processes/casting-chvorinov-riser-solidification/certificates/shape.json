@@ -1,0 +1,42 @@
+{
+  "B": "7/3",
+  "cube_area": 486,
+  "cube_edge": 9,
+  "cube_modulus": "3/2",
+  "plate": [
+    27,
+    27,
+    1
+  ],
+  "plate_area": 1566,
+  "plate_modulus": "27/58",
+  "sphere_modulus_cubed_strict_lower_bound": "81/16",
+  "times": [
+    {
+      "cube": "7/2",
+      "exponent": 1,
+      "plate": "63/58"
+    },
+    {
+      "cube": "21/4",
+      "exponent": 2,
+      "plate": "1701/3364"
+    },
+    {
+      "cube": "63/8",
+      "exponent": 3,
+      "plate": "45927/195112"
+    },
+    {
+      "cube": "567/32",
+      "exponent": 5,
+      "plate": "33480783/656356768"
+    },
+    {
+      "cube": "301327047/131072",
+      "exponent": 17,
+      "plate": "5025285913842968121391743/951208868148684143308060622848"
+    }
+  ],
+  "volume": 729
+}

@@ -1,0 +1,632 @@
+{
+  "counterexamples": [
+    "A monochromatic spectrum can attain unit ultimate efficiency",
+    "Stack voltage times current mismatch can exceed the four-terminal gain",
+    "A shaded series cell can still supply positive power under a light load"
+  ],
+  "data": {
+    "bins": [
+      {
+        "charge_flux": "5/1",
+        "energy": "3/5"
+      },
+      {
+        "charge_flux": "15/2",
+        "energy": "4/5"
+      },
+      {
+        "charge_flux": "12/1",
+        "energy": "11/10"
+      },
+      {
+        "charge_flux": "8/1",
+        "energy": "7/5"
+      },
+      {
+        "charge_flux": "8/1",
+        "energy": "17/10"
+      },
+      {
+        "charge_flux": "6/1",
+        "energy": "2/1"
+      },
+      {
+        "charge_flux": "4/1",
+        "energy": "5/2"
+      },
+      {
+        "charge_flux": "2/1",
+        "energy": "3/1"
+      }
+    ],
+    "cutoff": "3/1",
+    "incident": "75/1",
+    "loads": [
+      {
+        "bare_heat": "0/1",
+        "bare_power": "716/5",
+        "bare_voltage": "2/5",
+        "bypass_current": "0/1",
+        "cell_current": "8/1",
+        "cell_heat": "0/1",
+        "cell_voltage": "2/5",
+        "current": "8/1",
+        "diode_heat": "0/1",
+        "drop": "2/5",
+        "power": "716/5",
+        "recovery": "0/1",
+        "threshold": "12/1"
+      },
+      {
+        "bare_heat": "0/1",
+        "bare_power": "175/1",
+        "bare_voltage": "0/1",
+        "bypass_current": "0/1",
+        "cell_current": "10/1",
+        "cell_heat": "0/1",
+        "cell_voltage": "0/1",
+        "current": "10/1",
+        "diode_heat": "0/1",
+        "drop": "2/5",
+        "power": "175/1",
+        "recovery": "0/1",
+        "threshold": "12/1"
+      },
+      {
+        "bare_heat": "11/5",
+        "bare_power": "1903/10",
+        "bare_voltage": "-1/5",
+        "bypass_current": "0/1",
+        "cell_current": "11/1",
+        "cell_heat": "11/5",
+        "cell_voltage": "-1/5",
+        "current": "11/1",
+        "diode_heat": "0/1",
+        "drop": "2/5",
+        "power": "1903/10",
+        "recovery": "0/1",
+        "threshold": "12/1"
+      },
+      {
+        "bare_heat": "24/5",
+        "bare_power": "1026/5",
+        "bare_voltage": "-2/5",
+        "bypass_current": "0/1",
+        "cell_current": "12/1",
+        "cell_heat": "24/5",
+        "cell_voltage": "-2/5",
+        "current": "12/1",
+        "diode_heat": "0/1",
+        "drop": "2/5",
+        "power": "1026/5",
+        "recovery": "0/1",
+        "threshold": "12/1"
+      },
+      {
+        "bare_heat": "39/5",
+        "bare_power": "2197/10",
+        "bare_voltage": "-3/5",
+        "bypass_current": "1/1",
+        "cell_current": "12/1",
+        "cell_heat": "24/5",
+        "cell_voltage": "-2/5",
+        "current": "13/1",
+        "diode_heat": "2/5",
+        "drop": "2/5",
+        "power": "2223/10",
+        "recovery": "13/5",
+        "threshold": "12/1"
+      },
+      {
+        "bare_heat": "120/1",
+        "bare_power": "405/1",
+        "bare_voltage": "-4/1",
+        "bypass_current": "18/1",
+        "cell_current": "12/1",
+        "cell_heat": "24/5",
+        "cell_voltage": "-2/5",
+        "current": "30/1",
+        "diode_heat": "36/5",
+        "drop": "2/5",
+        "power": "513/1",
+        "recovery": "108/1",
+        "threshold": "12/1"
+      },
+      {
+        "bare_heat": "120/1",
+        "bare_power": "405/1",
+        "bare_voltage": "-4/1",
+        "bypass_current": "0/1",
+        "cell_current": "30/1",
+        "cell_heat": "120/1",
+        "cell_voltage": "-4/1",
+        "current": "30/1",
+        "diode_heat": "0/1",
+        "drop": "4/1",
+        "power": "405/1",
+        "recovery": "0/1",
+        "threshold": "30/1"
+      },
+      {
+        "bare_heat": "120/1",
+        "bare_power": "405/1",
+        "bare_voltage": "-4/1",
+        "bypass_current": "0/1",
+        "cell_current": "30/1",
+        "cell_heat": "120/1",
+        "cell_voltage": "-4/1",
+        "current": "30/1",
+        "diode_heat": "0/1",
+        "drop": "5/1",
+        "power": "405/1",
+        "recovery": "0/1",
+        "threshold": "35/1"
+      }
+    ],
+    "monochromatic": {
+      "efficiency": "1/1",
+      "gap": "2/1",
+      "thermalised": "0/1",
+      "transmitted": "0/1",
+      "useful": "12/1"
+    },
+    "origin_slope": "7/10",
+    "peak": {
+      "efficiency": "44/75",
+      "gap": "11/10"
+    },
+    "string": {
+      "count": 36,
+      "lit_voltage": "1/2",
+      "resistance": "200/1",
+      "short_current": "10/1"
+    },
+    "sweep": [
+      {
+        "efficiency": "0/1",
+        "gap": "0/1",
+        "thermalised": "75/1",
+        "transmitted": "0/1",
+        "useful": "0/1"
+      },
+      {
+        "efficiency": "21/50",
+        "gap": "3/5",
+        "thermalised": "87/2",
+        "transmitted": "0/1",
+        "useful": "63/2"
+      },
+      {
+        "efficiency": "38/75",
+        "gap": "4/5",
+        "thermalised": "34/1",
+        "transmitted": "3/1",
+        "useful": "38/1"
+      },
+      {
+        "efficiency": "44/75",
+        "gap": "11/10",
+        "thermalised": "22/1",
+        "transmitted": "9/1",
+        "useful": "44/1"
+      },
+      {
+        "efficiency": "196/375",
+        "gap": "7/5",
+        "thermalised": "68/5",
+        "transmitted": "111/5",
+        "useful": "196/5"
+      },
+      {
+        "efficiency": "34/75",
+        "gap": "17/10",
+        "thermalised": "38/5",
+        "transmitted": "167/5",
+        "useful": "34/1"
+      },
+      {
+        "efficiency": "8/25",
+        "gap": "2/1",
+        "thermalised": "4/1",
+        "transmitted": "47/1",
+        "useful": "24/1"
+      },
+      {
+        "efficiency": "1/5",
+        "gap": "5/2",
+        "thermalised": "1/1",
+        "transmitted": "59/1",
+        "useful": "15/1"
+      },
+      {
+        "efficiency": "2/25",
+        "gap": "3/1",
+        "thermalised": "0/1",
+        "transmitted": "69/1",
+        "useful": "6/1"
+      },
+      {
+        "efficiency": "0/1",
+        "gap": "4/1",
+        "thermalised": "0/1",
+        "transmitted": "75/1",
+        "useful": "0/1"
+      }
+    ],
+    "tandems": [
+      {
+        "bottom_current": "5/1",
+        "bottom_gap": "3/5",
+        "bottom_voltage": "1/5",
+        "common": "5/1",
+        "gain": "17/1",
+        "independent": "20/1",
+        "mismatch": "51/2",
+        "series": "3/1",
+        "top_current": "95/2",
+        "top_gap": "4/5",
+        "top_voltage": "2/5"
+      },
+      {
+        "bottom_current": "25/2",
+        "bottom_gap": "3/5",
+        "bottom_voltage": "1/5",
+        "common": "25/2",
+        "gain": "77/4",
+        "independent": "61/2",
+        "mismatch": "99/4",
+        "series": "45/4",
+        "top_current": "40/1",
+        "top_gap": "11/10",
+        "top_voltage": "7/10"
+      },
+      {
+        "bottom_current": "49/2",
+        "bottom_gap": "3/5",
+        "bottom_voltage": "1/5",
+        "common": "49/2",
+        "gain": "7/2",
+        "independent": "329/10",
+        "mismatch": "21/5",
+        "series": "147/5",
+        "top_current": "28/1",
+        "top_gap": "7/5",
+        "top_voltage": "1/1"
+      },
+      {
+        "bottom_current": "65/2",
+        "bottom_gap": "3/5",
+        "bottom_voltage": "1/5",
+        "common": "20/1",
+        "gain": "5/2",
+        "independent": "65/2",
+        "mismatch": "75/4",
+        "series": "30/1",
+        "top_current": "20/1",
+        "top_gap": "17/10",
+        "top_voltage": "13/10"
+      },
+      {
+        "bottom_current": "81/2",
+        "bottom_gap": "3/5",
+        "bottom_voltage": "1/5",
+        "common": "12/1",
+        "gain": "57/10",
+        "independent": "273/10",
+        "mismatch": "513/10",
+        "series": "108/5",
+        "top_current": "12/1",
+        "top_gap": "2/1",
+        "top_voltage": "8/5"
+      },
+      {
+        "bottom_current": "93/2",
+        "bottom_gap": "3/5",
+        "bottom_voltage": "1/5",
+        "common": "6/1",
+        "gain": "81/10",
+        "independent": "219/10",
+        "mismatch": "1863/20",
+        "series": "69/5",
+        "top_current": "6/1",
+        "top_gap": "5/2",
+        "top_voltage": "21/10"
+      },
+      {
+        "bottom_current": "101/2",
+        "bottom_gap": "3/5",
+        "bottom_voltage": "1/5",
+        "common": "2/1",
+        "gain": "97/10",
+        "independent": "153/10",
+        "mismatch": "679/5",
+        "series": "28/5",
+        "top_current": "2/1",
+        "top_gap": "3/1",
+        "top_voltage": "13/5"
+      },
+      {
+        "bottom_current": "15/2",
+        "bottom_gap": "4/5",
+        "bottom_voltage": "2/5",
+        "common": "15/2",
+        "gain": "91/4",
+        "independent": "31/1",
+        "mismatch": "143/4",
+        "series": "33/4",
+        "top_current": "40/1",
+        "top_gap": "11/10",
+        "top_voltage": "7/10"
+      },
+      {
+        "bottom_current": "39/2",
+        "bottom_gap": "4/5",
+        "bottom_voltage": "2/5",
+        "common": "39/2",
+        "gain": "17/2",
+        "independent": "179/5",
+        "mismatch": "119/10",
+        "series": "273/10",
+        "top_current": "28/1",
+        "top_gap": "7/5",
+        "top_voltage": "1/1"
+      },
+      {
+        "bottom_current": "55/2",
+        "bottom_gap": "4/5",
+        "bottom_voltage": "2/5",
+        "common": "20/1",
+        "gain": "3/1",
+        "independent": "37/1",
+        "mismatch": "51/4",
+        "series": "34/1",
+        "top_current": "20/1",
+        "top_gap": "17/10",
+        "top_voltage": "13/10"
+      },
+      {
+        "bottom_current": "71/2",
+        "bottom_gap": "4/5",
+        "bottom_voltage": "2/5",
+        "common": "12/1",
+        "gain": "47/5",
+        "independent": "167/5",
+        "mismatch": "47/1",
+        "series": "24/1",
+        "top_current": "12/1",
+        "top_gap": "2/1",
+        "top_voltage": "8/5"
+      },
+      {
+        "bottom_current": "83/2",
+        "bottom_gap": "4/5",
+        "bottom_voltage": "2/5",
+        "common": "6/1",
+        "gain": "71/5",
+        "independent": "146/5",
+        "mismatch": "355/4",
+        "series": "15/1",
+        "top_current": "6/1",
+        "top_gap": "5/2",
+        "top_voltage": "21/10"
+      },
+      {
+        "bottom_current": "91/2",
+        "bottom_gap": "4/5",
+        "bottom_voltage": "2/5",
+        "common": "2/1",
+        "gain": "87/5",
+        "independent": "117/5",
+        "mismatch": "261/2",
+        "series": "6/1",
+        "top_current": "2/1",
+        "top_gap": "3/1",
+        "top_voltage": "13/5"
+      },
+      {
+        "bottom_current": "12/1",
+        "bottom_gap": "11/10",
+        "bottom_voltage": "7/10",
+        "common": "12/1",
+        "gain": "16/1",
+        "independent": "182/5",
+        "mismatch": "136/5",
+        "series": "102/5",
+        "top_current": "28/1",
+        "top_gap": "7/5",
+        "top_voltage": "1/1"
+      },
+      {
+        "bottom_current": "20/1",
+        "bottom_gap": "11/10",
+        "bottom_voltage": "7/10",
+        "common": "20/1",
+        "gain": "0/1",
+        "independent": "40/1",
+        "mismatch": "0/1",
+        "series": "40/1",
+        "top_current": "20/1",
+        "top_gap": "17/10",
+        "top_voltage": "13/10"
+      },
+      {
+        "bottom_current": "28/1",
+        "bottom_gap": "11/10",
+        "bottom_voltage": "7/10",
+        "common": "12/1",
+        "gain": "56/5",
+        "independent": "194/5",
+        "mismatch": "184/5",
+        "series": "138/5",
+        "top_current": "12/1",
+        "top_gap": "2/1",
+        "top_voltage": "8/5"
+      },
+      {
+        "bottom_current": "34/1",
+        "bottom_gap": "11/10",
+        "bottom_voltage": "7/10",
+        "common": "6/1",
+        "gain": "98/5",
+        "independent": "182/5",
+        "mismatch": "392/5",
+        "series": "84/5",
+        "top_current": "6/1",
+        "top_gap": "5/2",
+        "top_voltage": "21/10"
+      },
+      {
+        "bottom_current": "38/1",
+        "bottom_gap": "11/10",
+        "bottom_voltage": "7/10",
+        "common": "2/1",
+        "gain": "126/5",
+        "independent": "159/5",
+        "mismatch": "594/5",
+        "series": "33/5",
+        "top_current": "2/1",
+        "top_gap": "3/1",
+        "top_voltage": "13/5"
+      },
+      {
+        "bottom_current": "8/1",
+        "bottom_gap": "7/5",
+        "bottom_voltage": "1/1",
+        "common": "8/1",
+        "gain": "78/5",
+        "independent": "34/1",
+        "mismatch": "138/5",
+        "series": "92/5",
+        "top_current": "20/1",
+        "top_gap": "17/10",
+        "top_voltage": "13/10"
+      },
+      {
+        "bottom_current": "16/1",
+        "bottom_gap": "7/5",
+        "bottom_voltage": "1/1",
+        "common": "12/1",
+        "gain": "4/1",
+        "independent": "176/5",
+        "mismatch": "52/5",
+        "series": "156/5",
+        "top_current": "12/1",
+        "top_gap": "2/1",
+        "top_voltage": "8/5"
+      },
+      {
+        "bottom_current": "22/1",
+        "bottom_gap": "7/5",
+        "bottom_voltage": "1/1",
+        "common": "6/1",
+        "gain": "16/1",
+        "independent": "173/5",
+        "mismatch": "248/5",
+        "series": "93/5",
+        "top_current": "6/1",
+        "top_gap": "5/2",
+        "top_voltage": "21/10"
+      },
+      {
+        "bottom_current": "26/1",
+        "bottom_gap": "7/5",
+        "bottom_voltage": "1/1",
+        "common": "2/1",
+        "gain": "24/1",
+        "independent": "156/5",
+        "mismatch": "432/5",
+        "series": "36/5",
+        "top_current": "2/1",
+        "top_gap": "3/1",
+        "top_voltage": "13/5"
+      },
+      {
+        "bottom_current": "8/1",
+        "bottom_gap": "17/10",
+        "bottom_voltage": "13/10",
+        "common": "8/1",
+        "gain": "32/5",
+        "independent": "148/5",
+        "mismatch": "58/5",
+        "series": "116/5",
+        "top_current": "12/1",
+        "top_gap": "2/1",
+        "top_voltage": "8/5"
+      },
+      {
+        "bottom_current": "14/1",
+        "bottom_gap": "17/10",
+        "bottom_voltage": "13/10",
+        "common": "6/1",
+        "gain": "52/5",
+        "independent": "154/5",
+        "mismatch": "136/5",
+        "series": "102/5",
+        "top_current": "6/1",
+        "top_gap": "5/2",
+        "top_voltage": "21/10"
+      },
+      {
+        "bottom_current": "18/1",
+        "bottom_gap": "17/10",
+        "bottom_voltage": "13/10",
+        "common": "2/1",
+        "gain": "104/5",
+        "independent": "143/5",
+        "mismatch": "312/5",
+        "series": "39/5",
+        "top_current": "2/1",
+        "top_gap": "3/1",
+        "top_voltage": "13/5"
+      },
+      {
+        "bottom_current": "6/1",
+        "bottom_gap": "2/1",
+        "bottom_voltage": "8/5",
+        "common": "6/1",
+        "gain": "0/1",
+        "independent": "111/5",
+        "mismatch": "0/1",
+        "series": "111/5",
+        "top_current": "6/1",
+        "top_gap": "5/2",
+        "top_voltage": "21/10"
+      },
+      {
+        "bottom_current": "10/1",
+        "bottom_gap": "2/1",
+        "bottom_voltage": "8/5",
+        "common": "2/1",
+        "gain": "64/5",
+        "independent": "106/5",
+        "mismatch": "168/5",
+        "series": "42/5",
+        "top_current": "2/1",
+        "top_gap": "3/1",
+        "top_voltage": "13/5"
+      },
+      {
+        "bottom_current": "4/1",
+        "bottom_gap": "5/2",
+        "bottom_voltage": "21/10",
+        "common": "2/1",
+        "gain": "21/5",
+        "independent": "68/5",
+        "mismatch": "47/5",
+        "series": "47/5",
+        "top_current": "2/1",
+        "top_gap": "3/1",
+        "top_voltage": "13/5"
+      }
+    ]
+  },
+  "theorems": [
+    "Spectral power partition and strict bound for distinct occupied energies",
+    "Zero ultimate efficiency in both bandgap limits for finite spectra",
+    "Attainment of the ultimate efficiency maximum at an occupied energy",
+    "Maximum common current of two fixed-voltage subcells",
+    "Stack-voltage mismatch and the gain from independent extraction",
+    "Reverse dissipation above the shaded short-circuit current",
+    "Bypass conduction threshold and power recovery at fixed current"
+  ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "above": "3/20",
+    "at": "0",
+    "below": "-12/5",
+    "ceiling": "72/73",
+    "density_at_balance": "72/73",
+    "equilibrium": "5",
+    "equilibrium_squared": "25",
+    "gamma": "1",
+    "initial": "3/20",
+    "p0": "1/20",
+    "pressure": "2/5",
+    "r0": "10",
+    "rho0": "9/10"
+  },
+  {
+    "above": "3/40",
+    "at": "0",
+    "below": "-6/5",
+    "ceiling": "9/10",
+    "density_at_balance": "9/10",
+    "equilibrium": "10",
+    "equilibrium_squared": "100",
+    "gamma": "1",
+    "initial": "0",
+    "p0": "1/5",
+    "pressure": "1/5",
+    "r0": "10",
+    "rho0": "9/10"
+  },
+  {
+    "above": "1/20",
+    "at": "0",
+    "below": "-4/5",
+    "ceiling": "9/10",
+    "density_at_balance": "8/11",
+    "equilibrium": "15",
+    "equilibrium_squared": "225",
+    "gamma": "1",
+    "initial": "-1/4",
+    "p0": "9/20",
+    "pressure": "2/15",
+    "r0": "10",
+    "rho0": "9/10"
+  },
+  {
+    "above": "375/4",
+    "at": "0",
+    "below": "-1500",
+    "ceiling": "296875/296883",
+    "density_at_balance": "296875/296883",
+    "equilibrium": "1/125",
+    "equilibrium_squared": "1/15625",
+    "gamma": "1",
+    "initial": "2484/125",
+    "p0": "16/125",
+    "pressure": "250",
+    "r0": "1/10",
+    "rho0": "19/20"
+  }
+]

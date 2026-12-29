@@ -1,0 +1,13 @@
+{"classical":"130","diameter":"100","kind":"instance","regime":"Hall–Petch","root":"10","strength":"130"}
+{"classical":"160","diameter":"25","kind":"instance","regime":"Hall–Petch","root":"5","strength":"160"}
+{"classical":"175","diameter":"16","kind":"instance","regime":"Hall–Petch","root":"4","strength":"175"}
+{"classical":"200","diameter":"9","kind":"instance","regime":"Hall–Petch","root":"3","strength":"200"}
+{"classical":"250","diameter":"4","kind":"instance","regime":"Hall–Petch","root":"2","strength":"250"}
+{"classical":"400","diameter":"1","kind":"instance","regime":"Hall–Petch","root":"1","strength":"400"}
+{"classical":"700","diameter":"1/4","kind":"instance","regime":"Hall–Petch","root":"1/2","strength":"700"}
+{"classical":"1600","diameter":"1/25","kind":"instance","regime":"Hall–Petch","root":"1/5","strength":"1600"}
+{"classical":"3100","diameter":"1/100","kind":"instance","regime":"Hall–Petch","root":"1/10","strength":"3100"}
+{"classical":"3400","diameter":"1/121","kind":"instance","regime":"sliding","root":"1/11","strength":"31100/11"}
+{"classical":"4900","diameter":"1/256","kind":"counterexample","regime":"sliding","root":"1/16","strength":"1975"}
+{"classical":"6100","diameter":"1/400","kind":"counterexample","regime":"sliding","root":"1/20","strength":"1600"}
+{"classical":"12100","diameter":"1/1600","kind":"counterexample","regime":"sliding","root":"1/40","strength":"850"}

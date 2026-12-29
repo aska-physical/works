@@ -1,0 +1,102 @@
+{
+  "caine_abc": [
+    "1/10",
+    "1/20",
+    "1"
+  ],
+  "cases": {
+    "boundary": {
+      "Mc": "1",
+      "Mr": "6/5",
+      "X": "6/5",
+      "Y": "11/20",
+      "accepted": true,
+      "caine_limit": "6/5",
+      "feed_surplus": "0",
+      "inputs": [
+        240,
+        240,
+        132,
+        110,
+        "31/100",
+        "11/100"
+      ],
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "time_ratio": "36/25"
+    },
+    "early_freeze": {
+      "Mc": "1",
+      "Mr": "4/5",
+      "X": "4/5",
+      "Y": "1/2",
+      "accepted": false,
+      "caine_limit": "11/9",
+      "feed_surplus": "5",
+      "inputs": [
+        200,
+        200,
+        100,
+        125,
+        "1/5",
+        "1/20"
+      ],
+      "passes": [
+        false,
+        false,
+        true
+      ],
+      "time_ratio": "16/25"
+    },
+    "feed_deficit": {
+      "Mc": "1",
+      "Mr": "8/5",
+      "X": "8/5",
+      "Y": "2/5",
+      "accepted": false,
+      "caine_limit": "9/7",
+      "feed_surplus": "-6",
+      "inputs": [
+        200,
+        200,
+        80,
+        50,
+        "1/10",
+        "1/20"
+      ],
+      "passes": [
+        true,
+        true,
+        false
+      ],
+      "time_ratio": "64/25"
+    },
+    "lost_margin": {
+      "Mc": "1",
+      "Mr": "11/10",
+      "X": "11/10",
+      "Y": "11/10",
+      "accepted": false,
+      "caine_limit": "23/21",
+      "feed_surplus": "23",
+      "inputs": [
+        200,
+        200,
+        220,
+        200,
+        "1/5",
+        "1/20"
+      ],
+      "passes": [
+        false,
+        true,
+        true
+      ],
+      "time_ratio": "121/100"
+    }
+  },
+  "kappa": "6/5"
+}

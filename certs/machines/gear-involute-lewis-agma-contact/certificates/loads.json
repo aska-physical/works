@@ -1,0 +1,95 @@
+{
+  "binary32": {
+    "binary32": "8388609/8388608",
+    "exact": "79691775/79691776",
+    "inputs": {
+      "Wt": 6612,
+      "Y": "3187671/8388608",
+      "allowable": 200,
+      "b": 29,
+      "m": 3
+    },
+    "words": {
+      "Wt": "45cea000",
+      "Y": "3ec28f5c",
+      "allowable": "43480000",
+      "area": "42ae0000",
+      "b": "41e80000",
+      "m": "40400000",
+      "safety": "3f800001",
+      "section": "42043d71",
+      "stress": "4347ffff"
+    }
+  },
+  "planetary": {
+    "layouts": [
+      {
+        "can_phase": true,
+        "chord_squared": "6075/4",
+        "phase_error_pitches": "0",
+        "planets": 3
+      },
+      {
+        "can_phase": false,
+        "chord_squared": "2025/2",
+        "phase_error_pitches": "1/2",
+        "planets": 4
+      }
+    ],
+    "planet": 20,
+    "planet_speed": "-41/4",
+    "ports": {
+      "power": [
+        "475",
+        "65",
+        "-540"
+      ],
+      "speed": [
+        "19",
+        "1",
+        "6"
+      ],
+      "torque": [
+        25,
+        65,
+        -90
+      ]
+    },
+    "ring": 65,
+    "sun": 25,
+    "willis": "-13/5"
+  },
+  "stress": {
+    "J": "9/32",
+    "Y": "5/16",
+    "ZE": 180,
+    "b": 24,
+    "bending_factors": {
+      "KB": "1",
+      "KH": "6/5",
+      "Ko": "5/4",
+      "Ks": "1",
+      "Kv": "9/8"
+    },
+    "cos": "12/13",
+    "loads": [
+      {
+        "Wt": 2160,
+        "contact_squared": "152100",
+        "lewis": "96",
+        "modified": "180"
+      },
+      {
+        "Wt": 8640,
+        "contact_squared": "608400",
+        "lewis": "384",
+        "modified": "720"
+      }
+    ],
+    "m": 3,
+    "modified_over_lewis": "15/8",
+    "sin": "5/13",
+    "z1": 24,
+    "z2": 72
+  }
+}

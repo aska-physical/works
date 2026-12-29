@@ -1,0 +1,599 @@
+{
+  "binary32": {
+    "a": 70000,
+    "b": 70007,
+    "exact": 980049,
+    "factored": 980049,
+    "naive": 980480,
+    "relative_error": "431/980049",
+    "words": {
+      "a": "4788b800",
+      "a_squared": "4f920808",
+      "b": "4788bb80",
+      "b_squared": "4f920f83",
+      "difference": "40e00000",
+      "factored": "496f4510",
+      "naive": "496f6000",
+      "sum": "4808b9c0"
+    }
+  },
+  "columns": {
+    "designs": [
+      {
+        "K": "1/2",
+        "capacity": [
+          "250",
+          "250"
+        ],
+        "coefficient": "500",
+        "end": "fixed-fixed",
+        "governs": "yield",
+        "length_ratio": "40",
+        "slenderness_squared": "400",
+        "stress": [
+          "24674/5",
+          "98697/20"
+        ]
+      },
+      {
+        "K": "7/10",
+        "capacity": [
+          "250",
+          "250"
+        ],
+        "coefficient": "12500/49",
+        "end": "fixed-pinned",
+        "governs": "yield",
+        "length_ratio": "40",
+        "slenderness_squared": "784",
+        "stress": [
+          "123370/49",
+          "493485/196"
+        ]
+      },
+      {
+        "K": "1",
+        "capacity": [
+          "250",
+          "250"
+        ],
+        "coefficient": "125",
+        "end": "pinned-pinned",
+        "governs": "yield",
+        "length_ratio": "40",
+        "slenderness_squared": "1600",
+        "stress": [
+          "12337/10",
+          "98697/80"
+        ]
+      },
+      {
+        "K": "2",
+        "capacity": [
+          "250",
+          "250"
+        ],
+        "coefficient": "125/4",
+        "end": "fixed-free",
+        "governs": "yield",
+        "length_ratio": "40",
+        "slenderness_squared": "6400",
+        "stress": [
+          "12337/40",
+          "98697/320"
+        ]
+      },
+      {
+        "K": "1/2",
+        "capacity": [
+          "250",
+          "250"
+        ],
+        "coefficient": "80",
+        "end": "fixed-fixed",
+        "governs": "yield",
+        "length_ratio": "100",
+        "slenderness_squared": "2500",
+        "stress": [
+          "98696/125",
+          "98697/125"
+        ]
+      },
+      {
+        "K": "7/10",
+        "capacity": [
+          "250",
+          "250"
+        ],
+        "coefficient": "2000/49",
+        "end": "fixed-pinned",
+        "governs": "yield",
+        "length_ratio": "100",
+        "slenderness_squared": "4900",
+        "stress": [
+          "98696/245",
+          "98697/245"
+        ]
+      },
+      {
+        "K": "1",
+        "capacity": [
+          "24674/125",
+          "98697/500"
+        ],
+        "coefficient": "20",
+        "end": "pinned-pinned",
+        "governs": "Euler",
+        "length_ratio": "100",
+        "slenderness_squared": "10000",
+        "stress": [
+          "24674/125",
+          "98697/500"
+        ]
+      },
+      {
+        "K": "2",
+        "capacity": [
+          "12337/250",
+          "98697/2000"
+        ],
+        "coefficient": "5",
+        "end": "fixed-free",
+        "governs": "Euler",
+        "length_ratio": "100",
+        "slenderness_squared": "40000",
+        "stress": [
+          "12337/250",
+          "98697/2000"
+        ]
+      },
+      {
+        "K": "1/2",
+        "capacity": [
+          "24674/125",
+          "98697/500"
+        ],
+        "coefficient": "20",
+        "end": "fixed-fixed",
+        "governs": "Euler",
+        "length_ratio": "200",
+        "slenderness_squared": "10000",
+        "stress": [
+          "24674/125",
+          "98697/500"
+        ]
+      },
+      {
+        "K": "7/10",
+        "capacity": [
+          "24674/245",
+          "98697/980"
+        ],
+        "coefficient": "500/49",
+        "end": "fixed-pinned",
+        "governs": "Euler",
+        "length_ratio": "200",
+        "slenderness_squared": "19600",
+        "stress": [
+          "24674/245",
+          "98697/980"
+        ]
+      },
+      {
+        "K": "1",
+        "capacity": [
+          "12337/250",
+          "98697/2000"
+        ],
+        "coefficient": "5",
+        "end": "pinned-pinned",
+        "governs": "Euler",
+        "length_ratio": "200",
+        "slenderness_squared": "40000",
+        "stress": [
+          "12337/250",
+          "98697/2000"
+        ]
+      },
+      {
+        "K": "2",
+        "capacity": [
+          "12337/1000",
+          "98697/8000"
+        ],
+        "coefficient": "5/4",
+        "end": "fixed-free",
+        "governs": "Euler",
+        "length_ratio": "200",
+        "slenderness_squared": "160000",
+        "stress": [
+          "12337/1000",
+          "98697/8000"
+        ]
+      }
+    ],
+    "euler_ratio": "16",
+    "exact_secant": {
+      "angle_over_pi": "1/3",
+      "capacity": "125",
+      "eccentricity_factor": "1/2",
+      "euler": "1125/4",
+      "length_over_pi_rg": "80/3",
+      "loss_fraction": "1/2",
+      "secant": "2"
+    },
+    "material": {
+      "modulus": "200000",
+      "yield": "250"
+    },
+    "pi_squared": [
+      "12337/1250",
+      "98697/10000"
+    ],
+    "secant": {
+      "capacity": [
+        "8029899/62500",
+        "25695677/200000"
+      ],
+      "eccentricity_factor": "1/2",
+      "length_ratio": "80",
+      "loss_fraction": [
+        "24304323/50000000",
+        "7595101/15625000"
+      ]
+    },
+    "transition": {
+      "bounds": [
+        "197392/25",
+        "197394/25"
+      ],
+      "coefficient": "800"
+    }
+  },
+  "vessels": [
+    {
+      "hoop_gap": "110/21",
+      "inputs": [
+        "50",
+        "55",
+        "10",
+        "0",
+        "103"
+      ],
+      "mises_squared_excess": "1420000/147",
+      "thin": "100",
+      "tresca_excess": "2000/21",
+      "tresca_gap": "320/21",
+      "wall": [
+        {
+          "axial": "1000/21",
+          "hoop": "2210/21",
+          "margins": [
+            "-257/21",
+            "95423/147"
+          ],
+          "mises_squared": "1464100/147",
+          "radial": "-10",
+          "radius": "50",
+          "tresca": "2420/21"
+        },
+        {
+          "axial": "1000/21",
+          "hoop": "925000/9261",
+          "margins": [
+            "-14117/9261",
+            "69041592563/28588707"
+          ],
+          "mises_squared": "234256000000/28588707",
+          "radial": "-43000/9261",
+          "radius": "105/2",
+          "tresca": "968000/9261"
+        },
+        {
+          "axial": "1000/21",
+          "hoop": "2000/21",
+          "margins": [
+            "163/21",
+            "559523/147"
+          ],
+          "mises_squared": "1000000/147",
+          "radial": "0",
+          "radius": "55",
+          "tresca": "2000/21"
+        }
+      ]
+    },
+    {
+      "hoop_gap": "2",
+      "inputs": [
+        "1",
+        "2",
+        "3",
+        "0",
+        "8"
+      ],
+      "mises_squared_excess": "21",
+      "thin": "3",
+      "tresca_excess": "2",
+      "tresca_gap": "5",
+      "wall": [
+        {
+          "axial": "1",
+          "hoop": "5",
+          "margins": [
+            "0",
+            "16"
+          ],
+          "mises_squared": "48",
+          "radial": "-3",
+          "radius": "1",
+          "tresca": "8"
+        },
+        {
+          "axial": "1",
+          "hoop": "25/9",
+          "margins": [
+            "40/9",
+            "1472/27"
+          ],
+          "mises_squared": "256/27",
+          "radial": "-7/9",
+          "radius": "3/2",
+          "tresca": "32/9"
+        },
+        {
+          "axial": "1",
+          "hoop": "2",
+          "margins": [
+            "6",
+            "61"
+          ],
+          "mises_squared": "3",
+          "radial": "0",
+          "radius": "2",
+          "tresca": "2"
+        }
+      ]
+    },
+    {
+      "hoop_gap": "50000/1001",
+      "inputs": [
+        "1",
+        "1000",
+        "50",
+        "0",
+        "100"
+      ],
+      "mises_squared_excess": "4999997500/333332666667",
+      "thin": "50/999",
+      "tresca_excess": "100/999999",
+      "tresca_gap": "100050/1001",
+      "wall": [
+        {
+          "axial": "50/999999",
+          "hoop": "50000050/999999",
+          "margins": [
+            "-100/999999",
+            "833326666670000/333332666667"
+          ],
+          "mises_squared": "2500000000000000/333332666667",
+          "radial": "-50",
+          "radius": "1",
+          "tresca": "100000000/999999"
+        },
+        {
+          "axial": "50/999999",
+          "hoop": "250100050/1001999997999",
+          "margins": [
+            "100199599799900/1001999997999",
+            "3346679986593320013346670000/334667998663332001334667"
+          ],
+          "mises_squared": "40000000000000000/334667998663332001334667",
+          "radial": "-150050/1003003001",
+          "radius": "1001/2",
+          "tresca": "400000000/1001999997999"
+        },
+        {
+          "axial": "50/999999",
+          "hoop": "100/999999",
+          "margins": [
+            "99999800/999999",
+            "3333326666667500/333332666667"
+          ],
+          "mises_squared": "2500/333332666667",
+          "radial": "0",
+          "radius": "1000",
+          "tresca": "100/999999"
+        }
+      ]
+    },
+    {
+      "inputs": [
+        "4",
+        "7",
+        "13",
+        "7",
+        "20"
+      ],
+      "wall": [
+        {
+          "axial": "-45/11",
+          "hoop": "53/11",
+          "margins": [
+            "24/11",
+            "19588/121"
+          ],
+          "mises_squared": "28812/121",
+          "radial": "-13",
+          "radius": "4",
+          "tresca": "196/11"
+        },
+        {
+          "axial": "-45/11",
+          "hoop": "827/1331",
+          "margins": [
+            "14076/1331",
+            "590610448/1771561"
+          ],
+          "mises_squared": "118013952/1771561",
+          "radial": "-11717/1331",
+          "radius": "11/2",
+          "tresca": "12544/1331"
+        },
+        {
+          "axial": "-45/11",
+          "hoop": "-13/11",
+          "margins": [
+            "156/11",
+            "45328/121"
+          ],
+          "mises_squared": "3072/121",
+          "radial": "-7",
+          "radius": "7",
+          "tresca": "64/11"
+        }
+      ]
+    },
+    {
+      "inputs": [
+        "3",
+        "10",
+        "9",
+        "9",
+        "1"
+      ],
+      "wall": [
+        {
+          "axial": "-9",
+          "hoop": "-9",
+          "margins": [
+            "1",
+            "1"
+          ],
+          "mises_squared": "0",
+          "radial": "-9",
+          "radius": "3",
+          "tresca": "0"
+        },
+        {
+          "axial": "-9",
+          "hoop": "-9",
+          "margins": [
+            "1",
+            "1"
+          ],
+          "mises_squared": "0",
+          "radial": "-9",
+          "radius": "13/2",
+          "tresca": "0"
+        },
+        {
+          "axial": "-9",
+          "hoop": "-9",
+          "margins": [
+            "1",
+            "1"
+          ],
+          "mises_squared": "0",
+          "radial": "-9",
+          "radius": "10",
+          "tresca": "0"
+        }
+      ]
+    },
+    {
+      "inputs": [
+        "3",
+        "5",
+        "1",
+        "4",
+        "8"
+      ],
+      "wall": [
+        {
+          "axial": "-91/16",
+          "hoop": "-83/8",
+          "margins": [
+            "-11/8",
+            "-491/256"
+          ],
+          "mises_squared": "16875/256",
+          "radial": "-1",
+          "radius": "3",
+          "tresca": "75/8"
+        },
+        {
+          "axial": "-91/16",
+          "hoop": "-2131/256",
+          "margins": [
+            "349/128",
+            "2827429/65536"
+          ],
+          "mises_squared": "1366875/65536",
+          "radial": "-781/256",
+          "radius": "4",
+          "tresca": "675/128"
+        },
+        {
+          "axial": "-91/16",
+          "hoop": "-59/8",
+          "margins": [
+            "37/8",
+            "14197/256"
+          ],
+          "mises_squared": "2187/256",
+          "radial": "-4",
+          "radius": "5",
+          "tresca": "27/8"
+        }
+      ]
+    },
+    {
+      "inputs": [
+        "5/2",
+        "13/4",
+        "21/2",
+        "1/3",
+        "50"
+      ],
+      "wall": [
+        {
+          "axial": "2981/207",
+          "hoop": "16271/414",
+          "margins": [
+            "41/207",
+            "36554519/57132"
+          ],
+          "mises_squared": "106275481/57132",
+          "radial": "-21/2",
+          "radius": "5/2",
+          "tresca": "10309/207"
+        },
+        {
+          "axial": "2981/207",
+          "hoop": "3638749/109503",
+          "margins": [
+            "1351550/109503",
+            "5741403267500/3996969003"
+          ],
+          "mises_squared": "4251019240000/3996969003",
+          "radial": "-161617/36501",
+          "radius": "23/8",
+          "tresca": "4123600/109503"
+        },
+        {
+          "axial": "2981/207",
+          "hoop": "6031/207",
+          "margins": [
+            "4250/207",
+            "26405000/14283"
+          ],
+          "mises_squared": "9302500/14283",
+          "radial": "-1/3",
+          "radius": "13/4",
+          "tresca": "6100/207"
+        }
+      ]
+    }
+  ]
+}

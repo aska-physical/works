@@ -1,0 +1,70 @@
+[
+  {
+    "K": "1/1000",
+    "a": "10",
+    "end": {
+      "area": "9/4",
+      "bulk": "5000",
+      "capillary": "74/9",
+      "curvature_radius": "9/80",
+      "density": "8/15",
+      "deposited": "81/320",
+      "outside": "2559757/960",
+      "pitch": "20",
+      "time": "2187/128",
+      "y": "3/20"
+    },
+    "gamma": "1",
+    "load_ratio": "9",
+    "mechanism": "surface",
+    "shrinkage": "0",
+    "start": {
+      "area": "1/4",
+      "bulk": "5000",
+      "capillary": "78",
+      "curvature_radius": "1/80",
+      "density": "8/15",
+      "deposited": "1/320",
+      "outside": "2559997/960",
+      "pitch": "20",
+      "time": "1/128",
+      "y": "1/20"
+    },
+    "stress_drop": "628/9",
+    "transferred": "1/4"
+  },
+  {
+    "K": "1/1000",
+    "a": "10",
+    "end": {
+      "area": "9/4",
+      "bulk": "5000",
+      "capillary": "74/9",
+      "curvature_radius": "9/80",
+      "density": "8/15",
+      "deposited": "81/320",
+      "outside": "2559757/960",
+      "pitch": "20",
+      "time": "675/2",
+      "y": "3/20"
+    },
+    "gamma": "1",
+    "load_ratio": "9",
+    "mechanism": "evaporation",
+    "shrinkage": "0",
+    "start": {
+      "area": "1/4",
+      "bulk": "5000",
+      "capillary": "78",
+      "curvature_radius": "1/80",
+      "density": "8/15",
+      "deposited": "1/320",
+      "outside": "2559997/960",
+      "pitch": "20",
+      "time": "25/2",
+      "y": "1/20"
+    },
+    "stress_drop": "628/9",
+    "transferred": "1/4"
+  }
+]
