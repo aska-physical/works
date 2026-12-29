@@ -1,0 +1,46 @@
+name: SpinControl-WY
+
+on:
+  pull_request:
+    paths:
+      - projects/spincontrol-wy/**
+      - .github/workflows/spincontrol-wy.yml
+  push:
+    branches: [main]
+    paths:
+      - projects/spincontrol-wy/**
+      - .github/workflows/spincontrol-wy.yml
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: CPU verification
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: projects/spincontrol-wy
+    env:
+      CUDA_VISIBLE_DEVICES: ""
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.14"
+      - run: python3 -m pip install "numpy>=1.26" "scipy>=1.11"
+      - run: sha256sum -c SHA256SUMS
+      - name: Compare the three isolated test runs
+        run: |
+          export SPINCONTROL_WY_CACHE="$RUNNER_TEMP/spincontrol-wy-native"
+          python3 -I -B tests/verify_all.py > "$RUNNER_TEMP/spincontrol-normal.json"
+          python3 -I -O -B tests/verify_all.py > "$RUNNER_TEMP/spincontrol-optimized.json"
+          python3 -I -B -W error tests/verify_all.py > "$RUNNER_TEMP/spincontrol-strict.json"
+          cmp "$RUNNER_TEMP/spincontrol-normal.json" "$RUNNER_TEMP/spincontrol-optimized.json"
+          cmp "$RUNNER_TEMP/spincontrol-normal.json" "$RUNNER_TEMP/spincontrol-strict.json"
+          python3 -I -B -c 'import json, sys; report = json.load(open(sys.argv[1]))["summary"]; print(report); sys.exit(not report["native_kernel"])' "$RUNNER_TEMP/spincontrol-normal.json"
