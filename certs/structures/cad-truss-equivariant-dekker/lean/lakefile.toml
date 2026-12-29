@@ -1,0 +1,9 @@
+name = "cad_truss_equivariant_dekker"
+version = "0.1.0"
+defaultTargets = ["EquivariantDekkerCerts", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "EquivariantDekkerCerts"
+
+[[lean_lib]]
+name = "VerifyAxioms"
