@@ -1,0 +1,44 @@
+import PowerGridKuramotoCerts
+
+/-
+  VerifyAxioms.lean
+  Audits the axiom footprint of all 35 exported theorems in PowerGridKuramotoCerts.
+  Every theorem must depend only on axioms subset of `{propext}` (zero `sorryAx`,
+  zero `Classical.choice`, zero `Quot.sound`, zero `Lean.ofReduceBool`).
+-/
+
+#print axioms PowerGridKuramotoCerts.det2_transpose
+#print axioms PowerGridKuramotoCerts.sym_quad2_completion
+#print axioms PowerGridKuramotoCerts.sylvester_2x2_psd
+#print axioms PowerGridKuramotoCerts.sylvester_2x2_pd
+#print axioms PowerGridKuramotoCerts.sylvester_2x2_indef_witness
+#print axioms PowerGridKuramotoCerts.kron_schur_3x3_det_identity
+#print axioms PowerGridKuramotoCerts.kron_schur_block2x2_det_identity
+#print axioms PowerGridKuramotoCerts.kron_schur_sign_transfer
+#print axioms PowerGridKuramotoCerts.kuramoto_edge_sos_nonneg
+#print axioms PowerGridKuramotoCerts.kuramoto_shift_invariant
+#print axioms PowerGridKuramotoCerts.kuramoto_laplacian_sos_3bus
+#print axioms PowerGridKuramotoCerts.kuramoto_reduced_3bus_pd_when_pos
+#print axioms PowerGridKuramotoCerts.kuramoto_single_corridor_instability
+#print axioms PowerGridKuramotoCerts.kuramoto_braess_parallel_pd
+#print axioms PowerGridKuramotoCerts.kuramoto_braess_parallel_instability_witness
+#print axioms PowerGridKuramotoCerts.pow2Int_pos
+#print axioms PowerGridKuramotoCerts.congruence_det2_scale
+#print axioms PowerGridKuramotoCerts.congruence_det3_scale
+#print axioms PowerGridKuramotoCerts.pos_scale_sign_invariant
+#print axioms PowerGridKuramotoCerts.congruence_quadFormN_identity
+#print axioms PowerGridKuramotoCerts.congruence_quadFormN_psd_iff
+#print axioms PowerGridKuramotoCerts.congruence_quadFormN_pd_iff
+#print axioms PowerGridKuramotoCerts.normSqN_nonneg
+#print axioms PowerGridKuramotoCerts.normSqN_pos_of_nonzero
+#print axioms PowerGridKuramotoCerts.quadFormN_diag_shift_identity
+#print axioms PowerGridKuramotoCerts.diag_shift_monotone
+#print axioms PowerGridKuramotoCerts.diag_shift_ejection_pd
+#print axioms PowerGridKuramotoCerts.diag_shift_undercompensation_monotone
+#print axioms PowerGridKuramotoCerts.wilkinson_tube_pos_sound
+#print axioms PowerGridKuramotoCerts.wilkinson_tube_neg_sound
+#print axioms PowerGridKuramotoCerts.wilkinson_tube_sign_agree
+#print axioms PowerGridKuramotoCerts.adaptive_guard_exact_soundness
+#print axioms PowerGridKuramotoCerts.wilkinson_tube_sharpness_false_safe
+#print axioms PowerGridKuramotoCerts.rump_shifted_pd_soundness
+#print axioms PowerGridKuramotoCerts.rayleigh_neg_witness_soundness

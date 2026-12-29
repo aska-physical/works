@@ -1,0 +1,16 @@
+{
+  "n_instances": 4000,
+  "max_abs_entry": 5066549580792029,
+  "exact_fp64_inputs": true,
+  "parity_stream_sha256": "6a3bb1746c617e54adfe52326eb1982394385a4db682d53d9f10ef4790caa470",
+  "python_modes_verified": [
+    "-I -B",
+    "-I -O -B",
+    "-I -B -W error"
+  ],
+  "c11_modes_verified": [
+    "strict (-ffp-contract=off)",
+    "fma (-ffp-contract=fast)",
+    "ASan+UBSan"
+  ]
+}

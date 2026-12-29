@@ -1,0 +1,9 @@
+name = "powergrid_kuramoto_wilkinson_guard"
+version = "0.1.0"
+defaultTargets = ["PowerGridKuramotoCerts", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "PowerGridKuramotoCerts"
+
+[[lean_lib]]
+name = "VerifyAxioms"
