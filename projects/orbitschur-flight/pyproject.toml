@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orbitschur-flight"
+version = "0.1.0"
+description = "Exact attitude steps, correlated conjunction fusion and memory horizons. Research prototype on synthetic scenarios, NOT flight-certified."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["orbitschur_flight", "orbitschur_flight.csrc"]
+
+[tool.setuptools.package-data]
+"orbitschur_flight.csrc" = ["*.c"]

@@ -1,0 +1,219 @@
+{
+ "aligned_damped_product_q_half_n64": {
+  "accumulated_factor_condition_float64": 1.8447e+19,
+  "exact_condition_number": "18446744073709551616",
+  "polar_each_step_max_entry_error_vs_pure_rotation": 1.6e-16,
+  "polar_each_step_unitarity_defect": 1.1e-16,
+  "small_eigenvalue_if_only_1_minus_q_pow_n_is_stored": 0.0
+ },
+ "benchmark": "attitude_wy",
+ "c99_bit_identical_to_python": true,
+ "disclaimer": "Mathematical/algorithmic research prototype evaluated on synthetic orbital and attitude scenarios only; NOT flight-certified avionics or operational space-traffic software.",
+ "dt_s": 0.125,
+ "phases": {
+  "detumble": {
+   "methods": {
+    "householder_wy_c99": {
+     "norm_or_orthogonality_drift": 2.61e-17,
+     "pointing_error_arcsec": 2.54e-10
+    },
+    "householder_wy_python": {
+     "norm_or_orthogonality_drift": 2.61e-17,
+     "pointing_error_arcsec": 2.54e-10
+    },
+    "q15_dither": {
+     "norm_or_orthogonality_drift": 5.75e-05,
+     "pointing_error_arcsec": 3010.0
+    },
+    "q15_feedback": {
+     "norm_or_orthogonality_drift": 6.78e-06,
+     "pointing_error_arcsec": 21.0
+    },
+    "q15_naive": {
+     "norm_or_orthogonality_drift": 0.017,
+     "pointing_error_arcsec": 1040.0
+    },
+    "rk4_normalized": {
+     "norm_or_orthogonality_drift": 5.25e-18,
+     "pointing_error_arcsec": 2.1
+    },
+    "rk4_raw": {
+     "norm_or_orthogonality_drift": 1.37e-07,
+     "pointing_error_arcsec": 2.1
+    },
+    "rodrigues_dcm_guarded": {
+     "norm_or_orthogonality_drift": 3.76e-14,
+     "pointing_error_arcsec": 8.07e-10
+    }
+   },
+   "path_length_arcsec": 386160000.0,
+   "steps": 50000
+  },
+  "full": {
+   "methods": {
+    "householder_wy_c99": {
+     "norm_or_orthogonality_drift": 6.67e-17,
+     "pointing_error_arcsec": 2.37e-10
+    },
+    "householder_wy_python": {
+     "norm_or_orthogonality_drift": 6.67e-17,
+     "pointing_error_arcsec": 2.37e-10
+    },
+    "q15_dither": {
+     "norm_or_orthogonality_drift": 3.09e-05,
+     "pointing_error_arcsec": 2810.0
+    },
+    "q15_feedback": {
+     "norm_or_orthogonality_drift": 1.54e-05,
+     "pointing_error_arcsec": 19.7
+    },
+    "q15_naive": {
+     "norm_or_orthogonality_drift": 0.017,
+     "pointing_error_arcsec": 24500.0
+    },
+    "rk4_normalized": {
+     "norm_or_orthogonality_drift": 3.52e-17,
+     "pointing_error_arcsec": 2.1
+    },
+    "rk4_raw": {
+     "norm_or_orthogonality_drift": 1.37e-07,
+     "pointing_error_arcsec": 2.1
+    },
+    "rodrigues_dcm_guarded": {
+     "norm_or_orthogonality_drift": 3.95e-12,
+     "pointing_error_arcsec": 8.7e-10
+    }
+   },
+   "path_length_arcsec": 386190000.0,
+   "steps": 100000
+  },
+  "micro_pointing": {
+   "methods": {
+    "householder_wy_c99": {
+     "norm_or_orthogonality_drift": 1.08e-17,
+     "pointing_error_arcsec": 1.83e-11
+    },
+    "householder_wy_python": {
+     "norm_or_orthogonality_drift": 1.08e-17,
+     "pointing_error_arcsec": 1.83e-11
+    },
+    "q15_dither": {
+     "norm_or_orthogonality_drift": 1.95e-05,
+     "pointing_error_arcsec": 486.0
+    },
+    "q15_feedback": {
+     "norm_or_orthogonality_drift": 1.12e-05,
+     "pointing_error_arcsec": 5.81
+    },
+    "q15_naive": {
+     "norm_or_orthogonality_drift": 0.0,
+     "pointing_error_arcsec": 24300.0
+    },
+    "rk4_normalized": {
+     "norm_or_orthogonality_drift": 3.33e-17,
+     "pointing_error_arcsec": 6.8e-08
+    },
+    "rk4_raw": {
+     "norm_or_orthogonality_drift": 1.69e-14,
+     "pointing_error_arcsec": 6.92e-09
+    },
+    "rodrigues_dcm_guarded": {
+     "norm_or_orthogonality_drift": 3.84e-12,
+     "pointing_error_arcsec": 5.78e-11
+    }
+   },
+   "path_length_arcsec": 24708.0,
+   "steps": 50000
+  }
+ },
+ "q15_naive_deadband": {
+  "micro_steps_entirely_below_threshold": 50000,
+  "per_axis_threshold_arcsec_per_step": 6.2947,
+  "state_never_moved_during_micro_pointing": true
+ },
+ "reference": "50-digit decimal product of held-rate rotations",
+ "relative_error_of_1_minus_cos_theta": {
+  "1e-12": {
+   "relative_error_1_minus_cos": 1.0,
+   "relative_error_expm1_form": 3.6e-17
+  },
+  "1e-16": {
+   "relative_error_1_minus_cos": 1.0,
+   "relative_error_expm1_form": 3.9e-17
+  },
+  "1e-4": {
+   "relative_error_1_minus_cos": 5.2e-09,
+   "relative_error_expm1_form": 7.6e-17
+  },
+  "1e-8": {
+   "relative_error_1_minus_cos": 1.0,
+   "relative_error_expm1_form": 6.9e-17
+  }
+ },
+ "sticky_floor_ties_away": {
+  "1/2": {
+   "R_stick": 1,
+   "attitude_floor_arcsec": 12.589,
+   "interval_lsb": [
+    -1,
+    1
+   ],
+   "values": 3
+  },
+  "15/16": {
+   "R_stick": 8,
+   "attitude_floor_arcsec": 100.72,
+   "interval_lsb": [
+    -8,
+    8
+   ],
+   "values": 17
+  },
+  "255/256": {
+   "R_stick": 128,
+   "attitude_floor_arcsec": 1611.4,
+   "interval_lsb": [
+    -128,
+    128
+   ],
+   "values": 257
+  },
+  "31/32": {
+   "R_stick": 16,
+   "attitude_floor_arcsec": 201.43,
+   "interval_lsb": [
+    -16,
+    16
+   ],
+   "values": 33
+  },
+  "4/5": {
+   "R_stick": 2,
+   "attitude_floor_arcsec": 25.179,
+   "interval_lsb": [
+    -2,
+    2
+   ],
+   "values": 5
+  },
+  "9/10": {
+   "R_stick": 5,
+   "attitude_floor_arcsec": 62.947,
+   "interval_lsb": [
+    -5,
+    5
+   ],
+   "values": 11
+  },
+  "99/100": {
+   "R_stick": 50,
+   "attitude_floor_arcsec": 629.47,
+   "interval_lsb": [
+    -50,
+    50
+   ],
+   "values": 101
+  }
+ },
+ "zero_rate_steps_where_unguarded_rodrigues_divides_by_zero": 3125
+}

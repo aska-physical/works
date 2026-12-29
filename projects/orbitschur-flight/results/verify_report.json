@@ -1,0 +1,18 @@
+{
+ "checks": {
+  "attitude_exact": 238,
+  "attitude_float": 1849,
+  "audit_exact": 1411,
+  "bench1_attitude_wy": 5,
+  "bench2_conjunction_schur": 6,
+  "bench3_telemetry_horizon": 4,
+  "fusion_exact": 886,
+  "horizon_automata": 6567,
+  "horizon_groups": 33,
+  "horizon_walls": 16255,
+  "static_rules": 44,
+  "sticking": 1930
+ },
+ "failures": {},
+ "total": 29228
+}
