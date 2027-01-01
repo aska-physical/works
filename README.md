@@ -8,6 +8,7 @@ Home repository for `aska-physical` hardware projects, certificate suites, and p
 - `projects/` — hardware project folders as they migrate in from standalone repositories.
 - `gates/` — procurement and verification gates.
 - `catalog.json` and `MAP.md` — machine-readable and human-readable catalogues of everything held here.
+- `docs/` — static project site: an illustrated index of the public hardware studies, with sources and limits.
 
 ## Licencing
 
